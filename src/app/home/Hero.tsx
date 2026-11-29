@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 
 import Reveal from "../components/ui/Reveal";
+import PersonalGuideButton from "../components/ui/PersonalGuideButton";
 
 export default function Hero() {
   // Get translation function from LanguageContext
@@ -143,6 +144,14 @@ export default function Hero() {
                 <Send size={16} />
               </span>
             </button>
+          </div>
+          <div className="mt-5 ml-6">
+            <PersonalGuideButton />
+
+            <p className="mt-3 text-sm text-blue-600">
+              Answer a few simple questions and receive guidance based on your
+              situation in Finland.
+            </p>
           </div>
         </Reveal>
       </div>

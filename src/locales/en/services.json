@@ -103,6 +103,683 @@
     }
   },
 
+  "healthcare": {
+    "hero": {
+      "back": "Back to Services",
+      "badge": "Public Services in Finland",
+      "titleFirst": "Healthcare &",
+      "titleHighlight": "Social Security",
+      "description1": "Understanding healthcare and social security is an important part of living in Finland. International residents may need information about medical services, health insurance, prescriptions, and financial support.",
+      "description2": "FinGuide helps you explore essential healthcare and social security services, understand their purposes, and find the appropriate official resources.",
+      "serviceCount": "3 Essential Services",
+      "officialResources": "Official Resources"
+    },
+    "serviceSection": {
+      "badge": "Explore Services",
+      "title": "Essential Healthcare & Social Security Services",
+      "description": "Explore the following services to understand where to find information about healthcare, social security benefits, and digital health services in Finland."
+    },
+    "serviceCards": {
+      "kela": {
+        "category": "Social Security & Benefits",
+        "description": "The Social Insurance Institution of Finland (Kela) provides information about social security, health insurance, reimbursements, student financial aid, housing-related benefits, and other financial support. Eligibility depends on your circumstances.",
+        "question": "What Kela benefits and health insurance services might international residents be eligible for in Finland?"
+      },
+      "mykanta": {
+        "category": "Digital Health Records",
+        "description": "MyKanta (OmaKanta) is an online service where individuals can view health records, prescriptions, laboratory results, and other information recorded by participating healthcare providers.",
+        "question": "How can I access MyKanta to view my medical records and prescriptions in Finland?"
+      },
+      "omaolo": {
+        "category": "Digital Health Guidance",
+        "description": "Omaolo is a digital health and social care service that provides symptom assessments, self-care guidance, and information about accessing appropriate healthcare services.",
+        "question": "What is Omaolo, and how can I use it to assess symptoms or find healthcare guidance?"
+      }
+    },
+    "responsibilities": {
+      "badge": "Finding the Right Service",
+      "title": "Who should you contact?",
+      "description": "Different organizations provide different healthcare and social security services. Here is a quick overview to help you identify the appropriate starting point.",
+      "items": {
+        "kela": {
+          "title": "Social security and financial benefits",
+          "authority": "Kela",
+          "description": "Find information about health insurance, social security coverage, and available financial benefits."
+        },
+        "mykanta": {
+          "title": "Accessing prescriptions and medical records",
+          "authority": "MyKanta",
+          "description": "View recorded prescriptions, healthcare information, and medical records through the digital service."
+        },
+        "omaolo": {
+          "title": "Checking symptoms and receiving guidance",
+          "authority": "Omaolo",
+          "description": "Use digital symptom assessments and self-care guidance to understand possible next steps."
+        },
+        "localHealthcare": {
+          "title": "Healthcare services and appointments",
+          "authority": "Local Healthcare Provider",
+          "description": "Contact your wellbeing services county, occupational healthcare provider, student healthcare service, or private provider, depending on your eligibility and circumstances."
+        }
+      }
+    },
+    "faq": {
+      "badge": "Common Questions",
+      "title": "Frequently Asked Questions",
+      "description": "Find answers to common questions about healthcare and social security in Finland.",
+      "items": {
+        "q1": {
+          "question": "How does healthcare work in Finland?",
+          "answer": "Healthcare in Finland is provided through public and private services. Public healthcare is organized mainly by wellbeing services counties. Access and fees depend on your circumstances, including your municipality of residence and healthcare entitlements. Occupational healthcare and student healthcare may also be available."
+        },
+        "q2": {
+          "question": "Can international students use public healthcare in Finland?",
+          "answer": "International students may have access to different healthcare services depending on their study programme, residence status, and eligibility. Students pursuing qualifying higher education degrees may be entitled to use the Finnish Student Health Service (FSHS/YTHS). Check the relevant provider’s eligibility requirements."
+        },
+        "q3": {
+          "question": "What is Kela, and can international residents receive benefits?",
+          "answer": "Kela is Finland’s social insurance institution. It administers several social security benefits and health insurance-related services. Eligibility depends on factors such as residence, employment, immigration status, and the particular benefit."
+        },
+        "q4": {
+          "question": "What is MyKanta?",
+          "answer": "MyKanta is a digital service where individuals can view prescriptions and healthcare information stored in the Kanta Services. Access generally requires supported electronic identification."
+        },
+        "q5": {
+          "question": "How can I find a doctor in Finland?",
+          "answer": "You can contact the public healthcare provider responsible for your area if you are entitled to use its services. Depending on your situation, you may also have access to occupational healthcare, student healthcare, or private healthcare. Omaolo may help you assess symptoms and identify appropriate next steps."
+        },
+        "q6": {
+          "question": "What should I do in a medical emergency?",
+          "answer": "For a life-threatening emergency in Finland, call 112. For urgent medical problems that are not life-threatening, you can seek guidance through Medical Helpline 116117, where the service is available, or contact the appropriate urgent care provider."
+        }
+      }
+    },
+    "emergency": {
+      "title": "Medical Emergency Information",
+      "description1": "In a life-threatening emergency in Finland, call 112 immediately.",
+      "description2": "For urgent medical problems that are not life-threatening, Medical Helpline 116117 can provide guidance where the service is available."
+    },
+    "notice": {
+      "title": "Important Information",
+      "description1": "FinGuide is an independent student research prototype and is not affiliated with Finnish government authorities. Information is provided for general guidance only.",
+      "description2": "Healthcare access, insurance coverage, and social security eligibility depend on individual circumstances. Always verify current requirements with the relevant official authority or healthcare provider."
+    }
+  },
+
+  "employment": {
+    "hero": {
+      "back": "Back to Services",
+      "badge": "Public Services in Finland",
+      "titleFirst": "Employment &",
+      "titleHighlight": "Taxation",
+      "description1": "Finding employment and understanding taxation are important parts of settling into life in Finland. International residents may need guidance about job opportunities, employment services, tax cards, and their responsibilities as employees.",
+      "description2": "FinGuide helps you explore the main employment and taxation services available in Finland and directs you toward relevant official information.",
+      "serviceCount": "3 Essential Services",
+      "officialResources": "Official Resources"
+    },
+    "serviceSection": {
+      "badge": "Explore Services",
+      "title": "Essential Employment & Taxation Services",
+      "description": "Explore the following services to understand where to search for jobs, access employment support, and find reliable information about taxation in Finland."
+    },
+    "serviceCards": {
+      "jobMarket": {
+        "category": "Employment Services",
+        "description": "Job Market Finland (Työmarkkinatori) is Finland's national employment services platform. It helps jobseekers explore vacancies, find career guidance, and access information about employment services and unemployment-related procedures.",
+        "question": "How can I search for jobs and access employment services through Job Market Finland?"
+      },
+      "vero": {
+        "category": "Taxation",
+        "description": "The Finnish Tax Administration (Vero) provides information about tax cards, tax numbers, income taxation, tax returns, and tax obligations for people living or working in Finland.",
+        "question": "How do I apply for a Finnish tax card, and what should I know about income taxation?"
+      },
+      "workInFinland": {
+        "category": "International Employment",
+        "description": "Work in Finland provides information for international professionals interested in working in Finland, including career opportunities, recruitment, and practical guidance about Finnish working life.",
+        "question": "What resources are available for international professionals looking for work in Finland?"
+      }
+    },
+    "responsibilities": {
+      "badge": "Finding the Right Service",
+      "title": "Who should you contact?",
+      "description": "Different organizations provide different employment and taxation services. Here is a quick overview to help you identify the right starting point.",
+      "items": {
+        "findingEmployment": {
+          "title": "Finding employment",
+          "description": "Explore job vacancies, jobseeker services, career guidance, and employment support."
+        },
+        "taxCard": {
+          "title": "Applying for a tax card",
+          "description": "Find instructions for obtaining or updating a tax card and understanding income tax withholding."
+        },
+        "internationalCareers": {
+          "title": "International career opportunities",
+          "description": "Explore information about working in Finland and opportunities for international professionals."
+        },
+        "taxObligations": {
+          "title": "Understanding tax obligations",
+          "description": "Learn about tax returns, taxable income, and your responsibilities when working in Finland."
+        }
+      }
+    },
+    "faq": {
+      "badge": "Common Questions",
+      "title": "Frequently Asked Questions",
+      "description": "Find answers to common questions about employment and taxation in Finland.",
+      "items": {
+        "q1": {
+          "question": "How can I find a job in Finland?",
+          "answer": "You can search for job vacancies through Job Market Finland and other recruitment platforms. Job Market Finland also provides information about employment services and career guidance. Some positions require Finnish or Swedish language skills, while others may accept English."
+        },
+        "q2": {
+          "question": "What is a Finnish tax card?",
+          "answer": "A tax card (verokortti) contains information used to calculate tax withholding from your income. Employers generally need your tax card information to withhold the appropriate amount of tax from your salary. You can find instructions for obtaining or updating a tax card through Vero."
+        },
+        "q3": {
+          "question": "Can international students work in Finland?",
+          "answer": "International students may have the right to work in Finland, but the conditions depend on their residence permit and immigration status. Students holding a residence permit for studies generally have restrictions on the average number of working hours. Always check the current conditions of your permit through Migri."
+        },
+        "q4": {
+          "question": "Do I need to register as a jobseeker?",
+          "answer": "Registering as a jobseeker may be necessary to access certain employment services or unemployment-related support. The requirements depend on your situation. Job Market Finland provides information about registration and available services."
+        },
+        "q5": {
+          "question": "What is the difference between Job Market Finland and Work in Finland?",
+          "answer": "Job Market Finland is a national platform for job vacancies and employment services. Work in Finland focuses on attracting and supporting international professionals and employers interested in international recruitment."
+        },
+        "q6": {
+          "question": "How do I change my tax card?",
+          "answer": "If your income or circumstances change, you may need to request a revised tax card. Vero provides instructions for updating tax card information, including through the MyTax online service."
+        }
+      }
+    },
+    "notice": {
+      "title": "Important Information",
+      "description1": "FinGuide is an independent student research prototype and is not affiliated with Finnish government authorities. Information is provided for general guidance only.",
+      "description2": "Employment rights, residence permit conditions, taxation rules, and eligibility requirements may vary depending on your circumstances. Always verify current requirements with the relevant Finnish authority."
+    }
+  },
+
+  "educations": {
+    "hero": {
+      "back": "Back to Services",
+      "badge": "Public Services in Finland",
+      "titleFirst": "Education &",
+      "titleHighlight": "Integration",
+      "description1": "Education and integration play an important role in building a new life in Finland. Whether you are planning to study, develop your professional skills, learn Finnish, or understand Finnish society, finding the right information is an essential first step.",
+      "description2": "FinGuide helps international residents explore educational opportunities, understand the Finnish education system, and discover available integration and language learning services.",
+      "serviceCount": "3 Essential Services",
+      "officialResources": "Official Resources"
+    },
+    "serviceSection": {
+      "badge": "Explore Services",
+      "title": "Essential Education & Integration Services",
+      "description": "Explore the following services to understand where to find information about educational opportunities, qualification recognition, language learning, and integration support in Finland."
+    },
+    "serviceCards": {
+      "studyinfo": {
+        "category": "Education & Admissions",
+        "description": "Studyinfo (Opintopolku) is Finland's national education information and application service. It helps students explore study programmes, admission requirements, application periods, and educational opportunities offered by Finnish institutions.",
+        "question": "How can I find and apply for study programmes in Finland through Studyinfo?"
+      },
+      "edufi": {
+        "category": "Education System & Qualifications",
+        "description": "The Finnish National Agency for Education (EDUFI) provides information about Finland's education system, international education cooperation, and the recognition of foreign qualifications for certain purposes.",
+        "question": "How can I get my foreign educational qualifications recognised in Finland?"
+      },
+      "integration": {
+        "category": "Integration & Language Learning",
+        "description": "Integration services help newcomers understand Finnish society, explore language learning opportunities, and find guidance about education, employment, and everyday life. Services are provided through municipalities and other responsible organizations.",
+        "question": "What integration services and Finnish language courses are available for international residents in Finland?"
+      }
+    },
+    "responsibilities": {
+      "badge": "Finding the Right Service",
+      "title": "Who should you contact?",
+      "description": "Different organizations are responsible for education, qualification recognition, language training, and integration support. Here is a quick overview.",
+      "items": {
+        "studyProgrammes": {
+          "title": "Finding study programmes",
+          "authority": "Studyinfo",
+          "description": "Explore universities, universities of applied sciences, vocational education, and other educational opportunities."
+        },
+        "applications": {
+          "title": "Applying to educational institutions",
+          "authority": "Studyinfo & Educational Institutions",
+          "description": "Find admission requirements, application periods, and instructions for submitting applications."
+        },
+        "recognition": {
+          "title": "Recognition of foreign qualifications",
+          "authority": "EDUFI",
+          "description": "Find information about recognition decisions and the responsible authority for your qualification or profession."
+        },
+        "languageCourses": {
+          "title": "Finnish language learning",
+          "authority": "Municipalities & Education Providers",
+          "description": "Explore Finnish or Swedish language courses, integration training, and other learning opportunities."
+        },
+        "integrationGuidance": {
+          "title": "Integration guidance",
+          "authority": "Municipal Integration Services",
+          "description": "Find guidance about integration services, assessments, and individual integration plans where applicable."
+        },
+        "educationSystem": {
+          "title": "Understanding Finnish education",
+          "authority": "EDUFI",
+          "description": "Learn about the structure of Finland's education system and available educational pathways."
+        }
+      }
+    },
+    "languageLearning": {
+      "badge": "Language & Integration",
+      "title": "Learning Finnish can open new opportunities.",
+      "description1": "Learning Finnish or Swedish can make everyday communication easier and improve access to education, employment, and local services.",
+      "description2": "Language courses are available through different educational institutions, adult education centres, and other providers. Some newcomers may also be eligible for integration training.",
+      "link": "Explore Finnish language learning",
+      "cardTitle": "Ways to Learn Finnish",
+      "items": {
+        "university": {
+          "title": "University Language Courses",
+          "description": "Explore Finnish language courses offered by universities and universities of applied sciences."
+        },
+        "adultEducation": {
+          "title": "Adult Education Centres",
+          "description": "Find language courses offered by adult education institutions and local education providers."
+        },
+        "integrationTraining": {
+          "title": "Integration Training",
+          "description": "Eligible newcomers may access language and integration training through responsible public services."
+        },
+        "online": {
+          "title": "Online Learning",
+          "description": "Use online courses, digital resources, and independent learning materials to practise Finnish."
+        }
+      }
+    },
+    "faq": {
+      "badge": "Common Questions",
+      "title": "Frequently Asked Questions",
+      "description": "Find answers to common questions about studying, learning Finnish, and integration services in Finland.",
+      "items": {
+        "q1": {
+          "question": "How can I apply to universities in Finland?",
+          "answer": "You can explore higher education programmes and application information through Studyinfo. Depending on the programme, applications may be submitted through a joint application or a separate application process. Always check the institution's official admission requirements, application deadlines, and tuition fee information."
+        },
+        "q2": {
+          "question": "What is the difference between a university and a university of applied sciences?",
+          "answer": "Finnish universities generally emphasize scientific research and research-based education. Universities of applied sciences (UAS) focus on professionally oriented higher education, practical learning, and cooperation with working life. Both offer recognised higher education qualifications."
+        },
+        "q3": {
+          "question": "Can international residents study in English in Finland?",
+          "answer": "Yes. Many Finnish universities and universities of applied sciences offer degree programmes taught in English. Programme availability, admission requirements, tuition fees, and scholarship opportunities vary between institutions."
+        },
+        "q4": {
+          "question": "Where can I learn Finnish?",
+          "answer": "Finnish language courses are offered by adult education centres, educational institutions, private providers, and other organizations. Some newcomers may also access language training through integration services. Availability and eligibility depend on your municipality and personal circumstances."
+        },
+        "q5": {
+          "question": "What are integration services in Finland?",
+          "answer": "Integration services support eligible newcomers in settling into Finnish society. Depending on individual circumstances, they may include guidance, an assessment of skills and service needs, integration planning, language training, and support related to education or employment."
+        },
+        "q6": {
+          "question": "Do I need to recognise my foreign degree in Finland?",
+          "answer": "Not every foreign qualification requires a formal recognition decision. Recognition may be necessary for certain regulated professions, public-sector positions, or other specific purposes. EDUFI provides information about qualification recognition, while some professions are regulated by other competent authorities."
+        },
+        "q7": {
+          "question": "Can international students access Finnish language courses?",
+          "answer": "Yes. International students can explore Finnish language courses offered by their educational institutions and other providers. Some courses may be included in their degree programmes, while others may be available separately. Eligibility for publicly funded integration training depends on individual circumstances."
+        }
+      }
+    },
+    "notice": {
+      "title": "Important Information",
+      "description1": "FinGuide is an independent student research prototype and is not affiliated with Finnish government authorities. Information is provided for general guidance only.",
+      "description2": "Admission requirements, tuition fees, qualification recognition procedures, and integration service eligibility may vary depending on your circumstances. Always verify current information with the relevant educational institution or official authority."
+    }
+  },
+
+  "housing": {
+    "hero": {
+      "back": "Back to Services",
+      "badge": "Public Services in Finland",
+      "titleFirst": "Housing &",
+      "titleHighlight": "Everyday Life",
+      "description1": "Finding accommodation and managing everyday responsibilities are important parts of settling into life in Finland. International residents may need guidance about renting an apartment, using public transportation, accessing municipal services, and arranging essential household services.",
+      "description2": "FinGuide brings together practical information and useful resources to help you understand housing arrangements, local services, and everyday life in Finland.",
+      "serviceCount": "4 Essential Services",
+      "usefulResources": "Useful Resources"
+    },
+    "serviceSection": {
+      "badge": "Explore Services",
+      "title": "Essential Housing & Everyday Life Services",
+      "description": "Explore the following resources to find information about accommodation, municipal services, public transportation, and practical matters related to living in Finland."
+    },
+    "serviceCards": {
+      "municipalServices": {
+        "name": "Municipal Services",
+        "category": "Local Public Services",
+        "description": "Finnish municipalities provide local services such as libraries, recreational facilities, education, and community information. Suomi.fi can help you find public services and the relevant local authority.",
+        "question": "What municipal services are available to international residents in Finland?"
+      },
+      "housingGuidance": {
+        "name": "Housing Guidance",
+        "category": "Renting & Accommodation",
+        "description": "Find information about renting an apartment, tenancy agreements, rental deposits, tenant responsibilities, and practical matters related to housing in Finland.",
+        "question": "How can I rent an apartment in Finland, and what should I know before signing a rental agreement?"
+      },
+      "publicTransportation": {
+        "name": "Public Transportation",
+        "category": "Travel & Mobility",
+        "description": "Explore public transportation services, route planning, travel tickets, and information about buses, trains, trams, and other transport options. HSL serves the Helsinki metropolitan area.",
+        "question": "How does public transportation work in Finland, and how can I buy tickets?"
+      },
+      "everydayLifeGuidance": {
+        "name": "Everyday Life Guidance",
+        "category": "Practical Living",
+        "description": "Find practical guidance about banking, electricity, internet connections, consumer rights, and other everyday responsibilities when settling into life in Finland.",
+        "question": "What important things should I arrange when moving into my first apartment in Finland?"
+      }
+    },
+    "responsibilities": {
+      "badge": "Finding the Right Service",
+      "title": "Who should you contact?",
+      "description": "Different organizations provide housing, transportation, and everyday services. Here is a quick overview to help you identify the appropriate starting point.",
+      "items": {
+        "rentalAccommodation": {
+          "title": "Finding rental accommodation",
+          "authority": "Housing Providers & Rental Services",
+          "description": "Search for available apartments, compare rental conditions, and contact landlords or housing providers."
+        },
+        "tenancyAgreements": {
+          "title": "Understanding tenancy agreements",
+          "authority": "InfoFinland & Consumer Guidance",
+          "description": "Learn about rental agreements, deposits, housing responsibilities, and where to seek advice about housing disputes."
+        },
+        "localServices": {
+          "title": "Accessing local public services",
+          "authority": "Municipalities",
+          "description": "Find information about libraries, recreational facilities, local education, and community services."
+        },
+        "publicTransport": {
+          "title": "Using public transportation",
+          "authority": "Regional Transport Providers",
+          "description": "Find transport routes, schedules, ticket information, and travel guidance through your regional transport provider."
+        },
+        "utilities": {
+          "title": "Setting up electricity and internet",
+          "authority": "Utility & Internet Providers",
+          "description": "Arrange electricity and internet services when required by your housing agreement."
+        },
+        "consumerRights": {
+          "title": "Understanding consumer rights",
+          "authority": "Finnish Competition and Consumer Authority",
+          "description": "Find guidance about consumer protection, purchases, contracts, and resolving consumer-related problems."
+        }
+      }
+    },
+    "everydayChecklist": {
+      "badge": "Settling into Finland",
+      "title": "Make your everyday life easier.",
+      "description1": "Moving to a new country often involves learning unfamiliar procedures and arranging practical services.",
+      "description2": "From understanding rental agreements to finding local transportation, preparing a simple checklist can help you stay organized while settling into your new home.",
+      "linkText": "Explore everyday life guidance",
+      "checklistTitle": "New Resident Checklist",
+      "items": {
+        "rentalAgreement": {
+          "title": "Review Your Rental Agreement",
+          "description": "Understand rent, deposits, payment dates, and tenant responsibilities."
+        },
+        "address": {
+          "title": "Update Your Address",
+          "description": "Check whether you need to submit a moving notification and update your contact information."
+        },
+        "householdServices": {
+          "title": "Arrange Household Services",
+          "description": "Check electricity, internet, insurance, and other services required for your apartment."
+        },
+        "transportation": {
+          "title": "Explore Public Transportation",
+          "description": "Find local routes, ticket options, and travel information."
+        },
+        "municipalServices": {
+          "title": "Discover Municipal Services",
+          "description": "Explore libraries, recreational facilities, and other local services."
+        }
+      }
+    },
+    "faq": {
+      "badge": "Common Questions",
+      "title": "Frequently Asked Questions",
+      "description": "Find answers to common questions about housing, transportation, and everyday life in Finland.",
+      "items": {
+        "q1": {
+          "question": "How can I find an apartment in Finland?",
+          "answer": "You can search for rental apartments through housing companies, private landlords, municipal housing providers, and rental websites. Before applying, check the rent, location, rental deposit, contract conditions, and any additional costs."
+        },
+        "q2": {
+          "question": "What documents are needed to rent an apartment?",
+          "answer": "Requirements vary between landlords and housing providers. You may be asked for identification, contact information, proof of income, or other documents. Some housing providers may also review credit information. Always check the specific requirements before applying."
+        },
+        "q3": {
+          "question": "What is a rental deposit in Finland?",
+          "answer": "A rental deposit is security provided under a tenancy agreement. It may be used to cover unpaid rent or other justified costs under the agreement. Under Finnish residential tenancy law, agreed security cannot exceed the equivalent of three months' rent. Check the contract and document the apartment's condition when moving in."
+        },
+        "q4": {
+          "question": "How does public transportation work in Finland?",
+          "answer": "Public transportation varies by region. Larger cities commonly offer buses, and some regions also have trains, trams, metro services, or other transport options. Ticket prices, zones, and purchasing methods depend on the local transport provider."
+        },
+        "q5": {
+          "question": "What is HSL?",
+          "answer": "HSL (Helsinki Regional Transport Authority) organizes public transportation in the Helsinki metropolitan area. Its services include route planning, ticket information, and travel guidance for buses, trains, trams, the metro, and ferries within its network."
+        },
+        "q6": {
+          "question": "Do I need to arrange electricity and internet separately?",
+          "answer": "It depends on your housing agreement. Some apartments include certain utilities or internet services, while others require tenants to arrange their own electricity contract or internet connection. Check your tenancy agreement and ask the landlord or housing provider."
+        },
+        "q7": {
+          "question": "How do I register my new address in Finland?",
+          "answer": "When moving, you may need to submit a notification of move to update your address information. The official moving notification service provides instructions. Address registration and municipality of residence are separate matters, so check DVV guidance if you are unsure about your situation."
+        },
+        "q8": {
+          "question": "Where can I get help with housing problems?",
+          "answer": "If you experience problems with your rental accommodation, first review your tenancy agreement and contact your landlord or housing provider. Depending on the issue, tenant advisory services, legal advice services, or other relevant organizations may be able to help."
+        }
+      }
+    },
+    "notice": {
+      "title": "Important Information",
+      "description1": "FinGuide is an independent student research prototype and is not affiliated with Finnish government authorities. Information is provided for general guidance only.",
+      "description2": "Housing arrangements, rental conditions, municipal services, and transportation options vary depending on your location and personal circumstances. Always verify current requirements with the relevant service provider or authority."
+    }
+  },
+
+  "general": {
+    "hero": {
+      "back": "Back to Services",
+      "badge": "Public Services in Finland",
+      "titleFirst": "General",
+      "titleHighlight": "Information",
+      "description1": "Moving to a new country often means learning unfamiliar systems, understanding new responsibilities, and finding reliable information about everyday life.",
+      "description2": "FinGuide helps international residents discover useful information about Finnish society, public services, multilingual resources, and important steps for settling into life in Finland.",
+      "serviceCount": "4 Essential Resources",
+      "officialResources": "Multilingual Guidance"
+    },
+    "serviceSection": {
+      "badge": "Explore Resources",
+      "title": "Essential Information & Guidance",
+      "description": "Explore the following resources to understand Finnish public services, discover multilingual information, and find practical guidance about living in Finland."
+    },
+    "serviceCards": {
+      "infoFinland": {
+        "category": "Multilingual Information",
+        "description": "InfoFinland provides practical information about moving to Finland, residence, employment, education, healthcare, housing, and everyday life. Information is available in several languages.",
+        "question": "What is InfoFinland, and how can it help international residents?"
+      },
+      "suomi": {
+        "category": "Public Service Guidance",
+        "description": "Suomi.fi helps residents find information about Finnish public services, authorities, electronic identification, digital messages, and authorizations.",
+        "question": "How can I use Suomi.fi to find and access public services in Finland?"
+      },
+      "finland": {
+        "category": "Finnish Society & Culture",
+        "description": "Finland.fi is a resource for learning about Finnish society, culture, education, innovation, nature, and everyday life in Finland.",
+        "question": "What should newcomers know about Finnish society, culture, and everyday life?"
+      },
+      "newcomer": {
+        "category": "Getting Started in Finland",
+        "description": "Find practical information about important steps after arriving in Finland, including registration, housing, banking, healthcare, and other essential arrangements.",
+        "question": "What are the most important things I should do after arriving in Finland?"
+      }
+    },
+    "responsibilities": {
+      "badge": "Finding the Right Information",
+      "title": "Where should you start?",
+      "description": "Different information services serve different purposes. Here is a quick overview to help you find the right starting point.",
+      "items": {
+        "multilingual": {
+          "title": "Finding multilingual information",
+          "authority": "InfoFinland",
+          "description": "Explore practical guidance about Finnish services and everyday life in several languages."
+        },
+        "publicServices": {
+          "title": "Accessing public services",
+          "authority": "Suomi.fi",
+          "description": "Find public authorities, government services, and information about electronic identification."
+        },
+        "society": {
+          "title": "Understanding Finnish society",
+          "authority": "Finland.fi",
+          "description": "Learn about Finnish culture, social practices, education, and society."
+        },
+        "firstSteps": {
+          "title": "Planning your first steps",
+          "authority": "InfoFinland & Relevant Authorities",
+          "description": "Find information about registration, residence permits, housing, healthcare, and other important arrangements."
+        },
+        "correctAuthority": {
+          "title": "Finding the correct authority",
+          "authority": "Suomi.fi",
+          "description": "Identify relevant public organizations and find their official services and contact information."
+        },
+        "everyday": {
+          "title": "Understanding everyday responsibilities",
+          "authority": "InfoFinland",
+          "description": "Explore practical information about living, working, studying, and managing daily responsibilities in Finland."
+        }
+      }
+    },
+    "multilingualGuidance": {
+      "badge": "Multilingual Information",
+      "title": "Understanding services should be easier.",
+      "description1": "Language barriers can make public services difficult to understand, especially when navigating unfamiliar administrative procedures.",
+      "description2": "Several Finnish information services provide guidance in English and other languages. InfoFinland is particularly useful for newcomers looking for practical information in their preferred language.",
+      "link": "Explore multilingual information",
+      "cardTitle": "Finding Accessible Information",
+      "items": {
+        "resources": {
+          "title": "Multilingual Resources",
+          "description": "Look for official information available in English or other supported languages."
+        },
+        "instructions": {
+          "title": "Clear Service Instructions",
+          "description": "Identify the responsible authority and review the steps required for your situation."
+        },
+        "officialSources": {
+          "title": "Official Information Sources",
+          "description": "Verify important requirements through the relevant Finnish authority."
+        },
+        "localGuidance": {
+          "title": "Local Guidance",
+          "description": "Explore municipal advisory services and other support available in your area."
+        }
+      }
+    },
+    "newcomerChecklist": {
+      "badge": "Getting Started",
+      "title": "Your Newcomer Checklist",
+      "description": "Moving to Finland involves several practical arrangements. This checklist highlights common steps international residents may need to consider.",
+      "note": "This checklist is intended as general guidance. The steps you need to complete depend on your personal circumstances, residence status, and reason for moving to Finland.",
+      "items": {
+        "residence": {
+          "title": "Check Your Residence Status",
+          "description": "Understand the conditions of your residence permit or other legal basis for staying in Finland."
+        },
+        "registration": {
+          "title": "Register Your Personal Information",
+          "description": "Check whether you need to register with DVV or update your address and municipality of residence information."
+        },
+        "housing": {
+          "title": "Arrange Accommodation",
+          "description": "Review your rental agreement, housing costs, and practical arrangements for your home."
+        },
+        "banking": {
+          "title": "Explore Banking Services",
+          "description": "Find out what identification and documents banks require to open an account."
+        },
+        "healthcare": {
+          "title": "Understand Healthcare Access",
+          "description": "Check which healthcare services and insurance arrangements apply to your situation."
+        },
+        "taxes": {
+          "title": "Learn About Taxes and Employment",
+          "description": "Understand your right to work and check whether you need a Finnish tax card."
+        },
+        "localServices": {
+          "title": "Explore Local Services",
+          "description": "Find information about public transportation, libraries, education, and municipal services."
+        },
+        "language": {
+          "title": "Start Learning Finnish",
+          "description": "Explore language courses and other opportunities to learn Finnish or Swedish."
+        }
+      }
+    },
+    "faq": {
+      "badge": "Common Questions",
+      "title": "Frequently Asked Questions",
+      "description": "Find answers to common questions about public services, multilingual information, and settling into life in Finland.",
+      "items": {
+        "q1": {
+          "question": "What should I do first after arriving in Finland?",
+          "answer": "Your first steps depend on your residence status and reason for moving. Common tasks include checking residence permit conditions, registering personal information when required, arranging accommodation, obtaining access to banking services, and understanding healthcare arrangements. InfoFinland provides guidance for different situations."
+        },
+        "q2": {
+          "question": "Where can I find information about Finland in English?",
+          "answer": "Several official Finnish services provide information in English, including InfoFinland, Suomi.fi, Migri, DVV, Kela, and Vero. InfoFinland is particularly useful because it brings together practical information about living in Finland in several languages."
+        },
+        "q3": {
+          "question": "What is InfoFinland?",
+          "answer": "InfoFinland is a multilingual information service that provides guidance about moving to Finland, employment, education, housing, healthcare, family life, and everyday matters. It helps newcomers understand Finnish services and find relevant information."
+        },
+        "q4": {
+          "question": "What is Suomi.fi used for?",
+          "answer": "Suomi.fi provides information about Finnish public services and supports digital government functions such as electronic authorizations and official messages. Access to some electronic services requires supported identification methods."
+        },
+        "q5": {
+          "question": "Do I need a Finnish personal identity code?",
+          "answer": "A Finnish personal identity code is commonly used when accessing public and private services in Finland. Whether and how you obtain one depends on your circumstances. Migri, DVV, and the Finnish Tax Administration may issue personal identity codes in certain situations."
+        },
+        "q6": {
+          "question": "How can I open a bank account in Finland?",
+          "answer": "Banks have their own account-opening procedures and identification requirements. You may need valid identification and documents explaining your banking needs. Access to Finnish online banking credentials and strong electronic identification may involve additional requirements."
+        },
+        "q7": {
+          "question": "Can I access Finnish public services without speaking Finnish?",
+          "answer": "Many Finnish authorities provide information in English and sometimes other languages. However, language availability differs between services. InfoFinland can help you find multilingual information, and some authorities may provide interpretation or other language assistance when applicable."
+        },
+        "q8": {
+          "question": "Where can I get help if I do not know which authority to contact?",
+          "answer": "You can begin with InfoFinland or Suomi.fi to identify the appropriate service. Municipal advisory services may also help. FinGuide can provide general guidance and direct you to relevant official resources, but important information should always be verified with the responsible authority."
+        }
+      }
+    },
+    "notice": {
+      "title": "Important Information",
+      "description1": "FinGuide is an independent student research prototype and is not affiliated with Finnish government authorities. Information is provided for general guidance only.",
+      "description2": "Public service procedures, eligibility requirements, and administrative responsibilities may change. Always verify important information directly with the relevant Finnish authority or official service provider."
+    }
+  },
+
   "categories": {
     "immigration": {
       "title": "Immigration & Registration",

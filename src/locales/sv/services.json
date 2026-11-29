@@ -7,6 +7,204 @@
     "askAI": "Fråga FinGuide AI",
     "importantNotice": "Viktigt meddelande"
   },
+
+  "employment": {
+    "hero": {
+      "back": "Tillbaka till tjänsterna",
+      "badge": "Offentliga tjänster i Finland",
+      "titleFirst": "Sysselsättning och",
+      "titleHighlight": "beskattning",
+      "description1": "Att hitta arbete och förstå beskattningen är viktiga delar av att etablera sig i Finland. Internationella invånare kan behöva vägledning om jobbmöjligheter, sysselsättningstjänster, skattekort och skyldigheter som arbetstagare.",
+      "description2": "FinGuide hjälper dig att utforska de viktigaste tjänsterna för sysselsättning och beskattning i Finland och hänvisar till relevant officiell information.",
+      "serviceCount": "3 viktiga tjänster",
+      "officialResources": "Officiella informationskällor"
+    },
+    "serviceSection": {
+      "badge": "Utforska tjänster",
+      "title": "Viktiga tjänster för sysselsättning och beskattning",
+      "description": "Utforska tjänsterna nedan för att se var du kan söka jobb, få stöd för sysselsättning och hitta tillförlitlig information om beskattning i Finland."
+    },
+    "serviceCards": {
+      "jobMarket": {
+        "category": "Sysselsättningstjänster",
+        "description": "Jobbmarknaden (Job Market Finland, Työmarkkinatori) är Finlands nationella plattform för sysselsättningstjänster. Den hjälper arbetssökande att hitta lediga jobb, få karriärvägledning och information om sysselsättningstjänster och förfaranden vid arbetslöshet.",
+        "question": "Hur kan jag söka jobb och använda sysselsättningstjänster via Jobbmarknaden?"
+      },
+      "vero": {
+        "category": "Beskattning",
+        "description": "Skatteförvaltningen (Vero) ger information om skattekort, skattenummer, inkomstbeskattning, skattedeklarationer och skattskyldigheter för personer som bor eller arbetar i Finland.",
+        "question": "Hur ansöker jag om ett finländskt skattekort, och vad behöver jag veta om inkomstbeskattning?"
+      },
+      "workInFinland": {
+        "category": "Internationell sysselsättning",
+        "description": "Work in Finland ger internationella yrkespersoner som vill arbeta i Finland information om karriärmöjligheter, rekrytering och praktiska frågor om det finländska arbetslivet.",
+        "question": "Vilka resurser finns för internationella yrkespersoner som söker arbete i Finland?"
+      }
+    },
+    "responsibilities": {
+      "badge": "Hitta rätt tjänst",
+      "title": "Vem ska du kontakta?",
+      "description": "Olika organisationer erbjuder olika tjänster för sysselsättning och beskattning. Här är en kort översikt som hjälper dig att hitta rätt utgångspunkt.",
+      "items": {
+        "findingEmployment": {
+          "title": "Att hitta arbete",
+          "description": "Utforska lediga jobb, tjänster för arbetssökande, karriärvägledning och sysselsättningsstöd."
+        },
+        "taxCard": {
+          "title": "Att ansöka om skattekort",
+          "description": "Hitta anvisningar för att skaffa eller ändra ett skattekort och förstå förskottsinnehållning."
+        },
+        "internationalCareers": {
+          "title": "Internationella karriärmöjligheter",
+          "description": "Utforska information om att arbeta i Finland och möjligheter för internationella yrkespersoner."
+        },
+        "taxObligations": {
+          "title": "Att förstå skattskyldigheter",
+          "description": "Läs om skattedeklarationer, skattepliktiga inkomster och dina skyldigheter när du arbetar i Finland."
+        }
+      }
+    },
+    "faq": {
+      "badge": "Vanliga frågor",
+      "title": "Vanliga frågor och svar",
+      "description": "Svar på vanliga frågor om sysselsättning och beskattning i Finland.",
+      "items": {
+        "q1": {
+          "question": "Hur hittar jag ett jobb i Finland?",
+          "answer": "Du kan söka lediga jobb via Jobbmarknaden och andra rekryteringsplattformar. Jobbmarknaden ger också information om sysselsättningstjänster och karriärvägledning. Vissa jobb kräver kunskaper i finska eller svenska, medan engelska kan räcka för andra."
+        },
+        "q2": {
+          "question": "Vad är ett finländskt skattekort?",
+          "answer": "Ett skattekort (verokortti) innehåller uppgifter som används för att beräkna förskottsinnehållningen på din inkomst. Arbetsgivare behöver i regel dina skattekortsuppgifter för att dra av rätt skatt från lönen. Skatteförvaltningen ger anvisningar för att skaffa eller ändra skattekortet."
+        },
+        "q3": {
+          "question": "Får internationella studerande arbeta i Finland?",
+          "answer": "Internationella studerande kan ha rätt att arbeta i Finland, men villkoren beror på deras uppehållstillstånd och invandringsstatus. Uppehållstillstånd för studier har i allmänhet begränsningar för den genomsnittliga arbetstiden. Kontrollera alltid de aktuella villkoren för ditt tillstånd hos Migri."
+        },
+        "q4": {
+          "question": "Måste jag registrera mig som arbetssökande?",
+          "answer": "Registrering som arbetssökande kan behövas för att få tillgång till vissa sysselsättningstjänster eller stöd vid arbetslöshet. Kraven beror på din situation. Jobbmarknaden ger information om registrering och tillgängliga tjänster."
+        },
+        "q5": {
+          "question": "Vad är skillnaden mellan Job Market Finland och Work in Finland?",
+          "answer": "Jobbmarknaden är en nationell plattform för lediga jobb och sysselsättningstjänster. Work in Finland fokuserar på att locka och stödja internationella yrkespersoner och arbetsgivare som är intresserade av internationell rekrytering."
+        },
+        "q6": {
+          "question": "Hur ändrar jag mitt skattekort?",
+          "answer": "Om din inkomst eller dina omständigheter förändras kan du behöva ett ändrat skattekort. Skatteförvaltningen ger anvisningar om hur du uppdaterar uppgifterna, bland annat via e-tjänsten MinSkatt."
+        }
+      }
+    },
+    "notice": {
+      "title": "Viktig information",
+      "description1": "FinGuide är en självständig forskningsprototyp inom ett studentprojekt och är inte knuten till finländska myndigheter. Informationen ges endast som allmän vägledning.",
+      "description2": "Rätten att arbeta, villkoren för uppehållstillstånd, skatteregler och behörighetskrav kan variera beroende på din situation. Kontrollera alltid aktuella krav hos den berörda finländska myndigheten."
+    }
+  },
+
+  "healthcare": {
+    "hero": {
+      "back": "Tillbaka till tjänsterna",
+      "badge": "Offentliga tjänster i Finland",
+      "titleFirst": "Hälso- och sjukvård och",
+      "titleHighlight": "social trygghet",
+      "description1": "Att förstå hälso- och sjukvården och den sociala tryggheten är en viktig del av livet i Finland. Internationella invånare kan behöva information om vårdtjänster, sjukförsäkring, recept och ekonomiskt stöd.",
+      "description2": "FinGuide hjälper dig att utforska viktiga tjänster inom hälso- och sjukvård och social trygghet, förstå deras syften och hitta relevanta officiella informationskällor.",
+      "serviceCount": "3 viktiga tjänster",
+      "officialResources": "Officiella informationskällor"
+    },
+    "serviceSection": {
+      "badge": "Utforska tjänster",
+      "title": "Viktiga tjänster inom hälso- och sjukvård och social trygghet",
+      "description": "Utforska följande tjänster för att se var du hittar information om hälso- och sjukvård, sociala förmåner och digitala hälsotjänster i Finland."
+    },
+    "serviceCards": {
+      "kela": {
+        "category": "Social trygghet och förmåner",
+        "description": "Folkpensionsanstalten (FPA/Kela) ger information om social trygghet, sjukförsäkring, ersättningar, studiestöd, bostadsrelaterade förmåner och annat ekonomiskt stöd. Rätten till förmåner beror på din situation.",
+        "question": "Vilka FPA-förmåner och sjukförsäkringstjänster kan internationella invånare ha rätt till i Finland?"
+      },
+      "mykanta": {
+        "category": "Digitala patientuppgifter",
+        "description": "MittKanta (MyKanta/OmaKanta) är en webbtjänst där man kan se patientuppgifter, recept, laboratorieresultat och annan information som registrerats av vårdgivare.",
+        "question": "Hur kan jag använda MittKanta för att se mina patientuppgifter och recept i Finland?"
+      },
+      "omaolo": {
+        "category": "Digital hälsorådgivning",
+        "description": "Omaolo är en digital tjänst inom hälso- och socialvården som erbjuder symtombedömningar, egenvårdsråd och information om hur man hittar lämplig vård.",
+        "question": "Vad är Omaolo och hur kan jag använda tjänsten för att bedöma symtom eller få hälsoråd?"
+      }
+    },
+    "responsibilities": {
+      "badge": "Hitta rätt tjänst",
+      "title": "Vem ska du kontakta?",
+      "description": "Olika organisationer erbjuder olika tjänster inom hälso- och sjukvård och social trygghet. Här är en översikt som hjälper dig att hitta rätt utgångspunkt.",
+      "items": {
+        "kela": {
+          "title": "Social trygghet och ekonomiska förmåner",
+          "authority": "Kela",
+          "description": "Hitta information om sjukförsäkring, socialförsäkringsskydd och tillgängliga ekonomiska förmåner."
+        },
+        "mykanta": {
+          "title": "Tillgång till recept och patientjournaler",
+          "authority": "MyKanta",
+          "description": "Se registrerade recept, vårduppgifter och patientjournaler via den digitala tjänsten."
+        },
+        "omaolo": {
+          "title": "Symtombedömning och rådgivning",
+          "authority": "Omaolo",
+          "description": "Använd digitala symtombedömningar och egenvårdsråd för att förstå möjliga nästa steg."
+        },
+        "localHealthcare": {
+          "title": "Vårdtjänster och tidsbokning",
+          "authority": "Lokal vårdgivare",
+          "description": "Kontakta ditt välfärdsområde, företagshälsovården, studerandehälsovården eller en privat vårdgivare beroende på din situation och rätt till vård."
+        }
+      }
+    },
+    "faq": {
+      "badge": "Vanliga frågor",
+      "title": "Vanliga frågor och svar",
+      "description": "Hitta svar på vanliga frågor om hälso- och sjukvård och social trygghet i Finland.",
+      "items": {
+        "q1": {
+          "question": "Hur fungerar hälso- och sjukvården i Finland?",
+          "answer": "Hälso- och sjukvård i Finland erbjuds av offentliga och privata aktörer. Den offentliga vården organiseras huvudsakligen av välfärdsområdena. Tillgång och avgifter beror på din situation, bland annat hemkommun och rätt till vård. Företagshälsovård och studerandehälsovård kan också vara tillgängliga."
+        },
+        "q2": {
+          "question": "Kan internationella studerande använda den offentliga vården i Finland?",
+          "answer": "Internationella studerandes tillgång till vård varierar beroende på utbildning, uppehållsstatus och rätt till tjänster. Studerande som avlägger vissa högskoleexamina kan ha rätt att använda Studenternas hälsovårdsstiftelses tjänster (SHVS/FSHS/YTHS). Kontrollera vårdgivarens behörighetsvillkor."
+        },
+        "q3": {
+          "question": "Vad är Kela och kan internationella invånare få förmåner?",
+          "answer": "Kela är Finlands socialförsäkringsinstitution. Den administrerar flera sociala förmåner och tjänster kopplade till sjukförsäkring. Rätten till förmåner beror bland annat på bosättning, arbete, invandringsstatus och den aktuella förmånen."
+        },
+        "q4": {
+          "question": "Vad är MyKanta?",
+          "answer": "MyKanta är en digital tjänst där man kan se recept och vårduppgifter som lagrats i Kanta-tjänsterna. Tillgång kräver vanligtvis godkänd elektronisk identifiering."
+        },
+        "q5": {
+          "question": "Hur hittar jag en läkare i Finland?",
+          "answer": "Du kan kontakta den offentliga vårdgivaren i ditt område om du har rätt att använda dess tjänster. Beroende på din situation kan du också ha tillgång till företagshälsovård, studerandehälsovård eller privat vård. Omaolo kan hjälpa dig att bedöma symtom och hitta lämpliga nästa steg."
+        },
+        "q6": {
+          "question": "Vad ska jag göra vid ett medicinskt nödläge?",
+          "answer": "Vid en livshotande nödsituation i Finland ska du ringa 112. Vid brådskande men inte livshotande hälsoproblem kan du få råd via Jourhjälpen 116117 där tjänsten finns, eller kontakta lämplig jourmottagning."
+        }
+      }
+    },
+    "emergency": {
+      "title": "Information om medicinska nödsituationer",
+      "description1": "Vid en livshotande nödsituation i Finland ska du omedelbart ringa 112.",
+      "description2": "Vid brådskande men inte livshotande hälsoproblem kan Jourhjälpen 116117 ge råd där tjänsten finns."
+    },
+    "notice": {
+      "title": "Viktig information",
+      "description1": "FinGuide är en oberoende prototyp inom ett studentforskningsprojekt och är inte knuten till finländska myndigheter. Informationen ges endast som allmän vägledning.",
+      "description2": "Tillgång till vård, försäkringsskydd och rätt till social trygghet beror på individuella omständigheter. Kontrollera alltid aktuella krav hos ansvarig myndighet eller vårdgivare."
+    }
+  },
+
   "immigrations": {
     "hero": {
       "back": "Tillbaka till tjänsterna",
@@ -101,6 +299,487 @@
       "description2": "Kontrollera alltid officiella krav, behörighetsvillkor och ansökningsförfaranden direkt hos den berörda finländska myndigheten."
     }
   },
+
+  "educations": {
+    "hero": {
+      "back": "Tillbaka till tjänster",
+      "badge": "Offentliga tjänster i Finland",
+      "titleFirst": "Utbildning och",
+      "titleHighlight": "integration",
+      "description1": "Utbildning och integration spelar en viktig roll när man bygger upp ett nytt liv i Finland. Oavsett om du planerar att studera, utveckla dina yrkeskunskaper, lära dig finska eller förstå det finländska samhället är det första viktiga steget att hitta rätt information.",
+      "description2": "FinGuide hjälper internationella invånare att utforska utbildningsmöjligheter, förstå Finlands utbildningssystem och hitta tillgängliga integrations- och språktjänster.",
+      "serviceCount": "3 viktiga tjänster",
+      "officialResources": "Officiella informationskällor"
+    },
+    "serviceSection": {
+      "badge": "Utforska tjänster",
+      "title": "Viktiga tjänster för utbildning och integration",
+      "description": "Utforska följande tjänster för att få veta var du hittar information om utbildningsmöjligheter, erkännande av examina, språkinlärning och integrationsstöd i Finland."
+    },
+    "serviceCards": {
+      "studyinfo": {
+        "category": "Utbildning och antagning",
+        "description": "Studyinfo (Opintopolku) är Finlands nationella tjänst för utbildningsinformation och ansökningar. Där kan studerande utforska utbildningar, antagningskrav, ansökningstider och utbildningsmöjligheter vid finländska läroanstalter.",
+        "question": "Hur hittar jag och söker till utbildningar i Finland via Studyinfo?"
+      },
+      "edufi": {
+        "category": "Utbildningssystem och examina",
+        "description": "Utbildningsstyrelsen (EDUFI) ger information om Finlands utbildningssystem, internationellt utbildningssamarbete och erkännande av utländska examina för vissa ändamål.",
+        "question": "Hur kan jag få mina utländska utbildningsmeriter erkända i Finland?"
+      },
+      "integration": {
+        "category": "Integration och språkinlärning",
+        "description": "Integrationstjänster hjälper nyanlända att förstå det finländska samhället, hitta möjligheter att lära sig språk och få vägledning om utbildning, arbete och vardagsliv. Tjänsterna erbjuds av kommuner och andra ansvariga aktörer.",
+        "question": "Vilka integrationstjänster och kurser i finska finns för internationella invånare i Finland?"
+      }
+    },
+    "responsibilities": {
+      "badge": "Hitta rätt tjänst",
+      "title": "Vem ska du kontakta?",
+      "description": "Olika organisationer ansvarar för utbildning, erkännande av examina, språkutbildning och integrationsstöd. Här är en kort översikt.",
+      "items": {
+        "studyProgrammes": {
+          "title": "Hitta utbildningar",
+          "authority": "Studyinfo",
+          "description": "Utforska universitet, yrkeshögskolor, yrkesutbildning och andra utbildningsmöjligheter."
+        },
+        "applications": {
+          "title": "Ansöka till läroanstalter",
+          "authority": "Studyinfo och läroanstalter",
+          "description": "Hitta antagningskrav, ansökningstider och anvisningar för att skicka in ansökningar."
+        },
+        "recognition": {
+          "title": "Erkännande av utländska examina",
+          "authority": "EDUFI",
+          "description": "Hitta information om erkännandebeslut och vilken myndighet som ansvarar för din examen eller ditt yrke."
+        },
+        "languageCourses": {
+          "title": "Att lära sig finska",
+          "authority": "Kommuner och utbildningsanordnare",
+          "description": "Utforska kurser i finska eller svenska, integrationsutbildning och andra möjligheter att lära sig."
+        },
+        "integrationGuidance": {
+          "title": "Integrationsvägledning",
+          "authority": "Kommunala integrationstjänster",
+          "description": "Få vägledning om integrationstjänster, bedömningar och individuella integrationsplaner när det är aktuellt."
+        },
+        "educationSystem": {
+          "title": "Förstå det finländska utbildningssystemet",
+          "authority": "EDUFI",
+          "description": "Lär dig om hur Finlands utbildningssystem är uppbyggt och vilka utbildningsvägar som finns."
+        }
+      }
+    },
+    "languageLearning": {
+      "badge": "Språk och integration",
+      "title": "Att lära sig finska kan öppna nya möjligheter.",
+      "description1": "Att lära sig finska eller svenska kan underlätta vardagskommunikationen och förbättra tillgången till utbildning, arbete och lokala tjänster.",
+      "description2": "Språkkurser erbjuds av olika läroanstalter, vuxenutbildningscentrum och andra anordnare. Vissa nyanlända kan också ha rätt till integrationsutbildning.",
+      "link": "Utforska möjligheter att lära dig finska",
+      "cardTitle": "Sätt att lära sig finska",
+      "items": {
+        "university": {
+          "title": "Språkkurser vid högskolor",
+          "description": "Utforska kurser i finska som erbjuds av universitet och yrkeshögskolor."
+        },
+        "adultEducation": {
+          "title": "Vuxenutbildningscentrum",
+          "description": "Hitta språkkurser hos vuxenutbildningsinstitutioner och lokala utbildningsanordnare."
+        },
+        "integrationTraining": {
+          "title": "Integrationsutbildning",
+          "description": "Nyanlända som uppfyller villkoren kan få språk- och integrationsutbildning via ansvariga offentliga tjänster."
+        },
+        "online": {
+          "title": "Studier på nätet",
+          "description": "Öva finska med nätkurser, digitala resurser och material för självstudier."
+        }
+      }
+    },
+    "faq": {
+      "badge": "Vanliga frågor",
+      "title": "Vanliga frågor och svar",
+      "description": "Hitta svar på vanliga frågor om studier, att lära sig finska och integrationstjänster i Finland.",
+      "items": {
+        "q1": {
+          "question": "Hur kan jag söka till universitet i Finland?",
+          "answer": "Du kan utforska högskoleutbildningar och ansökningsinformation via Studyinfo. Beroende på utbildningen sker ansökan genom gemensam ansökan eller separat antagning. Kontrollera alltid läroanstaltens officiella antagningskrav, tidsfrister och studieavgifter."
+        },
+        "q2": {
+          "question": "Vad är skillnaden mellan universitet och yrkeshögskola?",
+          "answer": "Finländska universitet betonar i allmänhet vetenskaplig forskning och forskningsbaserad undervisning. Yrkeshögskolor fokuserar på arbetslivsinriktad högre utbildning, praktiskt lärande och samarbete med arbetslivet. Båda erbjuder erkända högskoleexamina."
+        },
+        "q3": {
+          "question": "Kan internationella invånare studera på engelska i Finland?",
+          "answer": "Ja. Många finländska universitet och yrkeshögskolor erbjuder examensprogram på engelska. Utbud, antagningskrav, studieavgifter och stipendiemöjligheter varierar mellan läroanstalter."
+        },
+        "q4": {
+          "question": "Var kan jag lära mig finska?",
+          "answer": "Kurser i finska erbjuds av vuxenutbildningscentrum, läroanstalter, privata anordnare och andra organisationer. Vissa nyanlända kan också få språkutbildning via integrationstjänster. Tillgång och behörighet beror på kommun och personliga omständigheter."
+        },
+        "q5": {
+          "question": "Vad är integrationstjänster i Finland?",
+          "answer": "Integrationstjänster stöder nyanlända som har rätt till tjänsterna att etablera sig i det finländska samhället. Beroende på situationen kan de omfatta vägledning, bedömning av kompetens och servicebehov, integrationsplanering, språkutbildning och stöd för utbildning eller arbete."
+        },
+        "q6": {
+          "question": "Måste jag få min utländska examen erkänd i Finland?",
+          "answer": "Alla utländska examina kräver inte ett formellt erkännandebeslut. Erkännande kan behövas för vissa reglerade yrken, offentliga tjänster eller andra särskilda ändamål. EDUFI ger information om erkännande av examina, medan andra behöriga myndigheter ansvarar för vissa yrken."
+        },
+        "q7": {
+          "question": "Kan internationella studerande delta i kurser i finska?",
+          "answer": "Ja. Internationella studerande kan utforska kurser i finska vid sina läroanstalter och hos andra anordnare. Vissa kurser kan ingå i examen medan andra erbjuds separat. Rätten till offentligt finansierad integrationsutbildning beror på individuella omständigheter."
+        }
+      }
+    },
+    "notice": {
+      "title": "Viktig information",
+      "description1": "FinGuide är en oberoende prototyp inom ett studentforskningsprojekt och har ingen anknytning till finländska myndigheter. Informationen ges endast som allmän vägledning.",
+      "description2": "Antagningskrav, studieavgifter, förfaranden för erkännande av examina och behörighet till integrationstjänster kan variera beroende på dina omständigheter. Kontrollera alltid aktuell information hos läroanstalten eller behörig myndighet."
+    }
+  },
+
+  "housing": {
+    "hero": {
+      "back": "Tillbaka till tjänsterna",
+      "badge": "Offentliga tjänster i Finland",
+      "titleFirst": "Boende och",
+      "titleHighlight": "vardagsliv",
+      "description1": "Att hitta bostad och sköta vardagliga ärenden är viktiga delar av att etablera sig i Finland. Internationella invånare kan behöva vägledning om att hyra bostad, använda kollektivtrafik, få tillgång till kommunala tjänster och ordna nödvändiga hushållstjänster.",
+      "description2": "FinGuide samlar praktisk information och användbara resurser om boende, lokala tjänster och vardagslivet i Finland.",
+      "serviceCount": "4 viktiga tjänster",
+      "usefulResources": "Användbara resurser"
+    },
+    "serviceSection": {
+      "badge": "Utforska tjänster",
+      "title": "Viktiga tjänster för boende och vardagsliv",
+      "description": "Utforska följande resurser för information om bostäder, kommunala tjänster, kollektivtrafik och praktiska frågor i Finland."
+    },
+    "serviceCards": {
+      "municipalServices": {
+        "name": "Kommunala tjänster",
+        "category": "Lokala offentliga tjänster",
+        "description": "Finländska kommuner erbjuder bland annat bibliotek, fritidsanläggningar, utbildning och samhällsinformation. Suomi.fi hjälper dig att hitta offentliga tjänster och rätt lokal myndighet.",
+        "question": "Vilka kommunala tjänster finns för internationella invånare i Finland?"
+      },
+      "housingGuidance": {
+        "name": "Boenderådgivning",
+        "category": "Hyra och boende",
+        "description": "Hitta information om att hyra bostad, hyresavtal, hyresdepositioner, hyresgästens ansvar och praktiska boendefrågor i Finland.",
+        "question": "Hur hyr jag en bostad i Finland och vad bör jag veta innan jag skriver under ett hyresavtal?"
+      },
+      "publicTransportation": {
+        "name": "Kollektivtrafik",
+        "category": "Resor och mobilitet",
+        "description": "Utforska kollektivtrafik, reseplanering, biljetter samt bussar, tåg, spårvagnar och andra färdsätt. HSL trafikerar Helsingforsregionen.",
+        "question": "Hur fungerar kollektivtrafiken i Finland och hur köper jag biljetter?"
+      },
+      "everydayLifeGuidance": {
+        "name": "Vägledning för vardagslivet",
+        "category": "Praktiskt vardagsliv",
+        "description": "Få praktisk vägledning om bankärenden, el, internetanslutningar, konsumenträttigheter och andra vardagliga skyldigheter när du bosätter dig i Finland.",
+        "question": "Vad behöver jag ordna när jag flyttar in i min första bostad i Finland?"
+      }
+    },
+    "responsibilities": {
+      "badge": "Hitta rätt tjänst",
+      "title": "Vem ska du kontakta?",
+      "description": "Olika organisationer erbjuder tjänster inom boende, transport och vardagsliv. Här finns en kort översikt som hjälper dig att hitta rätt utgångspunkt.",
+      "items": {
+        "rentalAccommodation": {
+          "title": "Hitta en hyresbostad",
+          "authority": "Bostadsleverantörer och uthyrningstjänster",
+          "description": "Sök lediga bostäder, jämför hyresvillkor och kontakta hyresvärdar eller bostadsleverantörer."
+        },
+        "tenancyAgreements": {
+          "title": "Förstå hyresavtal",
+          "authority": "InfoFinland och konsumentrådgivning",
+          "description": "Lär dig om hyresavtal, depositioner, ansvar i boendet och var du kan få råd vid bostadstvister."
+        },
+        "localServices": {
+          "title": "Använda lokala offentliga tjänster",
+          "authority": "Kommuner",
+          "description": "Hitta information om bibliotek, fritidsanläggningar, lokal utbildning och samhällstjänster."
+        },
+        "publicTransport": {
+          "title": "Använda kollektivtrafiken",
+          "authority": "Regionala trafikoperatörer",
+          "description": "Hitta rutter, tidtabeller, biljetter och reseinformation hos din regionala trafikoperatör."
+        },
+        "utilities": {
+          "title": "Ordna el och internet",
+          "authority": "El- och internetleverantörer",
+          "description": "Ordna el och internet när ditt hyresavtal kräver det."
+        },
+        "consumerRights": {
+          "title": "Förstå konsumenträttigheter",
+          "authority": "Konkurrens- och konsumentverket",
+          "description": "Få vägledning om konsumentskydd, köp, avtal och lösningar på konsumentproblem."
+        }
+      }
+    },
+    "everydayChecklist": {
+      "badge": "Etablera dig i Finland",
+      "title": "Gör vardagen enklare.",
+      "description1": "Att flytta till ett nytt land innebär ofta att lära sig nya rutiner och ordna praktiska tjänster.",
+      "description2": "Från hyresavtal till lokaltrafik: en enkel checklista hjälper dig att hålla ordning när du flyttar in i ditt nya hem.",
+      "linkText": "Utforska vägledning för vardagslivet",
+      "checklistTitle": "Checklista för nya invånare",
+      "items": {
+        "rentalAgreement": {
+          "title": "Granska ditt hyresavtal",
+          "description": "Förstå hyran, depositionen, betalningsdagarna och hyresgästens ansvar."
+        },
+        "address": {
+          "title": "Uppdatera din adress",
+          "description": "Kontrollera om du behöver göra en flyttanmälan och uppdatera dina kontaktuppgifter."
+        },
+        "householdServices": {
+          "title": "Ordna hushållstjänster",
+          "description": "Kontrollera el, internet, försäkring och andra tjänster som behövs i bostaden."
+        },
+        "transportation": {
+          "title": "Utforska kollektivtrafiken",
+          "description": "Hitta lokala rutter, biljettalternativ och reseinformation."
+        },
+        "municipalServices": {
+          "title": "Upptäck kommunala tjänster",
+          "description": "Utforska bibliotek, fritidsanläggningar och andra lokala tjänster."
+        }
+      }
+    },
+    "faq": {
+      "badge": "Vanliga frågor",
+      "title": "Vanliga frågor och svar",
+      "description": "Svar på vanliga frågor om boende, transport och vardagsliv i Finland.",
+      "items": {
+        "q1": {
+          "question": "Hur hittar jag en bostad i Finland?",
+          "answer": "Du kan söka hyresbostäder hos bostadsbolag, privata hyresvärdar, kommunala bostadsleverantörer och uthyrningswebbplatser. Kontrollera hyran, läget, depositionen, avtalsvillkoren och eventuella extra kostnader innan du ansöker."
+        },
+        "q2": {
+          "question": "Vilka dokument behövs för att hyra en bostad?",
+          "answer": "Kraven varierar mellan hyresvärdar. Du kan behöva visa identitetshandling, kontaktuppgifter, inkomstintyg eller andra dokument. Vissa hyresvärdar kontrollerar också kredituppgifter. Kontrollera kraven innan du ansöker."
+        },
+        "q3": {
+          "question": "Vad är en hyresdeposition i Finland?",
+          "answer": "En hyresdeposition är en säkerhet enligt hyresavtalet. Den kan användas för obetald hyra eller andra motiverade kostnader enligt avtalet. Enligt Finlands lag om hyra av bostadslägenhet får den avtalade säkerheten inte överstiga tre månaders hyra. Kontrollera avtalet och dokumentera bostadens skick vid inflyttningen."
+        },
+        "q4": {
+          "question": "Hur fungerar kollektivtrafiken i Finland?",
+          "answer": "Kollektivtrafiken varierar mellan regioner. Större städer har vanligtvis bussar och vissa områden även tåg, spårvagnar, metro eller andra alternativ. Biljettpriser, zoner och köpmetoder beror på den lokala trafikoperatören."
+        },
+        "q5": {
+          "question": "Vad är HSL?",
+          "answer": "HSL (Helsingforsregionens trafik) organiserar kollektivtrafiken i Helsingforsregionen. Tjänsterna omfattar reseplanering, biljettinformation och vägledning för bussar, tåg, spårvagnar, metro och färjor inom nätverket."
+        },
+        "q6": {
+          "question": "Måste jag ordna el och internet separat?",
+          "answer": "Det beror på ditt hyresavtal. I vissa bostäder ingår vissa nyttigheter eller internet, medan hyresgästen i andra behöver teckna egna avtal för el eller internet. Kontrollera avtalet och fråga hyresvärden."
+        },
+        "q7": {
+          "question": "Hur registrerar jag min nya adress i Finland?",
+          "answer": "När du flyttar kan du behöva göra en flyttanmälan för att uppdatera din adress. Den officiella flyttanmälningstjänsten ger anvisningar. Adressregistrering och hemkommun är olika frågor, så kontrollera DVV:s anvisningar vid behov."
+        },
+        "q8": {
+          "question": "Var kan jag få hjälp med bostadsproblem?",
+          "answer": "Om du får problem med din hyresbostad, läs först hyresavtalet och kontakta hyresvärden. Beroende på problemet kan hyresgästrådgivning, juridisk rådgivning eller andra organisationer hjälpa."
+        }
+      }
+    },
+    "notice": {
+      "title": "Viktig information",
+      "description1": "FinGuide är en självständig forskningsprototyp skapad av en studerande och har ingen koppling till finländska myndigheter. Informationen ges endast som allmän vägledning.",
+      "description2": "Boendearrangemang, hyresvillkor, kommunala tjänster och transportmöjligheter varierar beroende på plats och personliga omständigheter. Kontrollera alltid aktuella krav hos rätt tjänsteleverantör eller myndighet."
+    }
+  },
+
+  "general": {
+    "hero": {
+      "back": "Tillbaka till tjänster",
+      "badge": "Offentliga tjänster i Finland",
+      "titleFirst": "Allmän",
+      "titleHighlight": "information",
+      "description1": "Att flytta till ett nytt land innebär ofta att lära sig nya system, förstå nya skyldigheter och hitta tillförlitlig information om vardagslivet.",
+      "description2": "FinGuide hjälper internationella invånare att hitta användbar information om det finländska samhället, offentliga tjänster, flerspråkiga resurser och viktiga steg för att etablera sig i Finland.",
+      "serviceCount": "4 viktiga informationsresurser",
+      "officialResources": "Flerspråkig vägledning"
+    },
+    "serviceSection": {
+      "badge": "Utforska resurser",
+      "title": "Viktig information och vägledning",
+      "description": "Utforska följande resurser för att förstå Finlands offentliga tjänster, hitta flerspråkig information och få praktisk vägledning om livet i Finland."
+    },
+    "serviceCards": {
+      "infoFinland": {
+        "category": "Flerspråkig information",
+        "description": "InfoFinland erbjuder praktisk information om att flytta till Finland, uppehåll, arbete, utbildning, hälso- och sjukvård, boende och vardagsliv. Informationen finns på flera språk.",
+        "question": "Vad är InfoFinland och hur kan tjänsten hjälpa internationella invånare?"
+      },
+      "suomi": {
+        "category": "Vägledning om offentliga tjänster",
+        "description": "Suomi.fi hjälper invånare att hitta information om finländska offentliga tjänster, myndigheter, elektronisk identifiering, digitala meddelanden och fullmakter.",
+        "question": "Hur kan jag använda Suomi.fi för att hitta och använda offentliga tjänster i Finland?"
+      },
+      "finland": {
+        "category": "Det finländska samhället och kulturen",
+        "description": "Finland.fi är en resurs för att lära sig om det finländska samhället, kulturen, utbildningen, innovationer, naturen och vardagslivet i Finland.",
+        "question": "Vad bör nyinflyttade känna till om det finländska samhället, kulturen och vardagslivet?"
+      },
+      "newcomer": {
+        "category": "Kom igång i Finland",
+        "description": "Hitta praktisk information om viktiga steg efter ankomsten till Finland, bland annat registrering, boende, banktjänster, hälso- och sjukvård och andra nödvändiga arrangemang.",
+        "question": "Vilka är de viktigaste sakerna jag bör göra efter att jag har anlänt till Finland?"
+      }
+    },
+    "responsibilities": {
+      "badge": "Hitta rätt information",
+      "title": "Var ska du börja?",
+      "description": "Olika informationstjänster har olika syften. Här är en kort översikt som hjälper dig att hitta rätt utgångspunkt.",
+      "items": {
+        "multilingual": {
+          "title": "Hitta flerspråkig information",
+          "authority": "InfoFinland",
+          "description": "Utforska praktisk vägledning om finländska tjänster och vardagsliv på flera språk."
+        },
+        "publicServices": {
+          "title": "Använda offentliga tjänster",
+          "authority": "Suomi.fi",
+          "description": "Hitta myndigheter, offentliga tjänster och information om elektronisk identifiering."
+        },
+        "society": {
+          "title": "Förstå det finländska samhället",
+          "authority": "Finland.fi",
+          "description": "Lär dig om finländsk kultur, sociala seder, utbildning och samhälle."
+        },
+        "firstSteps": {
+          "title": "Planera dina första steg",
+          "authority": "InfoFinland och berörda myndigheter",
+          "description": "Hitta information om registrering, uppehållstillstånd, boende, hälso- och sjukvård och andra viktiga arrangemang."
+        },
+        "correctAuthority": {
+          "title": "Hitta rätt myndighet",
+          "authority": "Suomi.fi",
+          "description": "Identifiera relevanta offentliga organisationer och hitta deras officiella tjänster och kontaktuppgifter."
+        },
+        "everyday": {
+          "title": "Förstå vardagens skyldigheter",
+          "authority": "InfoFinland",
+          "description": "Utforska praktisk information om att bo, arbeta, studera och hantera vardagliga skyldigheter i Finland."
+        }
+      }
+    },
+    "multilingualGuidance": {
+      "badge": "Flerspråkig information",
+      "title": "Det borde vara enklare att förstå tjänster.",
+      "description1": "Språkbarriärer kan göra offentliga tjänster svåra att förstå, särskilt när man behöver hantera obekanta administrativa förfaranden.",
+      "description2": "Flera finländska informationstjänster erbjuder vägledning på engelska och andra språk. InfoFinland är särskilt användbart för nyinflyttade som söker praktisk information på sitt föredragna språk.",
+      "link": "Utforska flerspråkig information",
+      "cardTitle": "Hitta tillgänglig information",
+      "items": {
+        "resources": {
+          "title": "Flerspråkiga resurser",
+          "description": "Sök efter officiell information som finns på engelska eller andra språk som stöds."
+        },
+        "instructions": {
+          "title": "Tydliga tjänsteanvisningar",
+          "description": "Identifiera ansvarig myndighet och gå igenom de steg som krävs i din situation."
+        },
+        "officialSources": {
+          "title": "Officiella informationskällor",
+          "description": "Kontrollera viktiga krav hos den berörda finländska myndigheten."
+        },
+        "localGuidance": {
+          "title": "Lokal vägledning",
+          "description": "Utforska kommunala rådgivningstjänster och annat stöd som finns i ditt område."
+        }
+      }
+    },
+    "newcomerChecklist": {
+      "badge": "Kom igång",
+      "title": "Checklista för nyinflyttade",
+      "description": "Att flytta till Finland innebär flera praktiska arrangemang. Den här checklistan lyfter fram vanliga steg som internationella invånare kan behöva överväga.",
+      "note": "Den här checklistan är avsedd som allmän vägledning. Vilka steg du behöver genomföra beror på dina personliga omständigheter, din uppehållsstatus och anledningen till att du flyttar till Finland.",
+      "items": {
+        "residence": {
+          "title": "Kontrollera din uppehållsstatus",
+          "description": "Förstå villkoren för ditt uppehållstillstånd eller annan laglig grund för att vistas i Finland."
+        },
+        "registration": {
+          "title": "Registrera dina personuppgifter",
+          "description": "Kontrollera om du behöver registrera dig hos DVV eller uppdatera din adress och dina hemkommunsuppgifter."
+        },
+        "housing": {
+          "title": "Ordna boende",
+          "description": "Gå igenom ditt hyresavtal, dina boendekostnader och praktiska arrangemang för ditt hem."
+        },
+        "banking": {
+          "title": "Utforska banktjänster",
+          "description": "Ta reda på vilka identitetshandlingar och dokument bankerna kräver för att öppna ett konto."
+        },
+        "healthcare": {
+          "title": "Förstå din tillgång till hälso- och sjukvård",
+          "description": "Kontrollera vilka hälso- och sjukvårdstjänster och försäkringsarrangemang som gäller för din situation."
+        },
+        "taxes": {
+          "title": "Lär dig om beskattning och arbete",
+          "description": "Förstå din rätt att arbeta och kontrollera om du behöver ett finländskt skattekort."
+        },
+        "localServices": {
+          "title": "Utforska lokala tjänster",
+          "description": "Hitta information om kollektivtrafik, bibliotek, utbildning och kommunala tjänster."
+        },
+        "language": {
+          "title": "Börja lära dig finska",
+          "description": "Utforska språkkurser och andra möjligheter att lära dig finska eller svenska."
+        }
+      }
+    },
+    "faq": {
+      "badge": "Vanliga frågor",
+      "title": "Vanliga frågor och svar",
+      "description": "Hitta svar på vanliga frågor om offentliga tjänster, flerspråkig information och att etablera sig i Finland.",
+      "items": {
+        "q1": {
+          "question": "Vad ska jag göra först efter att jag har anlänt till Finland?",
+          "answer": "Dina första steg beror på din uppehållsstatus och anledningen till att du flyttar. Vanliga uppgifter är att kontrollera villkoren för uppehållstillståndet, registrera personuppgifter vid behov, ordna boende, få tillgång till banktjänster och förstå hur hälso- och sjukvården fungerar. InfoFinland erbjuder vägledning för olika situationer."
+        },
+        "q2": {
+          "question": "Var kan jag hitta information om Finland på engelska?",
+          "answer": "Flera officiella finländska tjänster erbjuder information på engelska, bland annat InfoFinland, Suomi.fi, Migri, DVV, FPA och Skatteförvaltningen. InfoFinland är särskilt användbart eftersom tjänsten samlar praktisk information om livet i Finland på flera språk."
+        },
+        "q3": {
+          "question": "Vad är InfoFinland?",
+          "answer": "InfoFinland är en flerspråkig informationstjänst som ger vägledning om att flytta till Finland, arbete, utbildning, boende, hälso- och sjukvård, familjeliv och vardagsfrågor. Den hjälper nyinflyttade att förstå finländska tjänster och hitta relevant information."
+        },
+        "q4": {
+          "question": "Vad används Suomi.fi till?",
+          "answer": "Suomi.fi ger information om finländska offentliga tjänster och stöder digitala myndighetsfunktioner, såsom elektroniska fullmakter och officiella meddelanden. Tillgång till vissa elektroniska tjänster kräver godkända identifieringsmetoder."
+        },
+        "q5": {
+          "question": "Behöver jag en finländsk personbeteckning?",
+          "answer": "En finländsk personbeteckning används ofta för att få tillgång till offentliga och privata tjänster i Finland. Om och hur du får en beror på dina omständigheter. Migri, DVV och Skatteförvaltningen kan i vissa situationer utfärda personbeteckningar."
+        },
+        "q6": {
+          "question": "Hur kan jag öppna ett bankkonto i Finland?",
+          "answer": "Bankerna har egna rutiner för kontoöppning och krav på identifiering. Du kan behöva giltig legitimation och dokument som förklarar ditt behov av banktjänster. För att få finländska nätbankskoder och stark elektronisk identifiering kan ytterligare krav gälla."
+        },
+        "q7": {
+          "question": "Kan jag använda finländska offentliga tjänster utan att tala finska?",
+          "answer": "Många finländska myndigheter erbjuder information på engelska och ibland även på andra språk. Språkutbudet varierar dock mellan tjänsterna. InfoFinland kan hjälpa dig att hitta flerspråkig information, och vissa myndigheter kan erbjuda tolkning eller annat språkstöd när det är tillämpligt."
+        },
+        "q8": {
+          "question": "Var kan jag få hjälp om jag inte vet vilken myndighet jag ska kontakta?",
+          "answer": "Du kan börja med InfoFinland eller Suomi.fi för att hitta rätt tjänst. Kommunala rådgivningstjänster kan också hjälpa. FinGuide kan ge allmän vägledning och hänvisa till relevanta officiella resurser, men viktig information bör alltid kontrolleras hos den ansvariga myndigheten."
+        }
+      }
+    },
+    "notice": {
+      "title": "Viktig information",
+      "description1": "FinGuide är en självständig forskningsprototyp som utvecklats av en studerande och är inte knuten till finländska myndigheter. Informationen är endast avsedd som allmän vägledning.",
+      "description2": "Förfaranden inom offentliga tjänster, behörighetskrav och administrativa ansvarsområden kan förändras. Kontrollera alltid viktig information direkt hos den berörda finländska myndigheten eller den officiella tjänsteleverantören."
+    }
+  },
+
   "categories": {
     "immigration": {
       "title": "Invandring och registrering",

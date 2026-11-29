@@ -7,6 +7,204 @@
     "askAI": "Kysy FinGuide-tekoälyltä",
     "importantNotice": "Tärkeä huomautus"
   },
+
+  "healthcare": {
+    "hero": {
+      "back": "Takaisin palveluihin",
+      "badge": "Julkiset palvelut Suomessa",
+      "titleFirst": "Terveydenhuolto ja",
+      "titleHighlight": "sosiaaliturva",
+      "description1": "Terveydenhuollon ja sosiaaliturvan ymmärtäminen on tärkeä osa elämää Suomessa. Kansainväliset asukkaat saattavat tarvita tietoa terveyspalveluista, sairausvakuutuksesta, resepteistä ja taloudellisesta tuesta.",
+      "description2": "FinGuide auttaa tutustumaan keskeisiin terveydenhuollon ja sosiaaliturvan palveluihin, ymmärtämään niiden tarkoituksen ja löytämään viralliset tietolähteet.",
+      "serviceCount": "3 keskeistä palvelua",
+      "officialResources": "Viralliset tietolähteet"
+    },
+    "serviceSection": {
+      "badge": "Tutustu palveluihin",
+      "title": "Keskeiset terveydenhuollon ja sosiaaliturvan palvelut",
+      "description": "Tutustu seuraaviin palveluihin ja selvitä, mistä löydät tietoa Suomen terveydenhuollosta, sosiaalietuuksista ja digitaalisista terveyspalveluista."
+    },
+    "serviceCards": {
+      "kela": {
+        "category": "Sosiaaliturva ja etuudet",
+        "description": "Kansaneläkelaitos (Kela) tarjoaa tietoa sosiaaliturvasta, sairausvakuutuksesta, korvauksista, opintotuesta, asumiseen liittyvistä etuuksista ja muusta taloudellisesta tuesta. Oikeus etuuksiin riippuu tilanteestasi.",
+        "question": "Mihin Kelan etuuksiin ja sairausvakuutuspalveluihin kansainvälisillä asukkailla voi olla oikeus Suomessa?"
+      },
+      "mykanta": {
+        "category": "Sähköiset terveystiedot",
+        "description": "OmaKanta (MyKanta) on verkkopalvelu, jossa voi tarkastella terveystietoja, reseptejä, laboratoriotuloksia ja muita terveydenhuollon palveluntarjoajien tallentamia tietoja.",
+        "question": "Miten voin käyttää OmaKantaa nähdäkseni terveystietoni ja reseptini Suomessa?"
+      },
+      "omaolo": {
+        "category": "Digitaaliset terveysohjeet",
+        "description": "Omaolo on digitaalinen terveys- ja sosiaalipalvelu, joka tarjoaa oirearvioita, itsehoito-ohjeita ja tietoa sopivien terveyspalvelujen löytämisestä.",
+        "question": "Mikä Omaolo on ja miten voin käyttää sitä oireiden arviointiin tai terveysohjeiden löytämiseen?"
+      }
+    },
+    "responsibilities": {
+      "badge": "Oikean palvelun löytäminen",
+      "title": "Mihin kannattaa ottaa yhteyttä?",
+      "description": "Eri organisaatiot tarjoavat erilaisia terveydenhuollon ja sosiaaliturvan palveluja. Tämä yhteenveto auttaa löytämään sopivan aloituspisteen.",
+      "items": {
+        "kela": {
+          "title": "Sosiaaliturva ja taloudelliset etuudet",
+          "authority": "Kela",
+          "description": "Löydä tietoa sairausvakuutuksesta, sosiaaliturvan piiriin kuulumisesta ja mahdollisista taloudellisista etuuksista."
+        },
+        "mykanta": {
+          "title": "Reseptien ja potilastietojen tarkastelu",
+          "authority": "MyKanta",
+          "description": "Tarkastele tallennettuja reseptejä, terveydenhuollon tietoja ja potilastietoja sähköisessä palvelussa."
+        },
+        "omaolo": {
+          "title": "Oireiden arviointi ja ohjeiden saaminen",
+          "authority": "Omaolo",
+          "description": "Käytä digitaalisia oirearvioita ja itsehoito-ohjeita seuraavien vaiheiden selvittämiseen."
+        },
+        "localHealthcare": {
+          "title": "Terveyspalvelut ja ajanvaraus",
+          "authority": "Paikallinen terveyspalvelujen tarjoaja",
+          "description": "Ota tilanteesi ja palveluoikeutesi mukaan yhteyttä hyvinvointialueeseen, työterveyshuoltoon, opiskeluterveydenhuoltoon tai yksityiseen palveluntarjoajaan."
+        }
+      }
+    },
+    "faq": {
+      "badge": "Yleisiä kysymyksiä",
+      "title": "Usein kysytyt kysymykset",
+      "description": "Löydä vastauksia yleisiin kysymyksiin terveydenhuollosta ja sosiaaliturvasta Suomessa.",
+      "items": {
+        "q1": {
+          "question": "Miten terveydenhuolto toimii Suomessa?",
+          "answer": "Suomessa terveydenhuoltoa tarjoavat julkiset ja yksityiset palvelut. Julkinen terveydenhuolto järjestetään pääosin hyvinvointialueilla. Palveluihin pääsy ja maksut riippuvat tilanteestasi, kuten kotikunnastasi ja oikeudestasi terveydenhuoltoon. Myös työterveyshuolto ja opiskeluterveydenhuolto voivat olla käytettävissä."
+        },
+        "q2": {
+          "question": "Voivatko kansainväliset opiskelijat käyttää julkista terveydenhuoltoa Suomessa?",
+          "answer": "Kansainvälisten opiskelijoiden käytettävissä olevat terveyspalvelut riippuvat koulutusohjelmasta, oleskeluasemasta ja palveluoikeudesta. Tietyt korkeakoulututkintoa suorittavat opiskelijat voivat olla oikeutettuja Ylioppilaiden terveydenhoitosäätiön (YTHS/FSHS) palveluihin. Tarkista palveluntarjoajan ehdot."
+        },
+        "q3": {
+          "question": "Mikä Kela on, ja voivatko kansainväliset asukkaat saada etuuksia?",
+          "answer": "Kela on Suomen sosiaalivakuutuslaitos. Se hoitaa useita sosiaaliturvaetuuksia ja sairausvakuutukseen liittyviä palveluja. Oikeus etuuksiin riippuu muun muassa asumisesta, työskentelystä, maahanmuuttoasemasta ja kyseisestä etuudesta."
+        },
+        "q4": {
+          "question": "Mikä OmaKanta on?",
+          "answer": "OmaKanta on digitaalinen palvelu, jossa voi tarkastella Kanta-palveluihin tallennettuja reseptejä ja terveystietoja. Käyttö edellyttää yleensä hyväksyttyä sähköistä tunnistautumista."
+        },
+        "q5": {
+          "question": "Miten löydän lääkärin Suomessa?",
+          "answer": "Voit ottaa yhteyttä alueesi julkiseen terveydenhuoltoon, jos sinulla on oikeus sen palveluihin. Tilanteesi mukaan käytettävissä voivat olla myös työterveyshuolto, opiskeluterveydenhuolto tai yksityinen terveydenhuolto. Omaolo voi auttaa oireiden arvioinnissa ja seuraavien vaiheiden selvittämisessä."
+        },
+        "q6": {
+          "question": "Mitä teen lääketieteellisessä hätätilanteessa?",
+          "answer": "Henkeä uhkaavassa hätätilanteessa soita Suomessa numeroon 112. Kiireellisissä mutta ei henkeä uhkaavissa terveysongelmissa voit kysyä neuvoa Päivystysavusta numerosta 116117 siellä, missä palvelu on saatavilla, tai ottaa yhteyttä sopivaan päivystyspalveluun."
+        }
+      }
+    },
+    "emergency": {
+      "title": "Tietoa lääketieteellisistä hätätilanteista",
+      "description1": "Henkeä uhkaavassa hätätilanteessa Suomessa soita välittömästi numeroon 112.",
+      "description2": "Kiireellisissä mutta ei henkeä uhkaavissa terveysongelmissa Päivystysapu 116117 voi neuvoa siellä, missä palvelu on saatavilla."
+    },
+    "notice": {
+      "title": "Tärkeää tietoa",
+      "description1": "FinGuide on itsenäinen opiskelijatutkimuksen prototyyppi eikä ole Suomen viranomaisten ylläpitämä tai niihin sidoksissa. Tiedot on tarkoitettu vain yleiseksi ohjeistukseksi.",
+      "description2": "Terveyspalveluihin pääsy, vakuutusturva ja oikeus sosiaaliturvaan riippuvat yksilöllisestä tilanteesta. Tarkista aina ajantasaiset vaatimukset asianomaiselta viranomaiselta tai terveyspalvelujen tarjoajalta."
+    }
+  },
+
+  "employment": {
+    "hero": {
+      "back": "Takaisin palveluihin",
+      "badge": "Julkiset palvelut Suomessa",
+      "titleFirst": "Työllisyys ja",
+      "titleHighlight": "verotus",
+      "description1": "Työn löytäminen ja verotuksen ymmärtäminen ovat tärkeitä asioita Suomeen asettautumisessa. Kansainväliset asukkaat voivat tarvita tietoa työmahdollisuuksista, työllisyyspalveluista, verokorteista ja työntekijän velvollisuuksista.",
+      "description2": "FinGuide auttaa tutustumaan Suomen keskeisiin työllisyys- ja verotuspalveluihin ja ohjaa luotettavan viranomaistiedon pariin.",
+      "serviceCount": "3 keskeistä palvelua",
+      "officialResources": "Viralliset tietolähteet"
+    },
+    "serviceSection": {
+      "badge": "Tutustu palveluihin",
+      "title": "Keskeiset työllisyys- ja verotuspalvelut",
+      "description": "Tutustu alla oleviin palveluihin ja selvitä, mistä voit etsiä töitä, saada työllistymiseen liittyvää tukea ja löytää luotettavaa tietoa Suomen verotuksesta."
+    },
+    "serviceCards": {
+      "jobMarket": {
+        "category": "Työllisyyspalvelut",
+        "description": "Työmarkkinatori (Job Market Finland) on Suomen valtakunnallinen työllisyyspalvelujen verkkopalvelu. Se auttaa työnhakijoita löytämään avoimia työpaikkoja, uraohjausta sekä tietoa työllisyyspalveluista ja työttömyyteen liittyvistä menettelyistä.",
+        "question": "Miten voin etsiä työpaikkoja ja käyttää työllisyyspalveluja Työmarkkinatorilla?"
+      },
+      "vero": {
+        "category": "Verotus",
+        "description": "Verohallinto (Vero) tarjoaa tietoa verokorteista, veronumeroista, tuloverotuksesta, veroilmoituksista ja Suomessa asuvien tai työskentelevien verovelvollisuuksista.",
+        "question": "Miten haen suomalaisen verokortin, ja mitä minun pitäisi tietää tuloverotuksesta?"
+      },
+      "workInFinland": {
+        "category": "Kansainvälinen työllistyminen",
+        "description": "Work in Finland tarjoaa Suomessa työskentelystä kiinnostuneille kansainvälisille osaajille tietoa uramahdollisuuksista, rekrytoinnista ja suomalaisesta työelämästä.",
+        "question": "Mitä tietolähteitä ja palveluja Suomessa työtä etsiville kansainvälisille osaajille on tarjolla?"
+      }
+    },
+    "responsibilities": {
+      "badge": "Löydä oikea palvelu",
+      "title": "Mihin sinun kannattaa ottaa yhteyttä?",
+      "description": "Eri organisaatiot tarjoavat erilaisia työllisyys- ja verotuspalveluja. Tämä lyhyt yleiskatsaus auttaa löytämään oikean lähtökohdan.",
+      "items": {
+        "findingEmployment": {
+          "title": "Työn löytäminen",
+          "description": "Tutustu avoimiin työpaikkoihin, työnhakijapalveluihin, uraohjaukseen ja työllistymisen tukeen."
+        },
+        "taxCard": {
+          "title": "Verokortin hakeminen",
+          "description": "Löydä ohjeet verokortin hankkimiseen tai muuttamiseen sekä ennakonpidätyksen ymmärtämiseen."
+        },
+        "internationalCareers": {
+          "title": "Kansainväliset uramahdollisuudet",
+          "description": "Tutustu Suomessa työskentelyyn ja kansainvälisten osaajien mahdollisuuksiin."
+        },
+        "taxObligations": {
+          "title": "Verovelvollisuuksien ymmärtäminen",
+          "description": "Lue veroilmoituksista, veronalaisista tuloista ja Suomessa työskentelevän velvollisuuksista."
+        }
+      }
+    },
+    "faq": {
+      "badge": "Yleisiä kysymyksiä",
+      "title": "Usein kysytyt kysymykset",
+      "description": "Vastauksia yleisiin kysymyksiin työllisyydestä ja verotuksesta Suomessa.",
+      "items": {
+        "q1": {
+          "question": "Miten löydän työpaikan Suomessa?",
+          "answer": "Voit etsiä avoimia työpaikkoja Työmarkkinatorilta ja muista rekrytointipalveluista. Työmarkkinatori tarjoaa myös tietoa työllisyyspalveluista ja uraohjauksesta. Osa työpaikoista edellyttää suomen tai ruotsin kielen taitoa, kun taas joissakin riittää englanti."
+        },
+        "q2": {
+          "question": "Mikä on suomalainen verokortti?",
+          "answer": "Verokortti sisältää tiedot, joiden perusteella tuloistasi toimitetaan ennakonpidätys. Työnantaja tarvitsee yleensä verokorttitietosi oikean ennakonpidätyksen tekemiseen palkastasi. Verohallinnolta saat ohjeet verokortin hankkimiseen ja muuttamiseen."
+        },
+        "q3": {
+          "question": "Voivatko kansainväliset opiskelijat työskennellä Suomessa?",
+          "answer": "Kansainvälisillä opiskelijoilla voi olla oikeus työskennellä Suomessa, mutta ehdot riippuvat oleskeluluvasta ja maahanmuuttostatuksesta. Opiskelun perusteella myönnettyyn oleskelulupaan liittyy yleensä keskimääräistä työaikaa koskevia rajoituksia. Tarkista aina oman lupasi ajantasaiset ehdot Migriltä."
+        },
+        "q4": {
+          "question": "Pitääkö minun ilmoittautua työnhakijaksi?",
+          "answer": "Työnhakijaksi ilmoittautuminen voi olla tarpeen tiettyjen työllisyyspalvelujen tai työttömyyteen liittyvän tuen saamiseksi. Vaatimukset riippuvat tilanteestasi. Työmarkkinatorilta löydät tietoa ilmoittautumisesta ja palveluista."
+        },
+        "q5": {
+          "question": "Mitä eroa on Työmarkkinatorilla ja Work in Finland -palvelulla?",
+          "answer": "Työmarkkinatori on valtakunnallinen avoimien työpaikkojen ja työllisyyspalvelujen alusta. Work in Finland keskittyy kansainvälisten osaajien ja kansainvälisestä rekrytoinnista kiinnostuneiden työnantajien tukemiseen."
+        },
+        "q6": {
+          "question": "Miten muutan verokorttiani?",
+          "answer": "Jos tulosi tai olosuhteesi muuttuvat, saatat tarvita uuden verokortin. Verohallinto antaa ohjeet verokorttitietojen päivittämiseen esimerkiksi OmaVero-verkkopalvelussa."
+        }
+      }
+    },
+    "notice": {
+      "title": "Tärkeää tietoa",
+      "description1": "FinGuide on itsenäinen opiskelijan tutkimusprototyyppi, eikä se ole Suomen viranomaisten virallinen palvelu. Tiedot on tarkoitettu vain yleiseksi opastukseksi.",
+      "description2": "Työnteko-oikeus, oleskeluluvan ehdot, verosäännöt ja kelpoisuusvaatimukset vaihtelevat tilanteen mukaan. Tarkista aina ajantasaiset vaatimukset asianomaiselta Suomen viranomaiselta."
+    }
+  },
+
   "immigrations": {
     "hero": {
       "back": "Takaisin palveluihin",
@@ -101,6 +299,487 @@
       "description2": "Tarkista aina viralliset vaatimukset, kelpoisuusehdot ja hakumenettelyt suoraan asianomaiselta Suomen viranomaiselta."
     }
   },
+
+  "educations": {
+    "hero": {
+      "back": "Takaisin palveluihin",
+      "badge": "Julkiset palvelut Suomessa",
+      "titleFirst": "Koulutus ja",
+      "titleHighlight": "kotoutuminen",
+      "description1": "Koulutus ja kotoutuminen ovat tärkeä osa uuden elämän rakentamista Suomessa. Suunnittelitpa opiskelua, ammattitaitosi kehittämistä, suomen kielen oppimista tai suomalaiseen yhteiskuntaan tutustumista, oikean tiedon löytäminen on tärkeä ensimmäinen askel.",
+      "description2": "FinGuide auttaa kansainvälisiä asukkaita tutustumaan koulutusmahdollisuuksiin, ymmärtämään Suomen koulutusjärjestelmää sekä löytämään kotoutumis- ja kieltenopiskelupalveluja.",
+      "serviceCount": "3 keskeistä palvelua",
+      "officialResources": "Viralliset tietolähteet"
+    },
+    "serviceSection": {
+      "badge": "Tutustu palveluihin",
+      "title": "Keskeiset koulutus- ja kotoutumispalvelut",
+      "description": "Tutustu seuraaviin palveluihin saadaksesi tietoa Suomen koulutusmahdollisuuksista, tutkintojen tunnustamisesta, kielten opiskelusta ja kotoutumisen tuesta."
+    },
+    "serviceCards": {
+      "studyinfo": {
+        "category": "Koulutus ja opiskelijavalinta",
+        "description": "Studyinfo (Opintopolku) on Suomen valtakunnallinen koulutustieto- ja hakupalvelu. Sen avulla opiskelijat voivat tutustua koulutusohjelmiin, valintaperusteisiin, hakuaikoihin ja oppilaitosten tarjoamiin opiskelumahdollisuuksiin.",
+        "question": "Miten löydän koulutusohjelmia ja haen niihin Studyinfo-palvelun kautta?"
+      },
+      "edufi": {
+        "category": "Koulutusjärjestelmä ja tutkinnot",
+        "description": "Opetushallitus (EDUFI) tarjoaa tietoa Suomen koulutusjärjestelmästä, kansainvälisestä koulutusyhteistyöstä sekä ulkomaisten tutkintojen tunnustamisesta tiettyihin tarkoituksiin.",
+        "question": "Miten voin saada ulkomaisen tutkintoni tunnustetuksi Suomessa?"
+      },
+      "integration": {
+        "category": "Kotoutuminen ja kielten oppiminen",
+        "description": "Kotoutumispalvelut auttavat uusia asukkaita ymmärtämään suomalaista yhteiskuntaa, löytämään kieltenopiskelumahdollisuuksia ja saamaan ohjausta koulutukseen, työhön ja arkeen. Palveluja tarjoavat kunnat ja muut vastuulliset toimijat.",
+        "question": "Mitä kotoutumispalveluja ja suomen kielen kursseja kansainvälisille asukkaille on tarjolla?"
+      }
+    },
+    "responsibilities": {
+      "badge": "Löydä oikea palvelu",
+      "title": "Mihin tahoon kannattaa ottaa yhteyttä?",
+      "description": "Eri organisaatiot vastaavat koulutuksesta, tutkintojen tunnustamisesta, kielikoulutuksesta ja kotoutumisen tuesta. Tässä lyhyt yhteenveto.",
+      "items": {
+        "studyProgrammes": {
+          "title": "Koulutusohjelmien löytäminen",
+          "authority": "Studyinfo",
+          "description": "Tutustu yliopistoihin, ammattikorkeakouluihin, ammatilliseen koulutukseen ja muihin opiskelumahdollisuuksiin."
+        },
+        "applications": {
+          "title": "Oppilaitoksiin hakeminen",
+          "authority": "Studyinfo ja oppilaitokset",
+          "description": "Selvitä valintaperusteet, hakuajat ja hakemuksen lähettämisen ohjeet."
+        },
+        "recognition": {
+          "title": "Ulkomaisten tutkintojen tunnustaminen",
+          "authority": "EDUFI",
+          "description": "Löydä tietoa tunnustamispäätöksistä ja tutkinnostasi tai ammatistasi vastaavasta viranomaisesta."
+        },
+        "languageCourses": {
+          "title": "Suomen kielen opiskelu",
+          "authority": "Kunnat ja koulutuksen järjestäjät",
+          "description": "Tutustu suomen ja ruotsin kielen kursseihin, kotoutumiskoulutukseen ja muihin opiskelumahdollisuuksiin."
+        },
+        "integrationGuidance": {
+          "title": "Kotoutumisohjaus",
+          "authority": "Kunnan kotoutumispalvelut",
+          "description": "Saat ohjausta kotoutumispalveluista, arvioinneista ja tarvittaessa henkilökohtaisista kotoutumissuunnitelmista."
+        },
+        "educationSystem": {
+          "title": "Suomen koulutusjärjestelmän ymmärtäminen",
+          "authority": "EDUFI",
+          "description": "Tutustu Suomen koulutusjärjestelmän rakenteeseen ja erilaisiin koulutuspolkuihin."
+        }
+      }
+    },
+    "languageLearning": {
+      "badge": "Kieli ja kotoutuminen",
+      "title": "Suomen kielen oppiminen voi avata uusia mahdollisuuksia.",
+      "description1": "Suomen tai ruotsin oppiminen voi helpottaa arjen viestintää ja parantaa mahdollisuuksia koulutukseen, työhön ja paikallisiin palveluihin.",
+      "description2": "Kielikursseja järjestävät oppilaitokset, kansalaisopistot ja muut toimijat. Osa uusista asukkaista voi myös olla oikeutettu kotoutumiskoulutukseen.",
+      "link": "Tutustu suomen kielen opiskeluun",
+      "cardTitle": "Tapoja oppia suomea",
+      "items": {
+        "university": {
+          "title": "Korkeakoulujen kielikurssit",
+          "description": "Tutustu yliopistojen ja ammattikorkeakoulujen suomen kielen kursseihin."
+        },
+        "adultEducation": {
+          "title": "Kansalaisopistot",
+          "description": "Löydä kansalaisopistojen ja paikallisten koulutuksen järjestäjien kielikursseja."
+        },
+        "integrationTraining": {
+          "title": "Kotoutumiskoulutus",
+          "description": "Ehdot täyttävät uudet asukkaat voivat osallistua kieli- ja kotoutumiskoulutukseen julkisten palvelujen kautta."
+        },
+        "online": {
+          "title": "Verkko-opiskelu",
+          "description": "Harjoittele suomea verkkokursseilla, digitaalisilla materiaaleilla ja itseopiskeluaineistoilla."
+        }
+      }
+    },
+    "faq": {
+      "badge": "Yleisiä kysymyksiä",
+      "title": "Usein kysytyt kysymykset",
+      "description": "Löydä vastauksia yleisiin kysymyksiin opiskelusta, suomen kielen oppimisesta ja kotoutumispalveluista Suomessa.",
+      "items": {
+        "q1": {
+          "question": "Miten voin hakea yliopistoihin Suomessa?",
+          "answer": "Voit tutustua korkeakoulujen koulutusohjelmiin ja hakutietoihin Studyinfo-palvelussa. Ohjelmasta riippuen haetaan yhteishaussa tai erillishaussa. Tarkista aina oppilaitoksen viralliset valintaperusteet, hakuajat ja lukuvuosimaksut."
+        },
+        "q2": {
+          "question": "Mitä eroa on yliopistolla ja ammattikorkeakoululla?",
+          "answer": "Suomalaiset yliopistot painottavat yleensä tieteellistä tutkimusta ja tutkimukseen perustuvaa opetusta. Ammattikorkeakoulut keskittyvät työelämälähtöiseen korkeakoulutukseen, käytännön oppimiseen ja työelämäyhteistyöhön. Molemmat tarjoavat tunnustettuja korkeakoulututkintoja."
+        },
+        "q3": {
+          "question": "Voivatko kansainväliset asukkaat opiskella englanniksi Suomessa?",
+          "answer": "Kyllä. Monet suomalaiset yliopistot ja ammattikorkeakoulut tarjoavat englanninkielisiä tutkinto-ohjelmia. Ohjelmien saatavuus, valintaperusteet, lukuvuosimaksut ja apurahamahdollisuudet vaihtelevat oppilaitoksittain."
+        },
+        "q4": {
+          "question": "Missä voin opiskella suomea?",
+          "answer": "Suomen kielen kursseja järjestävät kansalaisopistot, oppilaitokset, yksityiset palveluntarjoajat ja muut organisaatiot. Osa uusista asukkaista voi osallistua kielikoulutukseen kotoutumispalvelujen kautta. Tarjonta ja kelpoisuus riippuvat kunnasta ja henkilökohtaisesta tilanteesta."
+        },
+        "q5": {
+          "question": "Mitä kotoutumispalvelut ovat Suomessa?",
+          "answer": "Kotoutumispalvelut tukevat niihin oikeutettuja uusia asukkaita suomalaiseen yhteiskuntaan asettumisessa. Henkilökohtaisesta tilanteesta riippuen palveluihin voi kuulua ohjausta, osaamisen ja palvelutarpeen arviointia, kotoutumissuunnittelua, kielikoulutusta sekä koulutukseen tai työhön liittyvää tukea."
+        },
+        "q6": {
+          "question": "Pitääkö ulkomainen tutkintoni tunnustaa Suomessa?",
+          "answer": "Kaikki ulkomaiset tutkinnot eivät edellytä virallista tunnustamispäätöstä. Tunnustaminen voi olla tarpeen tietyissä säännellyissä ammateissa, julkisen sektorin tehtävissä tai muissa erityistilanteissa. Opetushallitus (EDUFI) antaa tietoa tutkintojen tunnustamisesta, mutta joistakin ammateista vastaavat muut toimivaltaiset viranomaiset."
+        },
+        "q7": {
+          "question": "Voivatko kansainväliset opiskelijat osallistua suomen kielen kursseille?",
+          "answer": "Kyllä. Kansainväliset opiskelijat voivat tutustua oppilaitostensa ja muiden järjestäjien suomen kielen kursseihin. Osa kursseista voi kuulua tutkintoon, ja osa voi olla tarjolla erikseen. Oikeus julkisesti rahoitettuun kotoutumiskoulutukseen riippuu henkilökohtaisesta tilanteesta."
+        }
+      }
+    },
+    "notice": {
+      "title": "Tärkeää tietoa",
+      "description1": "FinGuide on itsenäinen opiskelijatutkimuksen prototyyppi, eikä se ole Suomen viranomaisten ylläpitämä tai niihin sidoksissa. Tiedot on tarkoitettu vain yleiseksi ohjeistukseksi.",
+      "description2": "Valintaperusteet, lukuvuosimaksut, tutkintojen tunnustamismenettelyt ja kotoutumispalvelujen kelpoisuusehdot voivat vaihdella tilanteesi mukaan. Tarkista ajantasaiset tiedot aina oppilaitokselta tai toimivaltaiselta viranomaiselta."
+    }
+  },
+
+  "housing": {
+    "hero": {
+      "back": "Takaisin palveluihin",
+      "badge": "Julkiset palvelut Suomessa",
+      "titleFirst": "Asuminen ja",
+      "titleHighlight": "arkielämä",
+      "description1": "Asunnon löytäminen ja arjen asioiden hoitaminen ovat tärkeitä osia Suomeen asettumista. Kansainväliset asukkaat voivat tarvita neuvoja asunnon vuokraamisesta, joukkoliikenteestä, kuntien palveluista ja kodin välttämättömistä palveluista.",
+      "description2": "FinGuide kokoaa käytännön tietoa ja hyödyllisiä lähteitä asumisjärjestelyistä, paikallisista palveluista ja arjesta Suomessa.",
+      "serviceCount": "4 keskeistä palvelua",
+      "usefulResources": "Hyödyllisiä tietolähteitä"
+    },
+    "serviceSection": {
+      "badge": "Tutustu palveluihin",
+      "title": "Asumisen ja arjen keskeiset palvelut",
+      "description": "Tutustu seuraaviin lähteisiin saadaksesi tietoa asumisesta, kuntien palveluista, joukkoliikenteestä ja käytännön asioista Suomessa."
+    },
+    "serviceCards": {
+      "municipalServices": {
+        "name": "Kuntien palvelut",
+        "category": "Paikalliset julkiset palvelut",
+        "description": "Suomen kunnat tarjoavat esimerkiksi kirjasto-, liikunta-, koulutus- ja yhteisöpalveluja. Suomi.fi auttaa löytämään julkisia palveluja ja oikean paikallisen viranomaisen.",
+        "question": "Mitä kuntien palveluja kansainvälisille asukkaille on tarjolla Suomessa?"
+      },
+      "housingGuidance": {
+        "name": "Asumisneuvonta",
+        "category": "Vuokraaminen ja asuminen",
+        "description": "Löydä tietoa asunnon vuokraamisesta, vuokrasopimuksista, vuokravakuuksista, vuokralaisen velvollisuuksista ja asumisen käytännöistä Suomessa.",
+        "question": "Miten voin vuokrata asunnon Suomessa ja mitä tulee tietää ennen vuokrasopimuksen allekirjoittamista?"
+      },
+      "publicTransportation": {
+        "name": "Joukkoliikenne",
+        "category": "Matkustaminen ja liikkuminen",
+        "description": "Tutustu joukkoliikenteeseen, reittisuunnitteluun, lippuihin sekä busseihin, juniin, raitiovaunuihin ja muihin kulkuneuvoihin. HSL palvelee Helsingin seutua.",
+        "question": "Miten joukkoliikenne toimii Suomessa ja miten voin ostaa lippuja?"
+      },
+      "everydayLifeGuidance": {
+        "name": "Arjen neuvonta",
+        "category": "Käytännön arki",
+        "description": "Löydä ohjeita pankkiasioihin, sähköön, internetyhteyksiin, kuluttajanoikeuksiin ja muihin Suomeen muuttavan arjen velvollisuuksiin.",
+        "question": "Mitä tärkeitä asioita minun pitää järjestää muuttaessani ensimmäiseen asuntooni Suomessa?"
+      }
+    },
+    "responsibilities": {
+      "badge": "Löydä oikea palvelu",
+      "title": "Mihin kannattaa ottaa yhteyttä?",
+      "description": "Eri organisaatiot tarjoavat asumisen, liikenteen ja arjen palveluja. Tämä yhteenveto auttaa löytämään oikean aloituspaikan.",
+      "items": {
+        "rentalAccommodation": {
+          "title": "Vuokra-asunnon etsiminen",
+          "authority": "Vuokranantajat ja vuokrauspalvelut",
+          "description": "Etsi vapaita asuntoja, vertaile vuokraehtoja ja ota yhteyttä vuokranantajiin tai asunnontarjoajiin."
+        },
+        "tenancyAgreements": {
+          "title": "Vuokrasopimusten ymmärtäminen",
+          "authority": "InfoFinland ja kuluttajaneuvonta",
+          "description": "Tutustu vuokrasopimuksiin, vakuuksiin, asumisen velvollisuuksiin ja siihen, mistä saa neuvoja asumisriitoihin."
+        },
+        "localServices": {
+          "title": "Paikallisten julkisten palvelujen käyttö",
+          "authority": "Kunnat",
+          "description": "Löydä tietoa kirjastoista, liikuntapaikoista, paikallisesta koulutuksesta ja yhteisöpalveluista."
+        },
+        "publicTransport": {
+          "title": "Joukkoliikenteen käyttäminen",
+          "authority": "Alueelliset liikennöitsijät",
+          "description": "Tarkista reitit, aikataulut, liput ja matkustusohjeet alueesi liikennöitsijältä."
+        },
+        "utilities": {
+          "title": "Sähkön ja internetin järjestäminen",
+          "authority": "Sähkö- ja internetpalvelujen tarjoajat",
+          "description": "Järjestä sähkö- ja internetpalvelut, jos vuokrasopimuksesi sitä edellyttää."
+        },
+        "consumerRights": {
+          "title": "Kuluttajanoikeuksien ymmärtäminen",
+          "authority": "Kilpailu- ja kuluttajavirasto",
+          "description": "Löydä ohjeita kuluttajansuojaan, ostoksiin, sopimuksiin ja kuluttajaongelmien ratkaisuun."
+        }
+      }
+    },
+    "everydayChecklist": {
+      "badge": "Asettuminen Suomeen",
+      "title": "Tee arjestasi helpompaa.",
+      "description1": "Uuteen maahan muuttaminen tarkoittaa usein uusien käytäntöjen opettelua ja käytännön palvelujen järjestämistä.",
+      "description2": "Vuokrasopimuksista paikallisliikenteeseen: yksinkertainen muistilista auttaa pysymään järjestelmällisenä uuteen kotiin asettuessa.",
+      "linkText": "Tutustu arjen ohjeisiin",
+      "checklistTitle": "Uuden asukkaan muistilista",
+      "items": {
+        "rentalAgreement": {
+          "title": "Tarkista vuokrasopimus",
+          "description": "Selvitä vuokra, vakuus, maksupäivät ja vuokralaisen velvollisuudet."
+        },
+        "address": {
+          "title": "Päivitä osoitteesi",
+          "description": "Tarkista, pitääkö sinun tehdä muuttoilmoitus ja päivittää yhteystietosi."
+        },
+        "householdServices": {
+          "title": "Järjestä kodin palvelut",
+          "description": "Tarkista asuntosi sähkö, internet, vakuutukset ja muut tarvittavat palvelut."
+        },
+        "transportation": {
+          "title": "Tutustu joukkoliikenteeseen",
+          "description": "Selvitä paikalliset reitit, lippuvaihtoehdot ja matkustustiedot."
+        },
+        "municipalServices": {
+          "title": "Tutustu kuntien palveluihin",
+          "description": "Tutustu kirjastoihin, liikuntapaikkoihin ja muihin paikallisiin palveluihin."
+        }
+      }
+    },
+    "faq": {
+      "badge": "Yleisiä kysymyksiä",
+      "title": "Usein kysytyt kysymykset",
+      "description": "Vastauksia asumista, liikennettä ja arkea Suomessa koskeviin kysymyksiin.",
+      "items": {
+        "q1": {
+          "question": "Miten löydän asunnon Suomessa?",
+          "answer": "Voit etsiä vuokra-asuntoja asuntoyhtiöiltä, yksityisiltä vuokranantajilta, kunnallisilta asunnontarjoajilta ja vuokraussivustoilta. Tarkista ennen hakemista vuokra, sijainti, vakuus, sopimusehdot ja lisäkulut."
+        },
+        "q2": {
+          "question": "Mitä asiakirjoja asunnon vuokraamiseen tarvitaan?",
+          "answer": "Vaatimukset vaihtelevat vuokranantajan mukaan. Sinulta voidaan pyytää henkilöllisyystodistusta, yhteystietoja, tulotodistusta tai muita asiakirjoja. Myös luottotiedot voidaan tarkistaa. Tarkista vaatimukset ennen hakemista."
+        },
+        "q3": {
+          "question": "Mikä on vuokravakuus Suomessa?",
+          "answer": "Vuokravakuus on vuokrasopimukseen liittyvä vakuus. Sitä voidaan käyttää maksamattoman vuokran tai muiden perusteltujen sopimuskulujen kattamiseen. Suomen asuinhuoneiston vuokrauksesta annetun lain mukaan sovittu vakuus saa olla enintään kolmen kuukauden vuokraa vastaava. Tarkista sopimus ja dokumentoi asunnon kunto muuttaessasi sisään."
+        },
+        "q4": {
+          "question": "Miten joukkoliikenne toimii Suomessa?",
+          "answer": "Joukkoliikenne vaihtelee alueittain. Suuremmissa kaupungeissa on yleensä busseja, ja joillakin alueilla myös junia, raitiovaunuja, metro tai muita kulkuneuvoja. Lippujen hinnat, vyöhykkeet ja ostotavat riippuvat paikallisesta liikennöitsijästä."
+        },
+        "q5": {
+          "question": "Mikä on HSL?",
+          "answer": "HSL (Helsingin seudun liikenne) järjestää joukkoliikennettä Helsingin seudulla. Se tarjoaa reittisuunnittelua, lipputietoja ja matkustusohjeita verkostonsa busseihin, juniin, raitiovaunuihin, metroon ja lauttoihin."
+        },
+        "q6": {
+          "question": "Pitääkö sähkö ja internet järjestää erikseen?",
+          "answer": "Se riippuu vuokrasopimuksestasi. Joissakin asunnoissa tietyt palvelut tai internet sisältyvät vuokraan, toisissa vuokralainen tekee oman sähkö- tai internetliittymäsopimuksen. Tarkista sopimus ja kysy vuokranantajalta."
+        },
+        "q7": {
+          "question": "Miten rekisteröin uuden osoitteeni Suomessa?",
+          "answer": "Muuttaessasi saatat joutua tekemään muuttoilmoituksen osoitetietojesi päivittämiseksi. Virallinen muuttoilmoituspalvelu antaa ohjeet. Osoitteen rekisteröinti ja kotikunta ovat eri asioita, joten tarkista DVV:n ohjeet tarvittaessa."
+        },
+        "q8": {
+          "question": "Mistä saan apua asumisongelmiin?",
+          "answer": "Jos vuokra-asunnossa ilmenee ongelmia, tarkista ensin vuokrasopimus ja ota yhteyttä vuokranantajaan. Tilanteen mukaan vuokralaisten neuvonta, oikeudellinen neuvonta tai muut järjestöt voivat auttaa."
+        }
+      }
+    },
+    "notice": {
+      "title": "Tärkeää tietoa",
+      "description1": "FinGuide on itsenäinen opiskelijan tutkimusprototyyppi, eikä se ole sidoksissa Suomen viranomaisiin. Tiedot on tarkoitettu vain yleiseksi ohjeistukseksi.",
+      "description2": "Asumisjärjestelyt, vuokraehdot, kuntapalvelut ja liikenneyhteydet vaihtelevat sijainnin ja henkilökohtaisen tilanteen mukaan. Tarkista ajantasaiset vaatimukset aina asianomaiselta palveluntarjoajalta tai viranomaiselta."
+    }
+  },
+
+  "general": {
+    "hero": {
+      "back": "Takaisin palveluihin",
+      "badge": "Julkiset palvelut Suomessa",
+      "titleFirst": "Yleistä",
+      "titleHighlight": "tietoa",
+      "description1": "Uuteen maahan muuttaminen tarkoittaa usein uusien järjestelmien opettelua, uusien velvollisuuksien ymmärtämistä ja luotettavan tiedon löytämistä arjesta.",
+      "description2": "FinGuide auttaa kansainvälisiä asukkaita löytämään hyödyllistä tietoa suomalaisesta yhteiskunnasta, julkisista palveluista, monikielisistä tietolähteistä ja tärkeistä vaiheista Suomeen asettumisessa.",
+      "serviceCount": "4 keskeistä tietolähdettä",
+      "officialResources": "Monikielinen neuvonta"
+    },
+    "serviceSection": {
+      "badge": "Tutustu tietolähteisiin",
+      "title": "Keskeiset tiedot ja ohjeet",
+      "description": "Tutustu seuraaviin tietolähteisiin ymmärtääksesi Suomen julkisia palveluja, löytääksesi monikielistä tietoa ja saadaksesi käytännön ohjeita Suomessa asumiseen."
+    },
+    "serviceCards": {
+      "infoFinland": {
+        "category": "Monikielinen tieto",
+        "description": "InfoFinland tarjoaa käytännön tietoa Suomeen muuttamisesta, oleskelusta, työstä, koulutuksesta, terveydenhuollosta, asumisesta ja arjesta. Tietoa on saatavilla useilla kielillä.",
+        "question": "Mikä InfoFinland on ja miten se auttaa kansainvälisiä asukkaita?"
+      },
+      "suomi": {
+        "category": "Julkisten palvelujen opastus",
+        "description": "Suomi.fi auttaa asukkaita löytämään tietoa Suomen julkisista palveluista, viranomaisista, sähköisestä tunnistautumisesta, digitaalisista viesteistä ja valtuuksista.",
+        "question": "Miten voin käyttää Suomi.fi-palvelua julkisten palvelujen löytämiseen ja käyttämiseen Suomessa?"
+      },
+      "finland": {
+        "category": "Suomalainen yhteiskunta ja kulttuuri",
+        "description": "Finland.fi tarjoaa tietoa suomalaisesta yhteiskunnasta, kulttuurista, koulutuksesta, innovaatioista, luonnosta ja arjesta Suomessa.",
+        "question": "Mitä uusien tulokkaiden tulisi tietää suomalaisesta yhteiskunnasta, kulttuurista ja arjesta?"
+      },
+      "newcomer": {
+        "category": "Suomessa aloittaminen",
+        "description": "Löydä käytännön tietoa tärkeistä asioista Suomeen saapumisen jälkeen, kuten rekisteröitymisestä, asumisesta, pankkipalveluista, terveydenhuollosta ja muista välttämättömistä järjestelyistä.",
+        "question": "Mitkä ovat tärkeimmät asiat, jotka minun tulisi hoitaa Suomeen saapumisen jälkeen?"
+      }
+    },
+    "responsibilities": {
+      "badge": "Oikean tiedon löytäminen",
+      "title": "Mistä kannattaa aloittaa?",
+      "description": "Eri tietopalvelut palvelevat eri tarkoituksia. Tämä yhteenveto auttaa sinua löytämään sopivan lähtökohdan.",
+      "items": {
+        "multilingual": {
+          "title": "Monikielisen tiedon löytäminen",
+          "authority": "InfoFinland",
+          "description": "Tutustu käytännön ohjeisiin Suomen palveluista ja arjesta useilla kielillä."
+        },
+        "publicServices": {
+          "title": "Julkisten palvelujen käyttäminen",
+          "authority": "Suomi.fi",
+          "description": "Löydä viranomaisia, julkisia palveluja ja tietoa sähköisestä tunnistautumisesta."
+        },
+        "society": {
+          "title": "Suomalaisen yhteiskunnan ymmärtäminen",
+          "authority": "Finland.fi",
+          "description": "Opi suomalaisesta kulttuurista, sosiaalisista käytännöistä, koulutuksesta ja yhteiskunnasta."
+        },
+        "firstSteps": {
+          "title": "Ensimmäisten vaiheiden suunnittelu",
+          "authority": "InfoFinland ja asiaankuuluvat viranomaiset",
+          "description": "Löydä tietoa rekisteröitymisestä, oleskeluluvista, asumisesta, terveydenhuollosta ja muista tärkeistä järjestelyistä."
+        },
+        "correctAuthority": {
+          "title": "Oikean viranomaisen löytäminen",
+          "authority": "Suomi.fi",
+          "description": "Tunnista oikeat julkiset organisaatiot ja löydä niiden viralliset palvelut sekä yhteystiedot."
+        },
+        "everyday": {
+          "title": "Arjen velvollisuuksien ymmärtäminen",
+          "authority": "InfoFinland",
+          "description": "Tutustu käytännön tietoon Suomessa asumisesta, työskentelystä, opiskelusta ja arjen asioiden hoitamisesta."
+        }
+      }
+    },
+    "multilingualGuidance": {
+      "badge": "Monikielinen tieto",
+      "title": "Palvelujen ymmärtämisen pitäisi olla helpompaa.",
+      "description1": "Kielimuurit voivat vaikeuttaa julkisten palvelujen ymmärtämistä, erityisesti silloin, kun hallinnolliset menettelyt ovat vieraita.",
+      "description2": "Useat suomalaiset tietopalvelut tarjoavat ohjeita englanniksi ja muilla kielillä. InfoFinland on erityisen hyödyllinen uusille tulokkaille, jotka etsivät käytännön tietoa omalla kielellään.",
+      "link": "Tutustu monikieliseen tietoon",
+      "cardTitle": "Saavutettavan tiedon löytäminen",
+      "items": {
+        "resources": {
+          "title": "Monikieliset tietolähteet",
+          "description": "Etsi virallista tietoa, jota on saatavilla englanniksi tai muilla tuetuilla kielillä."
+        },
+        "instructions": {
+          "title": "Selkeät palveluohjeet",
+          "description": "Selvitä vastuullinen viranomainen ja tutustu tilanteeseesi liittyviin vaiheisiin."
+        },
+        "officialSources": {
+          "title": "Viralliset tietolähteet",
+          "description": "Varmista tärkeät vaatimukset asianomaiselta Suomen viranomaiselta."
+        },
+        "localGuidance": {
+          "title": "Paikallinen neuvonta",
+          "description": "Tutustu kuntien neuvontapalveluihin ja muuhun alueellasi saatavilla olevaan tukeen."
+        }
+      }
+    },
+    "newcomerChecklist": {
+      "badge": "Alkuun pääseminen",
+      "title": "Uuden tulokkaan muistilista",
+      "description": "Suomeen muuttaminen edellyttää useita käytännön järjestelyjä. Tämä muistilista esittelee tavallisia vaiheita, joita kansainvälisten asukkaiden kannattaa harkita.",
+      "note": "Tämä muistilista on tarkoitettu yleiseksi ohjeeksi. Tarvittavat toimenpiteet riippuvat henkilökohtaisesta tilanteestasi, oleskeluoikeudestasi ja Suomeen muuttamisen syystä.",
+      "items": {
+        "residence": {
+          "title": "Tarkista oleskeluoikeutesi",
+          "description": "Ymmärrä oleskelulupasi ehdot tai muu laillinen peruste Suomessa oleskelulle."
+        },
+        "registration": {
+          "title": "Rekisteröi henkilötietosi",
+          "description": "Tarkista, pitääkö sinun rekisteröityä DVV:ssä tai päivittää osoitteesi ja kotikuntatietosi."
+        },
+        "housing": {
+          "title": "Järjestä asuminen",
+          "description": "Tarkista vuokrasopimus, asumiskustannukset ja kotisi käytännön järjestelyt."
+        },
+        "banking": {
+          "title": "Tutustu pankkipalveluihin",
+          "description": "Selvitä, mitä henkilöllisyystodistuksia ja asiakirjoja pankit vaativat tilin avaamiseen."
+        },
+        "healthcare": {
+          "title": "Selvitä oikeutesi terveydenhuoltoon",
+          "description": "Tarkista, mitkä terveydenhuoltopalvelut ja vakuutusjärjestelyt koskevat tilannettasi."
+        },
+        "taxes": {
+          "title": "Tutustu verotukseen ja työntekoon",
+          "description": "Selvitä työnteko-oikeutesi ja tarkista, tarvitsetko suomalaisen verokortin."
+        },
+        "localServices": {
+          "title": "Tutustu paikallisiin palveluihin",
+          "description": "Löydä tietoa joukkoliikenteestä, kirjastoista, koulutuksesta ja kuntien palveluista."
+        },
+        "language": {
+          "title": "Aloita suomen kielen opiskelu",
+          "description": "Tutustu kielikursseihin ja muihin mahdollisuuksiin oppia suomea tai ruotsia."
+        }
+      }
+    },
+    "faq": {
+      "badge": "Yleisiä kysymyksiä",
+      "title": "Usein kysytyt kysymykset",
+      "description": "Löydä vastauksia yleisiin kysymyksiin julkisista palveluista, monikielisestä tiedosta ja Suomeen asettumisesta.",
+      "items": {
+        "q1": {
+          "question": "Mitä minun pitäisi tehdä ensimmäiseksi Suomeen saapumisen jälkeen?",
+          "answer": "Ensimmäiset toimenpiteet riippuvat oleskeluoikeudestasi ja muuttosi syystä. Tavallisia tehtäviä ovat oleskeluluvan ehtojen tarkistaminen, henkilötietojen rekisteröinti tarvittaessa, asumisen järjestäminen, pankkipalvelujen käyttöönotto ja terveydenhuoltojärjestelyjen selvittäminen. InfoFinland tarjoaa ohjeita erilaisiin tilanteisiin."
+        },
+        "q2": {
+          "question": "Mistä löydän tietoa Suomesta englanniksi?",
+          "answer": "Useat suomalaiset viralliset palvelut tarjoavat tietoa englanniksi, kuten InfoFinland, Suomi.fi, Migri, DVV, Kela ja Verohallinto. InfoFinland on erityisen hyödyllinen, koska se kokoaa käytännön tietoa Suomessa asumisesta useilla kielillä."
+        },
+        "q3": {
+          "question": "Mikä InfoFinland on?",
+          "answer": "InfoFinland on monikielinen tietopalvelu, joka tarjoaa ohjeita Suomeen muuttamisesta, työstä, koulutuksesta, asumisesta, terveydenhuollosta, perhe-elämästä ja arjen asioista. Se auttaa uusia tulokkaita ymmärtämään suomalaisia palveluja ja löytämään olennaista tietoa."
+        },
+        "q4": {
+          "question": "Mihin Suomi.fi-palvelua käytetään?",
+          "answer": "Suomi.fi tarjoaa tietoa Suomen julkisista palveluista ja tukee digitaalisia viranomaispalveluja, kuten sähköisiä valtuuksia ja viranomaisviestejä. Joidenkin sähköisten palvelujen käyttö edellyttää hyväksyttyä tunnistautumistapaa."
+        },
+        "q5": {
+          "question": "Tarvitsenko suomalaisen henkilötunnuksen?",
+          "answer": "Suomalaista henkilötunnusta käytetään yleisesti julkisissa ja yksityisissä palveluissa. Sen saaminen ja myöntämistapa riippuvat tilanteestasi. Migri, DVV ja Verohallinto voivat tietyissä tilanteissa myöntää henkilötunnuksen."
+        },
+        "q6": {
+          "question": "Miten voin avata pankkitilin Suomessa?",
+          "answer": "Pankeilla on omat tilinavausmenettelynsä ja tunnistautumisvaatimuksensa. Saatat tarvita voimassa olevan henkilöllisyystodistuksen ja asiakirjoja, jotka selittävät pankkipalvelujen tarpeesi. Verkkopankkitunnusten ja vahvan sähköisen tunnistautumisen saamiseen voi liittyä lisävaatimuksia."
+        },
+        "q7": {
+          "question": "Voinko käyttää Suomen julkisia palveluja osaamatta suomea?",
+          "answer": "Monet suomalaiset viranomaiset tarjoavat tietoa englanniksi ja joskus myös muilla kielillä. Kielivalikoima kuitenkin vaihtelee palveluittain. InfoFinland auttaa löytämään monikielistä tietoa, ja jotkin viranomaiset voivat tarjota tulkkausta tai muuta kieliapua soveltuvissa tilanteissa."
+        },
+        "q8": {
+          "question": "Mistä saan apua, jos en tiedä, mihin viranomaiseen pitäisi ottaa yhteyttä?",
+          "answer": "Voit aloittaa InfoFinlandista tai Suomi.fi-palvelusta oikean palvelun löytämiseksi. Myös kuntien neuvontapalvelut voivat auttaa. FinGuide voi antaa yleistä opastusta ja ohjata virallisiin tietolähteisiin, mutta tärkeät tiedot tulee aina varmistaa vastuulliselta viranomaiselta."
+        }
+      }
+    },
+    "notice": {
+      "title": "Tärkeää tietoa",
+      "description1": "FinGuide on itsenäinen opiskelijan tutkimusprototyyppi, eikä se ole sidoksissa Suomen viranomaisiin. Tiedot on tarkoitettu vain yleiseksi opastukseksi.",
+      "description2": "Julkisten palvelujen menettelyt, kelpoisuusvaatimukset ja hallinnolliset vastuut voivat muuttua. Varmista tärkeät tiedot aina suoraan asianomaiselta Suomen viranomaiselta tai viralliselta palveluntarjoajalta."
+    }
+  },
+
   "categories": {
     "immigration": {
       "title": "Maahanmuutto ja rekisteröinti",

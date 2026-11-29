@@ -7,7 +7,7 @@ export default function Header() {
       className="
         sticky top-0 z-40
         border-b border-slate-200/80
-        bg-white/85 backdrop-blur-xl
+        bg-white backdrop-blur-xl
       "
     >
       <div

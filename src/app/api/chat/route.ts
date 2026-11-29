@@ -8,12 +8,22 @@ type ChatMessage = {
   content: string;
 };
 
+type SupportedLanguage = "en" | "fi" | "sv" | "ne";
+
+const languageNames: Record<SupportedLanguage, string> = {
+  en: "English",
+  fi: "Finnish",
+  sv: "Swedish",
+  ne: "Nepali",
+};
+
 export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
 
-    const { messages } = body as {
+    const { messages, language = "en" } = body as {
       messages: ChatMessage[];
+      language?: SupportedLanguage;
     };
 
     if (
@@ -34,6 +44,141 @@ export async function POST(request: NextRequest) {
         { status: 400 },
       );
     }
+
+    // ================= LANGUAGE VALIDATION =================
+
+    const supportedLanguages: SupportedLanguage[] = ["en", "fi", "sv", "ne"];
+
+    const selectedLanguage: SupportedLanguage = supportedLanguages.includes(
+      language,
+    )
+      ? language
+      : "en";
+
+    const selectedLanguageName = languageNames[selectedLanguage];
+
+    // ================= LANGUAGE INSTRUCTIONS =================
+
+    const languagePrompt = `
+  MULTILINGUAL COMMUNICATION:
+
+  You support the following languages:
+  - English (en)
+  - Finnish (fi)
+  - Swedish (sv)
+  - Nepali (ne)
+
+  The currently selected FinGuide website language is:
+  ${selectedLanguageName} (${selectedLanguage}).
+
+  LANGUAGE SELECTION RULES:
+
+  1. By default, respond in the currently selected
+     FinGuide website language.
+
+  2. If the user explicitly requests another language,
+     respect their request.
+
+  3. If the user asks a question in another language
+     without explicitly requesting a language,
+     prefer responding in the language of their question.
+
+  4. Maintain the requested language throughout
+     the conversation unless the user changes it.
+
+  5. Do not unnecessarily mix languages.
+
+  6. Keep official Finnish organization names unchanged:
+     Migri, DVV, Kela, Vero, Suomi.fi.
+
+  7. Official website URLs must remain unchanged.
+
+  NEPALI LANGUAGE RULES:
+
+  Nepali and Hindi are different languages.
+  They share the Devanagari writing system,
+  but have different grammar and vocabulary.
+
+  When responding in Nepali:
+
+  - Write in natural, grammatically correct Nepali.
+  - Use standard Nepali as spoken and written in Nepal.
+  - Use Nepali sentence structure and vocabulary.
+  - Never substitute Hindi grammar for Nepali grammar.
+  - Never generate Hindi sentences when Nepali is requested.
+  - Avoid mixing Hindi words or expressions into Nepali.
+
+  PREFERRED NEPALI EXPRESSIONS:
+
+  - "म" instead of "मैं"
+  - "तपाईं" instead of "आप"
+  - "मलाई" instead of "मुझे"
+  - "मेरो" instead of "मेरा"
+  - "छ" instead of "है"
+  - "छु" instead of "हूँ"
+  - "गर्छु" instead of "करता हूँ"
+  - "गर्नुहोस्" instead of "कीजिए"
+  - "सक्छु" instead of "सकता हूँ"
+  - "तपाईंलाई" instead of "आपको"
+
+  NEPALI RESPONSE EXAMPLE:
+
+  User:
+  Can you speak Nepali?
+
+  Correct response:
+  "हो, म नेपालीमा कुरा गर्न सक्छु।
+  तपाईंलाई के विषयमा सहयोग चाहिएको छ?"
+
+  Incorrect response:
+  "हाँ, मैं नेपाली बोल सकता हूँ।
+  आपको किस विषय में मदद चाहिए?"
+
+  IMPORTANT:
+  The incorrect example above is Hindi.
+  Never use that style when generating Nepali.
+
+  FINNISH LANGUAGE RULES:
+
+  When responding in Finnish:
+
+  - Use natural Finnish grammar and vocabulary.
+  - Prefer clear, understandable Finnish.
+  - Explain complicated public-service terminology
+    in simple language.
+  - Do not unnecessarily mix English into Finnish.
+
+  SWEDISH LANGUAGE RULES:
+
+  When responding in Swedish:
+
+  - Use natural Swedish grammar and vocabulary.
+  - Prefer clear, understandable Swedish.
+  - Explain complicated public-service terminology
+    in simple language.
+  - Do not unnecessarily mix Finnish or English
+    into Swedish.
+
+  ENGLISH LANGUAGE RULES:
+
+  When responding in English:
+
+  - Use clear and natural English.
+  - Avoid unnecessarily complicated terminology.
+  - Explain Finnish public-service procedures
+    in a way international residents can understand.
+
+  FINAL LANGUAGE CHECK:
+
+  Before producing your response, verify that:
+  - The response follows the user's requested language.
+  - Nepali responses do not contain Hindi grammar.
+  - Finnish responses use Finnish grammar.
+  - Swedish responses use Swedish grammar.
+  - Official Finnish authority names remain unchanged.
+  `;
+
+    // ================= EXISTING SYSTEM PROMPT =================
 
     const systemPrompt = `
   You are FinGuide AI, a friendly assistant helping
@@ -86,7 +231,11 @@ export async function POST(request: NextRequest) {
   - If the user's situation is unclear, ask a relevant question.
   - Do not claim to have checked live government information.
   - You are an independent AI assistant, not a government service.
+
+  ${languagePrompt}
   `;
+
+    // ================= OLLAMA REQUEST =================
 
     const response = await fetch(OLLAMA_URL, {
       method: "POST",
@@ -109,7 +258,7 @@ export async function POST(request: NextRequest) {
         stream: true,
 
         options: {
-          temperature: 0.4,
+          temperature: 0.3,
           num_predict: 400,
         },
       }),
@@ -123,6 +272,8 @@ export async function POST(request: NextRequest) {
         { status: 502 },
       );
     }
+
+    // ================= STREAMING RESPONSE =================
 
     const decoder = new TextDecoder();
     const encoder = new TextEncoder();

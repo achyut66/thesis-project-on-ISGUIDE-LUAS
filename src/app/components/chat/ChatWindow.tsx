@@ -60,7 +60,7 @@ export default function ChatWindow({
         role="dialog"
         aria-modal="true"
         aria-label="FinGuide AI assistant"
-        className="flex h-[min(100dvh,720px)] w-full flex-col overflow-hidden rounded-t-3xl bg-white shadow-2xl sm:h-[min(85vh,690px)] sm:max-w-[450px] sm:rounded-3xl"
+        className="flex h-[min(100dvh,720px)] w-full flex-col overflow-hidden rounded-t-3xl text-blue-600 bg-white shadow-2xl sm:h-[min(85vh,690px)] sm:max-w-[450px] sm:rounded-3xl"
       >
         {/* Chat Header */}
         <div className="flex items-center gap-3 border-b border-slate-100 bg-white px-5 py-4">
