@@ -102,7 +102,7 @@ export default function Services() {
                 {t("home.services.sectionBadge")}
               </p>
 
-              <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-4xl">
+              <h2 className="mt-4 text-3xl font-bold tracking-tight text-gray-600 sm:text-4xl">
                 {t("home.services.sectionTitle")}
               </h2>
 
