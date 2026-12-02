@@ -4,7 +4,11 @@
     "status": "BETA"
   },
   "navigation": {
+    "home": "Hem",
     "about": "Om oss",
+    "login": "Logga in",
+    "register": "Registrera",
+    "logout": "Logga ut",
     "services": "Tjänster",
     "howItWorks": "Så fungerar det",
     "askAI": "Fråga AI"

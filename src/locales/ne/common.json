@@ -4,7 +4,11 @@
     "status": "BETA"
   },
   "navigation": {
+    "home": "गृहपृष्ठ",
     "about": "हाम्रो बारेमा",
+    "login": "लग इन",
+    "register": "रजिस्टर",
+    "logout": "लग आउट",
     "services": "सेवाहरू",
     "howItWorks": "यसले कसरी काम गर्छ",
     "askAI": "एआईलाई सोध्नुहोस्"

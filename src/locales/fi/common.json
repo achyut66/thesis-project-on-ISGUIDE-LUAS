@@ -4,7 +4,11 @@
     "status": "BETA"
   },
   "navigation": {
+    "home": "Etusivu",
     "about": "Tietoa palvelusta",
+    "login": "Kirjaudu",
+    "register": "Rekisteröidy",
+    "logout": "Kirjaudu ulos",
     "services": "Palvelut",
     "howItWorks": "Näin se toimii",
     "askAI": "Kysy tekoälyltä"

@@ -5,10 +5,12 @@ import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/client";
 import { saveUserProfile } from "../../lib/saveUserProfile";
+import { useLanguage } from "../context/LanguageContext";
 
 export default function LoginPage() {
   const router = useRouter();
   const supabase = createClient();
+  const { t } = useLanguage();
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -131,7 +133,7 @@ export default function LoginPage() {
             disabled={loading}
             className="w-full rounded-full bg-green-600 px-6 py-3.5 font-semibold text-white transition hover:bg-green-700 disabled:cursor-not-allowed disabled:opacity-50"
           >
-            {loading ? "Logging in..." : "Log In"}
+            {loading ? "Logging in..." : t("common.navigation.login")}
           </button>
         </form>
 
@@ -141,7 +143,7 @@ export default function LoginPage() {
             href="/register"
             className="font-semibold text-green-700 hover:text-green-800"
           >
-            Create an account
+            {t("common.navigation.register")}
           </Link>
         </div>
       </div>

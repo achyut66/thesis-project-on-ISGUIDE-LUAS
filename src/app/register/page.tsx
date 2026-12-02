@@ -3,10 +3,12 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { createClient } from "@/lib/supabase/client";
+import { useLanguage } from "../context/LanguageContext";
 
 export default function RegisterPage() {
   const router = useRouter();
   const supabase = createClient();
+  const { t } = useLanguage();
 
   const [fullName, setFullName] = useState("");
   const [email, setEmail] = useState("");
@@ -175,7 +177,7 @@ export default function RegisterPage() {
             onClick={() => router.push("/login")}
             className="text-green-700 font-semibold hover:underline"
           >
-            Login
+            {t("common.navigation.login")}
           </button>
         </p>
 
