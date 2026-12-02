@@ -1,15 +1,59 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { Menu, X, MessageCircle, LogIn, UserPlus } from "lucide-react";
+import { useRouter } from "next/navigation";
+import { Menu, X, MessageCircle, LogIn, UserPlus, LogOut } from "lucide-react";
+
 import LanguageSwitcher from "./LanguageSwitcher";
 import { useLanguage } from "../../context/LanguageContext";
+import { createClient } from "@/lib/supabase/client";
 
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
+  const [authLoading, setAuthLoading] = useState(true);
+  const [loggingOut, setLoggingOut] = useState(false);
+
+  const router = useRouter();
+  const supabase = useMemo(() => createClient(), []);
 
   const { t } = useLanguage();
+
+  // Check login status and listen for authentication changes
+  useEffect(() => {
+    let mounted = true;
+
+    const checkSession = async () => {
+      const {
+        data: { session },
+        error,
+      } = await supabase.auth.getSession();
+
+      if (!mounted) return;
+
+      if (error) {
+        console.error("Session error:", error);
+      }
+
+      setIsLoggedIn(!!session);
+      setAuthLoading(false);
+    };
+
+    checkSession();
+
+    const {
+      data: { subscription },
+    } = supabase.auth.onAuthStateChange((_event, session) => {
+      setIsLoggedIn(!!session);
+      setAuthLoading(false);
+    });
+
+    return () => {
+      mounted = false;
+      subscription.unsubscribe();
+    };
+  }, [supabase]);
 
   const navigationLinks = [
     {
@@ -33,6 +77,31 @@ export default function Navbar() {
   const openChat = () => {
     setMobileMenuOpen(false);
     window.dispatchEvent(new CustomEvent("finguide:open-chat"));
+  };
+
+  // Logout
+  const handleLogout = async () => {
+    if (loggingOut) return;
+
+    setLoggingOut(true);
+    setMobileMenuOpen(false);
+
+    try {
+      const { error } = await supabase.auth.signOut();
+
+      if (error) {
+        throw error;
+      }
+
+      setIsLoggedIn(false);
+
+      router.push("/");
+      router.refresh();
+    } catch (error) {
+      console.error("Logout failed:", error);
+    } finally {
+      setLoggingOut(false);
+    }
   };
 
   return (
@@ -77,61 +146,69 @@ export default function Navbar() {
       {/* Language Selector */}
       <LanguageSwitcher />
 
-      {/* Desktop Authentication + AI + Mobile Menu */}
+      {/* Desktop Authentication + Mobile Menu */}
       <div className="flex items-center gap-3">
-        {/* Login Button */}
-        <Link
-          href="/login"
-          className="
-            hidden items-center gap-2 rounded-full
-            border border-blue-200 px-4 py-2.5
-            text-sm font-semibold text-blue-700
-            transition-all duration-300
-            hover:-translate-y-0.5
-            hover:bg-blue-50
-            md:inline-flex
-          "
-        >
-          <LogIn size={17} />
-          {t("common.navigation.login")}
-        </Link>
+        {/* Login and Register: Logged Out */}
+        {!authLoading && !isLoggedIn && (
+          <>
+            <Link
+              href="/login"
+              className="
+                hidden items-center gap-2 rounded-full
+                border border-blue-200 px-4 py-2.5
+                text-sm font-semibold text-blue-700
+                transition-all duration-300
+                hover:-translate-y-0.5
+                hover:bg-blue-50
+                md:inline-flex
+              "
+            >
+              <LogIn size={17} />
+              {t("common.navigation.login")}
+            </Link>
 
-        {/* Register Button */}
-        <Link
-          href="/register"
-          className="
-            hidden items-center gap-2 rounded-full
-            bg-green-600 px-5 py-2.5
-            text-sm font-semibold text-white
-            transition-all duration-300
-            hover:-translate-y-0.5
-            hover:bg-green-700
-            hover:shadow-lg
-            md:inline-flex
-          "
-        >
-          <UserPlus size={17} />
-          {t("common.navigation.register")}
-        </Link>
+            <Link
+              href="/register"
+              className="
+                hidden items-center gap-2 rounded-full
+                bg-green-600 px-5 py-2.5
+                text-sm font-semibold text-white
+                transition-all duration-300
+                hover:-translate-y-0.5
+                hover:bg-green-700
+                hover:shadow-lg
+                md:inline-flex
+              "
+            >
+              <UserPlus size={17} />
+              {t("common.navigation.register")}
+            </Link>
+          </>
+        )}
 
-        {/* AI Chat Button */}
-        {/* <button
-          type="button"
-          onClick={openChat}
-          className="
-            hidden items-center gap-2 rounded-full
-            bg-blue-600 px-5 py-3
-            text-sm font-semibold text-white
-            transition-all duration-300
-            hover:-translate-y-0.5
-            hover:bg-blue-700
-            hover:shadow-lg
-            sm:inline-flex
-          "
-        >
-          <MessageCircle size={17} />
-          {t("common.navigation.askAI")}
-        </button> */}
+        {/* Logout: Logged In */}
+        {!authLoading && isLoggedIn && (
+          <button
+            type="button"
+            onClick={handleLogout}
+            disabled={loggingOut}
+            className="
+              hidden items-center gap-2 rounded-full
+              bg-red-600 px-5 py-2.5
+              text-sm font-semibold text-white
+              transition-all duration-300
+              hover:-translate-y-0.5
+              hover:bg-red-700
+              hover:shadow-lg
+              disabled:cursor-not-allowed
+              disabled:opacity-60
+              md:inline-flex
+            "
+          >
+            <LogOut size={17} />
+            {loggingOut ? "Logging out..." : "Logout"}
+          </button>
+        )}
 
         {/* Mobile Menu Toggle */}
         <button
@@ -173,25 +250,50 @@ export default function Navbar() {
 
           <div className="my-1 border-t border-gray-100" />
 
-          {/* Mobile Login */}
-          <Link
-            href="/login"
-            onClick={() => setMobileMenuOpen(false)}
-            className="flex items-center gap-2 font-semibold text-blue-700"
-          >
-            <LogIn size={18} />
-            {t("common.navigation.login")}
-          </Link>
+          {/* Mobile Login and Register */}
+          {!authLoading && !isLoggedIn && (
+            <>
+              <Link
+                href="/login"
+                onClick={() => setMobileMenuOpen(false)}
+                className="flex items-center gap-2 font-semibold text-blue-700"
+              >
+                <LogIn size={18} />
+                {t("common.navigation.login")}
+              </Link>
 
-          {/* Mobile Register */}
-          <Link
-            href="/register"
-            onClick={() => setMobileMenuOpen(false)}
-            className="flex items-center justify-center gap-2 rounded-full bg-green-600 px-5 py-3 font-semibold text-white transition hover:bg-green-700"
-          >
-            <UserPlus size={18} />
-            {t("common.navigation.register")}
-          </Link>
+              <Link
+                href="/register"
+                onClick={() => setMobileMenuOpen(false)}
+                className="
+                  flex items-center justify-center gap-2
+                  rounded-full bg-green-600 px-5 py-3
+                  font-semibold text-white
+                  transition hover:bg-green-700
+                "
+              >
+                <UserPlus size={18} />
+                {t("common.navigation.register")}
+              </Link>
+            </>
+          )}
+
+          {/* Mobile Logout */}
+          {!authLoading && isLoggedIn && (
+            <button
+              type="button"
+              onClick={handleLogout}
+              disabled={loggingOut}
+              className="
+                flex items-center gap-2
+                font-semibold text-red-600
+                disabled:opacity-60
+              "
+            >
+              <LogOut size={18} />
+              {loggingOut ? "Logging out..." : "Logout"}
+            </button>
+          )}
 
           {/* Mobile AI Button */}
           <button
