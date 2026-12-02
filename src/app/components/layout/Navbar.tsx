@@ -3,7 +3,15 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Menu, X, MessageCircle, LogIn, UserPlus, LogOut } from "lucide-react";
+import {
+  Menu,
+  X,
+  MessageCircle,
+  LogIn,
+  UserPlus,
+  LogOut,
+  User,
+} from "lucide-react";
 
 import LanguageSwitcher from "./LanguageSwitcher";
 import { useLanguage } from "../../context/LanguageContext";
@@ -15,38 +23,36 @@ export default function Navbar() {
   const [authLoading, setAuthLoading] = useState(true);
   const [loggingOut, setLoggingOut] = useState(false);
 
+  const { t } = useLanguage();
   const router = useRouter();
+
   const supabase = useMemo(() => createClient(), []);
 
-  const { t } = useLanguage();
-
-  // Check login status and listen for authentication changes
+  // Check authentication status
   useEffect(() => {
     let mounted = true;
 
     const checkSession = async () => {
       const {
         data: { session },
-        error,
       } = await supabase.auth.getSession();
 
-      if (!mounted) return;
-
-      if (error) {
-        console.error("Session error:", error);
+      if (mounted) {
+        setIsLoggedIn(!!session);
+        setAuthLoading(false);
       }
-
-      setIsLoggedIn(!!session);
-      setAuthLoading(false);
     };
 
     checkSession();
 
+    // Listen for login and logout changes
     const {
       data: { subscription },
     } = supabase.auth.onAuthStateChange((_event, session) => {
-      setIsLoggedIn(!!session);
-      setAuthLoading(false);
+      if (mounted) {
+        setIsLoggedIn(!!session);
+        setAuthLoading(false);
+      }
     });
 
     return () => {
@@ -55,25 +61,7 @@ export default function Navbar() {
     };
   }, [supabase]);
 
-  const navigationLinks = [
-    {
-      label: t("common.navigation.home"),
-      href: "/",
-    },
-    {
-      label: t("common.navigation.about"),
-      href: "/#about",
-    },
-    {
-      label: t("common.navigation.services"),
-      href: "/#services",
-    },
-    {
-      label: t("common.navigation.howItWorks"),
-      href: "/#how-it-works",
-    },
-  ];
-
+  // Open AI chatbot
   const openChat = () => {
     setMobileMenuOpen(false);
     window.dispatchEvent(new CustomEvent("finguide:open-chat"));
@@ -81,28 +69,35 @@ export default function Navbar() {
 
   // Logout
   const handleLogout = async () => {
-    if (loggingOut) return;
-
     setLoggingOut(true);
-    setMobileMenuOpen(false);
 
-    try {
-      const { error } = await supabase.auth.signOut();
+    const { error } = await supabase.auth.signOut();
 
-      if (error) {
-        throw error;
-      }
-
-      setIsLoggedIn(false);
-
-      router.push("/");
-      router.refresh();
-    } catch (error) {
-      console.error("Logout failed:", error);
-    } finally {
+    if (error) {
+      console.error("Logout error:", error);
+      alert("Unable to log out. Please try again.");
       setLoggingOut(false);
+      return;
     }
+
+    setIsLoggedIn(false);
+    setMobileMenuOpen(false);
+    setLoggingOut(false);
+
+    router.push("/");
+    router.refresh();
   };
+
+  // Navigation links
+  const navigationLinks = [
+    { label: t("common.navigation.home"), href: "/" },
+    { label: t("common.navigation.about"), href: "/#about" },
+    { label: t("common.navigation.services"), href: "/#services" },
+    {
+      label: t("common.navigation.howItWorks"),
+      href: "/#how-it-works",
+    },
+  ];
 
   return (
     <>
@@ -115,53 +110,29 @@ export default function Navbar() {
           <Link
             key={link.href}
             href={link.href}
-            className="
-              group relative rounded-xl px-4 py-2.5
-              transition-all duration-300 ease-out
-              hover:-translate-y-0.5
-              hover:bg-blue-50/80
-              hover:text-blue-600
-              focus-visible:outline-2
-              focus-visible:outline-offset-2
-              focus-visible:outline-blue-600
-            "
+            className="group relative rounded-lg px-3 py-2 font-medium text-slate-700 transition-colors duration-300 hover:text-green-700"
           >
             <span className="relative z-10">{link.label}</span>
 
+            {/* Animated underline */}
             <span
-              className="
-                absolute bottom-1.5 left-4 right-4
-                h-[2px] origin-left scale-x-0
-                rounded-full bg-gradient-to-r
-                from-blue-600 to-cyan-400
-                transition-transform duration-300 ease-out
-                group-hover:scale-x-100
-              "
+              className="absolute bottom-1 left-1/2 h-[2px] w-0 -translate-x-1/2 rounded-full bg-gradient-to-r from-green-500 to-emerald-400 shadow-[0_0_8px_rgba(34,197,94,0.35)] transition-all duration-300 ease-out group-hover:w-[65%]"
               aria-hidden="true"
             />
           </Link>
         ))}
       </nav>
 
-      {/* Language Selector */}
-      <LanguageSwitcher />
-
-      {/* Desktop Authentication + Mobile Menu */}
+      {/* Right Side Actions */}
       <div className="flex items-center gap-3">
-        {/* Login and Register: Logged Out */}
+        <LanguageSwitcher />
+
+        {/* Show Login and Register when logged out */}
         {!authLoading && !isLoggedIn && (
           <>
             <Link
               href="/login"
-              className="
-                hidden items-center gap-2 rounded-full
-                border border-blue-200 px-4 py-2.5
-                text-sm font-semibold text-blue-700
-                transition-all duration-300
-                hover:-translate-y-0.5
-                hover:bg-blue-50
-                md:inline-flex
-              "
+              className="hidden items-center gap-2 rounded-lg border border-blue-600 px-4 py-2 font-medium text-blue-700 transition hover:bg-blue-50 md:inline-flex"
             >
               <LogIn size={17} />
               {t("common.navigation.login")}
@@ -169,16 +140,7 @@ export default function Navbar() {
 
             <Link
               href="/register"
-              className="
-                hidden items-center gap-2 rounded-full
-                bg-green-600 px-5 py-2.5
-                text-sm font-semibold text-white
-                transition-all duration-300
-                hover:-translate-y-0.5
-                hover:bg-green-700
-                hover:shadow-lg
-                md:inline-flex
-              "
+              className="hidden items-center gap-2 rounded-lg bg-green-600 px-4 py-2 font-medium text-white transition hover:bg-green-700 md:inline-flex"
             >
               <UserPlus size={17} />
               {t("common.navigation.register")}
@@ -186,38 +148,34 @@ export default function Navbar() {
           </>
         )}
 
-        {/* Logout: Logged In */}
+        {/* Show View Profile and Logout when logged in */}
         {!authLoading && isLoggedIn && (
-          <button
-            type="button"
-            onClick={handleLogout}
-            disabled={loggingOut}
-            className="
-              hidden items-center gap-2 rounded-full
-              bg-red-600 px-5 py-2.5
-              text-sm font-semibold text-white
-              transition-all duration-300
-              hover:-translate-y-0.5
-              hover:bg-red-700
-              hover:shadow-lg
-              disabled:cursor-not-allowed
-              disabled:opacity-60
-              md:inline-flex
-            "
-          >
-            <LogOut size={17} />
-            {loggingOut ? "Logging out..." : "Logout"}
-          </button>
+          <>
+            <Link
+              href="/personal-guide/dashboard"
+              className="hidden items-center gap-2 rounded-lg border border-green-600 px-4 py-2 font-medium text-green-700 transition hover:bg-green-50 md:inline-flex"
+            >
+              <User size={17} />
+              {t("common.navigation.viewProfile")}
+            </Link>
+
+            <button
+              onClick={handleLogout}
+              disabled={loggingOut}
+              className="hidden items-center gap-2 rounded-lg bg-red-600 px-4 py-2 font-medium text-white transition hover:bg-red-700 disabled:cursor-not-allowed disabled:opacity-60 md:inline-flex"
+            >
+              <LogOut size={17} />
+              {loggingOut ? "Logging out..." : t("common.navigation.logout")}
+            </button>
+          </>
         )}
 
         {/* Mobile Menu Toggle */}
         <button
-          type="button"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-          className="rounded-xl p-2 text-slate-700 transition hover:bg-slate-100 md:hidden"
-          aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
+          className="rounded-lg p-2 text-slate-700 transition hover:bg-slate-100 md:hidden"
+          aria-label="Toggle navigation menu"
           aria-expanded={mobileMenuOpen}
-          aria-controls="mobile-navigation"
         >
           {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
@@ -226,23 +184,16 @@ export default function Navbar() {
       {/* Mobile Navigation */}
       {mobileMenuOpen && (
         <nav
-          id="mobile-navigation"
-          className="
-            absolute left-0 right-0 top-full z-50
-            flex flex-col gap-4
-            border-t border-slate-100
-            bg-white px-6 py-5
-            text-sm font-medium shadow-lg
-            md:hidden
-          "
+          className="absolute left-0 top-full z-50 flex w-full flex-col gap-2 border-t border-gray-100 bg-white px-5 py-5 shadow-lg md:hidden"
           aria-label="Mobile navigation"
         >
+          {/* Main Navigation Links */}
           {navigationLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
               onClick={() => setMobileMenuOpen(false)}
-              className="transition-colors hover:text-blue-600"
+              className="rounded-lg px-3 py-3 font-medium text-slate-700 transition hover:bg-green-50 hover:text-green-700"
             >
               {link.label}
             </Link>
@@ -256,7 +207,7 @@ export default function Navbar() {
               <Link
                 href="/login"
                 onClick={() => setMobileMenuOpen(false)}
-                className="flex items-center gap-2 font-semibold text-blue-700"
+                className="flex items-center gap-3 rounded-lg px-3 py-3 font-medium text-blue-700 transition hover:bg-blue-50"
               >
                 <LogIn size={18} />
                 {t("common.navigation.login")}
@@ -265,12 +216,7 @@ export default function Navbar() {
               <Link
                 href="/register"
                 onClick={() => setMobileMenuOpen(false)}
-                className="
-                  flex items-center justify-center gap-2
-                  rounded-full bg-green-600 px-5 py-3
-                  font-semibold text-white
-                  transition hover:bg-green-700
-                "
+                className="flex items-center gap-3 rounded-lg bg-green-600 px-3 py-3 font-medium text-white transition hover:bg-green-700"
               >
                 <UserPlus size={18} />
                 {t("common.navigation.register")}
@@ -278,30 +224,37 @@ export default function Navbar() {
             </>
           )}
 
-          {/* Mobile Logout */}
+          {/* Mobile View Profile and Logout */}
           {!authLoading && isLoggedIn && (
-            <button
-              type="button"
-              onClick={handleLogout}
-              disabled={loggingOut}
-              className="
-                flex items-center gap-2
-                font-semibold text-red-600
-                disabled:opacity-60
-              "
-            >
-              <LogOut size={18} />
-              {loggingOut ? "Logging out..." : "Logout"}
-            </button>
+            <>
+              <Link
+                href="/profile"
+                onClick={() => setMobileMenuOpen(false)}
+                className="flex items-center gap-3 rounded-lg px-3 py-3 font-medium text-green-700 transition hover:bg-green-50"
+              >
+                <User size={18} />
+                {t("common.navigation.viewProfile")}
+              </Link>
+
+              <button
+                onClick={handleLogout}
+                disabled={loggingOut}
+                className="flex w-full items-center gap-3 rounded-lg px-3 py-3 text-left font-medium text-red-600 transition hover:bg-red-50 disabled:opacity-60"
+              >
+                <LogOut size={18} />
+                {loggingOut ? "Logging out..." : "Logout"}
+              </button>
+            </>
           )}
 
-          {/* Mobile AI Button */}
+          {/* Mobile AI Chat Button */}
+          <div className="my-1 border-t border-gray-100" />
+
           <button
-            type="button"
             onClick={openChat}
-            className="flex items-center gap-2 text-left font-semibold text-blue-600 sm:hidden"
+            className="flex items-center gap-3 rounded-lg px-3 py-3 font-medium text-green-700 transition hover:bg-green-50"
           >
-            <MessageCircle size={17} />
+            <MessageCircle size={18} />
             {t("common.buttons.askAI")}
           </button>
         </nav>

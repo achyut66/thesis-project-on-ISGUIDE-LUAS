@@ -11,6 +11,7 @@
     "login": "Login",
     "register": "Register",
     "logout": "Logout",
+    "viewProfile": "View Profile",
     "askAI": "Ask AI"
   },
   "buttons": {

@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useMemo, useState } from "react";
 import { useLanguage } from "../context/LanguageContext";
 
 import {
@@ -12,10 +13,48 @@ import {
 
 import Reveal from "../components/ui/Reveal";
 import PersonalGuideButton from "../components/ui/PersonalGuideButton";
+import { createClient } from "@/lib/supabase/client";
 
 export default function Hero() {
-  // Get translation function from LanguageContext
   const { t } = useLanguage();
+
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
+  const [authLoading, setAuthLoading] = useState(true);
+
+  const supabase = useMemo(() => createClient(), []);
+
+  // Check whether the user is logged in
+  useEffect(() => {
+    let mounted = true;
+
+    const checkSession = async () => {
+      const {
+        data: { session },
+      } = await supabase.auth.getSession();
+
+      if (mounted) {
+        setIsLoggedIn(!!session);
+        setAuthLoading(false);
+      }
+    };
+
+    checkSession();
+
+    // Listen for login and logout changes
+    const {
+      data: { subscription },
+    } = supabase.auth.onAuthStateChange((_event, session) => {
+      if (mounted) {
+        setIsLoggedIn(!!session);
+        setAuthLoading(false);
+      }
+    });
+
+    return () => {
+      mounted = false;
+      subscription.unsubscribe();
+    };
+  }, [supabase]);
 
   // Open the existing FinGuide AI chatbot
   const openChat = (suggestion?: string) => {
@@ -82,7 +121,6 @@ export default function Hero() {
           {/* Features */}
           <div className="mt-10 flex items-center gap-3 text-sm text-slate-500">
             <CheckCircle2 className="shrink-0 text-teal-600" size={18} />
-
             <span>{t("home.hero.features")}</span>
           </div>
         </Reveal>
@@ -99,7 +137,6 @@ export default function Hero() {
 
               <div>
                 <p className="font-bold text-slate-900">FinGuide AI</p>
-
                 <p className="text-xs text-slate-500">
                   {t("home.hero.aiPreview.subtitle")}
                 </p>
@@ -107,24 +144,20 @@ export default function Hero() {
 
               <span className="ml-auto flex items-center gap-1.5 text-xs font-medium text-emerald-600">
                 <span className="h-2 w-2 rounded-full bg-emerald-500" />
-
                 {t("home.hero.aiPreview.status")}
               </span>
             </div>
 
             {/* AI Preview Conversation */}
             <div className="space-y-4">
-              {/* Assistant Message */}
               <div className="max-w-[90%] rounded-2xl rounded-bl-sm bg-slate-100 p-4 text-sm leading-6 text-slate-700">
                 {t("home.hero.aiPreview.assistantGreeting")}
               </div>
 
-              {/* User Message */}
               <div className="ml-auto max-w-[80%] rounded-2xl rounded-br-sm bg-blue-600 p-4 text-sm leading-6 text-white">
                 {t("home.hero.aiPreview.userQuestion")}
               </div>
 
-              {/* Assistant Response */}
               <div className="max-w-[92%] rounded-2xl rounded-bl-sm bg-slate-100 p-4 text-sm leading-6 text-slate-700">
                 {t("home.hero.aiPreview.assistantResponse")}
               </div>
@@ -146,13 +179,16 @@ export default function Hero() {
             </button>
           </div>
 
-          <div className="mt-5 ml-6">
-            <PersonalGuideButton />
+          {/* Personalised Guide - Only for logged-out visitors */}
+          {!authLoading && !isLoggedIn && (
+            <div className="mt-5 ml-6">
+              <PersonalGuideButton />
 
-            <p className="mt-3 text-sm text-blue-600">
-              {t("home.hero.finGuideMessageToUser")}
-            </p>
-          </div>
+              <p className="mt-3 text-sm text-blue-600">
+                {t("home.hero.finGuideMessageToUser")}
+              </p>
+            </div>
+          )}
         </Reveal>
       </div>
     </section>
