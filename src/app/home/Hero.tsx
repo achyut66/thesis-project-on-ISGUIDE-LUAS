@@ -145,12 +145,12 @@ export default function Hero() {
               </span>
             </button>
           </div>
+
           <div className="mt-5 ml-6">
             <PersonalGuideButton />
 
             <p className="mt-3 text-sm text-blue-600">
-              Answer a few simple questions and receive guidance based on your
-              situation in Finland.
+              {t("home.hero.finGuideMessageToUser")}
             </p>
           </div>
         </Reveal>
