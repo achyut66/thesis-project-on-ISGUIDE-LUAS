@@ -4,7 +4,6 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/client";
-import { saveUserProfile } from "../../lib/saveUserProfile";
 import { useLanguage } from "../context/LanguageContext";
 
 export default function LoginPage() {
@@ -24,6 +23,7 @@ export default function LoginPage() {
     setLoading(true);
 
     try {
+      // 1. Authenticate the user.
       const { data, error: loginError } =
         await supabase.auth.signInWithPassword({
           email: email.trim(),
@@ -38,18 +38,33 @@ export default function LoginPage() {
         throw new Error("Unable to retrieve your account.");
       }
 
-      // Save questionnaire answers to Supabase, if available.
-      const hasQuestionnaire =
-        localStorage.getItem("finguide_userType") &&
-        localStorage.getItem("finguide_arrivalStatus") &&
-        localStorage.getItem("finguide_registration") &&
-        localStorage.getItem("finguide_interests");
+      // 2. Clear questionnaire data from previous sessions.
+      localStorage.removeItem("finguide_userType");
+      localStorage.removeItem("finguide_arrivalStatus");
+      localStorage.removeItem("finguide_registration");
+      localStorage.removeItem("finguide_interests");
+      localStorage.removeItem("finguide_completedTasks");
 
-      if (hasQuestionnaire) {
-        await saveUserProfile();
+      // 3. Check whether this user already has a profile row.
+      const { data: profile, error: profileError } = await supabase
+        .from("profiles")
+        .select("id")
+        .eq("id", data.user.id)
+        .maybeSingle();
+
+      if (profileError) {
+        throw profileError;
       }
 
-      router.push("/personal-guide/dashboard");
+      // 4. Redirect based on profile existence.
+      if (profile) {
+        // Previously registered user.
+        router.replace("/personal-guide/dashboard");
+      } else {
+        // User without an existing profile.
+        router.replace("/personal-guide");
+      }
+
       router.refresh();
     } catch (err) {
       console.error("Login error:", err);

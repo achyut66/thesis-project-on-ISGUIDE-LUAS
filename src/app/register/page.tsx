@@ -50,7 +50,7 @@ export default function RegisterPage() {
           data: {
             full_name: fullName.trim(),
           },
-          emailRedirectTo: `${window.location.origin}/auth/callback?next=/personal-guide/dashboard`,
+          emailRedirectTo: `${window.location.origin}/auth/callback?next=/personal-guide`,
         },
       });
 
@@ -60,7 +60,7 @@ export default function RegisterPage() {
       }
 
       if (data.session) {
-        router.push("/personal-guide/dashboard");
+        router.push("/personal-guide");
         router.refresh();
       } else {
         setSuccess(

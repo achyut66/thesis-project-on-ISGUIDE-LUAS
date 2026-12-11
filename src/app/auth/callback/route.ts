@@ -6,12 +6,10 @@ export async function GET(request: Request) {
   const { searchParams, origin } = new URL(request.url);
 
   const code = searchParams.get("code");
-  const next = searchParams.get("next") ?? "/personal-guide/dashboard";
+  const next = searchParams.get("next") ?? "/personal-guide";
 
   const safeNext =
-    next.startsWith("/") && !next.startsWith("//")
-      ? next
-      : "/personal-guide/dashboard";
+    next.startsWith("/") && !next.startsWith("//") ? next : "/personal-guide";
 
   if (code) {
     const cookieStore = await cookies();
