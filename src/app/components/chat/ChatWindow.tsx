@@ -1,5 +1,8 @@
 "use client";
+import { useLanguage } from "@/app/context/LanguageContext";
 
+import Link from "next/link";
+import { useState } from "react";
 import type { KeyboardEvent, RefObject } from "react";
 
 import { Loader2, MessageCircle, Send, Sparkles, X } from "lucide-react";
@@ -18,6 +21,8 @@ type ChatWindowProps = {
   loading: boolean;
   setMessage: (value: string) => void;
   sendMessage: () => void | Promise<void>;
+  onStop: () => void;
+  onClear: () => void;
   onClose: () => void;
   chatRef: RefObject<HTMLDivElement | null>;
   chatEndRef: RefObject<HTMLDivElement | null>;
@@ -30,11 +35,15 @@ export default function ChatWindow({
   loading,
   setMessage,
   sendMessage,
+  onStop,
+  onClear,
   onClose,
   chatRef,
   chatEndRef,
   inputRef,
 }: ChatWindowProps) {
+  const { ui } = useLanguage();
+  const [copyStatus, setCopyStatus] = useState("");
   const handleKeyDown = (event: KeyboardEvent<HTMLTextAreaElement>) => {
     if (
       event.key === "Enter" &&
@@ -59,8 +68,8 @@ export default function ChatWindow({
         ref={chatRef}
         role="dialog"
         aria-modal="true"
-        aria-label="FinGuide AI assistant"
-        className="flex h-[min(100dvh,720px)] w-full flex-col overflow-hidden rounded-t-3xl text-blue-600 bg-white shadow-2xl sm:h-[min(85vh,690px)] sm:max-w-[450px] sm:rounded-3xl"
+        aria-label={ui("FinGuide AI assistant")}
+        className="flex h-[min(100dvh,720px)] w-full flex-col overflow-hidden rounded-t-3xl text-blue-600 bg-white shadow-md sm:h-[min(85vh,690px)] sm:max-w-[450px] sm:rounded-3xl"
       >
         {/* Chat Header */}
         <div className="flex items-center gap-3 border-b border-slate-100 bg-white px-5 py-4">
@@ -72,14 +81,29 @@ export default function ChatWindow({
             <h2 className="font-bold">FinGuide AI</h2>
 
             <p className="text-xs text-slate-500">
-              Independent guidance assistant
+              {" "}
+              {ui("Independent guidance assistant")}{" "}
             </p>
           </div>
 
+          {loading ? (
+            <button onClick={onStop}>{ui("Stop")}</button>
+          ) : (
+            messages.length > 0 && (
+              <button
+                onClick={() => {
+                  setCopyStatus("");
+                  onClear();
+                }}
+              >
+                {ui("Clear")}
+              </button>
+            )
+          )}
           <button
             type="button"
             onClick={onClose}
-            aria-label="Close chat"
+            aria-label={ui("Close chat")}
             className="rounded-xl p-2 text-slate-500 hover:bg-slate-100"
           >
             <X size={22} />
@@ -90,8 +114,8 @@ export default function ChatWindow({
         <div
           className="flex-1 space-y-4 overflow-y-auto bg-[#f8fafc] px-4 py-5"
           role="log"
-          aria-label="Conversation"
-          aria-live="off"
+          aria-label={ui("Conversation")}
+          aria-live={loading ? "off" : "polite"}
         >
           {/* Welcome Screen */}
           {messages.length === 0 && (
@@ -100,10 +124,15 @@ export default function ChatWindow({
                 <MessageCircle size={30} />
               </span>
 
-              <h3 className="mt-5 text-xl font-bold">How can I help you?</h3>
+              <h3 className="mt-5 text-xl font-bold">
+                {ui("How can I help you?")}
+              </h3>
 
               <p className="mx-auto mt-2 max-w-xs text-sm leading-6 text-slate-500">
-                Ask about Finnish public services or choose a question below.
+                {" "}
+                {ui(
+                  "Ask about Finnish public services or choose a question below.",
+                )}{" "}
               </p>
 
               <div className="mt-6 flex flex-col gap-2">
@@ -116,12 +145,12 @@ export default function ChatWindow({
                     key={question}
                     type="button"
                     onClick={() => {
-                      setMessage(question);
+                      setMessage(ui(question));
                       inputRef.current?.focus();
                     }}
                     className="rounded-xl border border-slate-200 bg-white px-4 py-3 text-left text-sm text-slate-700 transition hover:border-blue-300 hover:bg-blue-50"
                   >
-                    {question}
+                    {ui(question)}
                   </button>
                 ))}
               </div>
@@ -183,16 +212,26 @@ export default function ChatWindow({
                               </ol>
                             ),
 
-                            a: ({ href, children }) => (
-                              <a
-                                href={href}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="break-all font-semibold text-blue-600 underline"
-                              >
-                                {children}
-                              </a>
-                            ),
+                            img: () => null,
+                            a: ({ href, children }) =>
+                              href &&
+                              [
+                                "https://migri.fi/en/home",
+                                "https://dvv.fi/en/individuals",
+                                "https://www.kela.fi/main-page",
+                                "https://www.vero.fi/en/",
+                              ].includes(href) ? (
+                                <a
+                                  href={href}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="break-all font-semibold text-blue-600 underline"
+                                >
+                                  {children}
+                                </a>
+                              ) : (
+                                <span>{children}</span>
+                              ),
 
                             pre: ({ children }) => (
                               <pre className="my-2 overflow-x-auto rounded-lg bg-slate-900 p-3 text-xs text-white">
@@ -223,6 +262,27 @@ export default function ChatWindow({
                         >
                           {msg.content.trimEnd()}
                         </ReactMarkdown>
+                        {!isStreaming && (
+                          <div className="mt-3 flex gap-4 text-xs text-blue-800">
+                            <button
+                              onClick={async () => {
+                                try {
+                                  await navigator.clipboard.writeText(
+                                    msg.content,
+                                  );
+                                  setCopyStatus("Copied");
+                                } catch {
+                                  setCopyStatus("Unable to copy");
+                                }
+                              }}
+                            >
+                              {ui("Copy")}
+                            </button>
+                            <Link href="/feedback" onClick={onClose}>
+                              {ui("Report an issue")}
+                            </Link>
+                          </div>
+                        )}
                       </div>
                     ) : (
                       <span className="whitespace-pre-wrap break-words">
@@ -235,7 +295,7 @@ export default function ChatWindow({
                       aria-label="AI is generating a response"
                       className="flex items-center gap-2 text-slate-500"
                     >
-                      <span>Thinking</span>
+                      <span>{ui("Thinking")}</span>
 
                       <span className="flex gap-1">
                         {[0, 1, 2].map((number) => (
@@ -258,7 +318,9 @@ export default function ChatWindow({
           <div ref={chatEndRef} />
         </div>
 
-        {/* Chat Input */}
+        <span className="text-center text-sm" role="status">
+          {ui(copyStatus)}
+        </span>
         <form
           onSubmit={(event) => {
             event.preventDefault();
@@ -274,15 +336,17 @@ export default function ChatWindow({
               maxLength={2000}
               onChange={(event) => setMessage(event.target.value)}
               onKeyDown={handleKeyDown}
-              placeholder="Ask your question..."
-              aria-label="Type your question"
-              className="max-h-28 min-h-10 flex-1 resize-none bg-transparent px-2 py-2 text-sm text-slate-900 outline-none placeholder:text-slate-400"
+              placeholder={ui("Ask your question...")}
+              aria-label={ui("Type your question")}
+              className="max-h-28 min-h-10 flex-1 resize-none bg-transparent px-2 py-2 text-sm text-slate-900 outline-none! placeholder:text-slate-400"
             />
 
             <button
               type="submit"
               disabled={loading || !message.trim()}
-              aria-label={loading ? "Generating response" : "Send message"}
+              aria-label={
+                loading ? ui("Generating response") : ui("Send message")
+              }
               className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-600 text-white transition hover:bg-blue-700 disabled:cursor-not-allowed disabled:opacity-50"
             >
               {loading ? (
@@ -293,9 +357,11 @@ export default function ChatWindow({
             </button>
           </div>
 
-          <p className="mt-2 text-center text-[11px] text-slate-400">
-            AI can make mistakes. Verify official requirements with the relevant
-            authority.
+          <p className="mt-2 text-center text-xs text-slate-600">
+            {" "}
+            {ui(
+              "AI can make mistakes. Verify official requirements with the relevant authority.",
+            )}{" "}
           </p>
         </form>
       </div>

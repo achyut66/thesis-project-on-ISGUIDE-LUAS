@@ -1,11 +1,12 @@
 "use client";
+import labels from "@/locales/interface.json";
 import { translate } from "../../lib/translate";
 
 import {
   createContext,
   useContext,
   useEffect,
-  useState,
+  useSyncExternalStore,
   type ReactNode,
 } from "react";
 
@@ -21,6 +22,7 @@ export type LanguageCode = keyof typeof supportedLanguages;
 type LanguageContextType = {
   language: LanguageCode;
   changeLanguage: (language: LanguageCode) => void;
+  ui: (label: string) => string;
   t: (key: string) => string;
 };
 
@@ -29,24 +31,45 @@ const LanguageContext = createContext<LanguageContextType | undefined>(
 );
 
 function isLanguageCode(value: string | null): value is LanguageCode {
-  return value !== null && value in supportedLanguages;
+  return value !== null && Object.hasOwn(supportedLanguages, value);
+}
+
+function subscribe(listener: () => void) {
+  window.addEventListener("storage", listener);
+  window.addEventListener("finguide:language-change", listener);
+  return () => {
+    window.removeEventListener("storage", listener);
+    window.removeEventListener("finguide:language-change", listener);
+  };
+}
+
+function readLanguage(): LanguageCode {
+  let saved;
+  try {
+    saved = localStorage.getItem("finguide-language");
+  } catch {
+    return "en";
+  }
+  return isLanguageCode(saved) ? saved : "en";
 }
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [language, setLanguage] = useState<LanguageCode>("en");
+  const language = useSyncExternalStore(
+    subscribe,
+    readLanguage,
+    (): LanguageCode => "en",
+  );
+  const ui = (label: string): string => {
+    if (language === "en" || !Object.hasOwn(labels, label)) return label;
+    return labels[label as keyof typeof labels][language];
+  };
   const t = (key: string) => translate(language, key);
 
   useEffect(() => {
-    const savedLanguage = localStorage.getItem("finguide-language");
-
-    if (isLanguageCode(savedLanguage)) {
-      setLanguage(savedLanguage);
-    }
-  }, []);
+    document.documentElement.lang = language;
+  }, [language]);
 
   const changeLanguage = (newLanguage: LanguageCode) => {
-    setLanguage(newLanguage);
-
     localStorage.setItem("finguide-language", newLanguage);
 
     window.dispatchEvent(
@@ -61,6 +84,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       value={{
         language,
         changeLanguage,
+        ui,
         t,
       }}
     >

@@ -43,7 +43,7 @@ const immigrationServices = [
     icon: "ShieldCheck",
     website: "https://poliisi.fi/en/frontpage",
   },
-];
+] as const;
 
 // FAQ IDs match the JSON keys.
 const faqs = ["q1", "q2", "q3", "q4", "q5"];

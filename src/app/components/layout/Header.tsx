@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Globe2 } from "lucide-react";
 import Navbar from "./Navbar";
 
@@ -6,26 +7,25 @@ export default function Header() {
     <header
       className="
         sticky top-0 z-40
-        border-b border-slate-200/80
-        bg-white backdrop-blur-xl
+        site-glass border-b border-white/80
       "
     >
       <div
         className="
           mx-auto flex h-20 max-w-7xl
           items-center justify-between
-          px-5 sm:px-8
+          px-3 sm:px-8
         "
       >
         {/* Logo */}
-        <a
+        <Link
           href="/"
-          className="flex items-center gap-3 font-bold tracking-tight"
+          className="flex items-center gap-2 font-bold tracking-tight"
           aria-label="FinGuide home"
         >
           <span
             className="
-              flex h-11 w-11
+              flex h-9 w-9 sm:h-11 sm:w-11
               items-center justify-center
               rounded-2xl bg-blue-600 text-white
               shadow-sm transition-transform duration-300
@@ -40,16 +40,16 @@ export default function Header() {
             <span className="text-blue-600">Guide</span>
             <span
               className="
-                ml-2 align-middle
+                hidden sm:inline ml-2 align-middle
                 text-[10px] font-semibold
                 uppercase tracking-widest
-                text-slate-400
+                text-slate-600
               "
             >
               Beta
             </span>
           </span>
-        </a>
+        </Link>
 
         {/* Navbar */}
         <Navbar />

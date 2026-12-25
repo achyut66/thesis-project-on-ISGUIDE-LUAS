@@ -49,9 +49,9 @@ export default function HowItWorks() {
 
             return (
               <Reveal key={id}>
-                <div className="relative border-t-2 border-blue-200 pt-7">
+                <div className="glass-card relative rounded-3xl border p-7">
                   {/* Step Number */}
-                  <span className="text-5xl font-extrabold text-blue-100">
+                  <span className="text-5xl font-extrabold text-blue-600">
                     {number}
                   </span>
 

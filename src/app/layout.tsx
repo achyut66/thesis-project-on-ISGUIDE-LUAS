@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import SessionBoundary from "./components/layout/SessionBoundary";
 import Header from "./components/layout/Header";
 import Footer from "./components/layout/Footer";
 import ChatWidget from "./components/chat/ChatWidget";
@@ -21,9 +22,15 @@ export default function RootLayout({
     <html lang="en">
       <body className="bg-[#f8fafc] text-slate-900 antialiased">
         <LanguageProvider>
+          <SessionBoundary />
+          <a className="sr-only focus:not-sr-only" href="#content">
+            Skip to content
+          </a>
           <Header />
 
-          {children}
+          <div id="content" tabIndex={-1}>
+            {children}
+          </div>
 
           <Footer />
           <ChatWidget />

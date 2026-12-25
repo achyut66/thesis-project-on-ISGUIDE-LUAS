@@ -1,6 +1,8 @@
 "use client";
+import { useLanguage } from "@/app/context/LanguageContext";
 
-import { useState } from "react";
+import { guideOwner } from "@/lib/saveUserProfile";
+import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 
 const registrationQuestions = [
@@ -38,6 +40,7 @@ const options = [
 ];
 
 export default function RegistrationPage() {
+  const { ui } = useLanguage();
   const router = useRouter();
 
   const [answers, setAnswers] = useState<Record<string, string>>({
@@ -53,12 +56,27 @@ export default function RegistrationPage() {
     }));
   };
 
+  useEffect(() => {
+    let active = true;
+    guideOwner()
+      .then((owner) => {
+        if (!active || sessionStorage.getItem("finguide_owner") !== owner)
+          return;
+        const value = sessionStorage.getItem("finguide_registration");
+        if (value) setAnswers(JSON.parse(value));
+      })
+      .catch(() => undefined);
+    return () => {
+      active = false;
+    };
+  }, []);
+
   const handleNext = () => {
     const allAnswered = Object.values(answers).every((answer) => answer !== "");
 
     if (!allAnswered) return;
 
-    localStorage.setItem("finguide_registration", JSON.stringify(answers));
+    sessionStorage.setItem("finguide_registration", JSON.stringify(answers));
 
     router.push("/personal-guide/interests");
   };
@@ -73,24 +91,28 @@ export default function RegistrationPage() {
           </div>
 
           <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-green-700">
-            FinGuide Personal Assistant
+            {" "}
+            {ui("FinGuide Personal Assistant")}{" "}
           </p>
 
           <h1 className="mb-4 text-3xl font-bold text-gray-900 sm:text-4xl">
-            Let's check your registrations
+            {" "}
+            {ui("Let's check your registrations")}{" "}
           </h1>
 
           <p className="mx-auto max-w-xl text-gray-600">
-            Tell us which important registrations and everyday services you have
-            already completed in Finland.
+            {" "}
+            {ui(
+              "Tell us which important registrations and everyday services you have already completed in Finland.",
+            )}{" "}
           </p>
         </div>
 
         {/* Progress */}
         <div className="mb-8">
           <div className="mb-2 flex justify-between text-sm text-gray-500">
-            <span>Your registrations</span>
-            <span>Step 3 of 4</span>
+            <span>{ui("Your registrations")}</span>
+            <span>{ui("Step 3 of 4")}</span>
           </div>
 
           <div className="h-2 overflow-hidden rounded-full bg-gray-200">
@@ -110,15 +132,16 @@ export default function RegistrationPage() {
 
                   <div>
                     <p className="mb-1 text-xs font-semibold uppercase tracking-wider text-green-700">
-                      Question {index + 1}
+                      {" "}
+                      {ui("Question")} {index + 1}
                     </p>
 
                     <h2 className="text-lg font-bold text-gray-900">
-                      {question.title}
+                      {ui(question.title)}
                     </h2>
 
                     <p className="mt-2 text-sm leading-relaxed text-gray-500">
-                      {question.description}
+                      {ui(question.description)}
                     </p>
                   </div>
                 </div>
@@ -130,6 +153,7 @@ export default function RegistrationPage() {
                     return (
                       <button
                         key={option.id}
+                        aria-pressed={isSelected}
                         type="button"
                         onClick={() => handleAnswer(question.id, option.id)}
                         className={`rounded-xl border p-4 text-left transition-all duration-200 ${
@@ -140,7 +164,7 @@ export default function RegistrationPage() {
                       >
                         <span className="flex items-center justify-between">
                           <span className="font-semibold text-gray-900">
-                            {option.title}
+                            {ui(option.title)}
                           </span>
 
                           <span
@@ -155,7 +179,7 @@ export default function RegistrationPage() {
                         </span>
 
                         <span className="mt-2 block text-xs text-gray-500">
-                          {option.description}
+                          {ui(option.description)}
                         </span>
                       </button>
                     );
@@ -176,7 +200,8 @@ export default function RegistrationPage() {
               onClick={() => router.push("/personal-guide/arrival")}
               className="rounded-full border border-gray-300 px-7 py-3.5 font-semibold text-gray-700 transition hover:bg-gray-100"
             >
-              ← Back
+              {" "}
+              {ui("← Back")}{" "}
             </button>
 
             <button
@@ -185,13 +210,15 @@ export default function RegistrationPage() {
               disabled={Object.values(answers).some((answer) => answer === "")}
               className="rounded-full bg-green-600 px-8 py-3.5 font-semibold text-white transition hover:bg-green-700 disabled:cursor-not-allowed disabled:opacity-40"
             >
-              Next →
+              {" "}
+              {ui("Next →")}{" "}
             </button>
           </div>
         </section>
 
         <p className="mt-6 text-center text-xs text-gray-400">
-          Your answers are used to personalise your guidance.
+          {" "}
+          {ui("Your answers are used to personalise your guidance.")}{" "}
         </p>
       </div>
     </main>

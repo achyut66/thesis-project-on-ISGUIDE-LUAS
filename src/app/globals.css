@@ -65,3 +65,172 @@ html {
     animation: none;
   }
 }
+
+:focus-visible {
+  outline: 3px solid #185bcc;
+  outline-offset: 4px;
+}
+button:not(:disabled),
+summary {
+  cursor: pointer;
+}
+.panel {
+  width: min(44rem, 94%);
+  margin: clamp(1rem, 5vw, 4rem) auto;
+  padding: clamp(1.25rem, 5vw, 3rem);
+  background: white;
+  border: 1px solid #dae4ed;
+  border-radius: 1.5rem;
+  color: #183044;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.panel > * + *,
+.panel form > * + * {
+  margin-top: 1rem;
+}
+.panel h1 {
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
+  font-weight: 750;
+  line-height: 1.2;
+}
+.panel h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-top: 2rem;
+  scroll-margin-top: 6rem;
+}
+.panel form,
+.panel article {
+  padding-block: 1rem;
+  border-block: 1px solid #dde7ed;
+}
+.panel label,
+.panel a {
+  display: block;
+  font-weight: 600;
+}
+.panel a {
+  color: #1552a1;
+  text-decoration: underline;
+}
+.panel :is(input, textarea, select) {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  margin-top: 0.4rem;
+  border: 1px solid #8a9cac;
+  border-radius: 0.7rem;
+  font-weight: 400;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.actions > *,
+.panel button {
+  border-radius: 1.5rem;
+  padding: 0.7rem 1rem;
+  background: #075b45;
+  color: white;
+  font-weight: 600;
+}
+.actions select {
+  background: white;
+  color: #183044;
+  border: 1px solid #8093a1;
+  max-width: 100%;
+}
+.panel button {
+  display: block;
+  margin-top: 1rem;
+}
+.panel button:disabled {
+  opacity: 0.55;
+}
+.panel .danger {
+  background: #a51d31;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+@media print {
+  header,
+  footer,
+  button,
+  .actions,
+  [role="dialog"] {
+    display: none !important;
+  }
+  article {
+    break-inside: avoid;
+  }
+  main * {
+    color: black !important;
+    box-shadow: none !important;
+    background: white !important;
+  }
+  main article a::after {
+    content: " (" attr(href) ")";
+  }
+}
+
+@media screen {
+  body {
+    background:
+      radial-gradient(ellipse at 86% 22%, #acd9ff 0%, transparent 46%),
+      radial-gradient(ellipse at 10% 85%, #abeade 0%, transparent 50%),
+      linear-gradient(125deg,#e1f1ff,#f7fbff 44%,#d1e8fa) fixed;
+    background-attachment: fixed;
+    color: #10233f;
+  }
+
+  .site-glass, .glass-card, .panel {
+    background: rgb(249 253 255 / 92%);
+    box-shadow: inset 0 1px 0 #ffffffc9, 0 12px 44px -20px #25578638;
+    border-color: #ffffffcc;
+  }
+  @supports (backdrop-filter: blur(1px)) {
+    .site-glass, .glass-card, .panel {
+      background: linear-gradient(125deg, #ffffffad, #ffffff70);
+      backdrop-filter: blur(22px) saturate(125%);
+    }
+    header.site-glass {
+      background: #f7fbffbf;
+      box-shadow: 0 4px 24px #1844780a;
+    }
+  }
+
+  .lake-hero {
+    background: url("/lake.svg") center bottom / 100% min(13vw, 188px) no-repeat,
+      radial-gradient(ellipse at 75% 55%, #66d9e699, transparent 38%),
+      linear-gradient(155deg,#dbedff66, #ffffff2e 60%,#bef0fa66);
+  }
+  .lake-hero .glass-card {
+    box-shadow: none;
+  }
+  .lake-cta {
+    margin: 0 auto clamp(2rem,5vw,5rem);
+    width: min(94%, 1216px);
+    border-radius: 2rem;
+    background: linear-gradient(120deg,#153f93ed,#164db8ef 50%,#006a7ced);
+    border: 1px solid #ffffff99;
+    box-shadow: 0 20px 50px -22px #16468c70;
+  }
+  @media (max-width: 800px) {
+    .lake-hero {background-size: 900px 142px, auto, auto;}
+  }
+  @media (prefers-reduced-transparency: reduce) {
+    .site-glass, header.site-glass, .glass-card, .panel {
+      background: #f8fcff;
+      backdrop-filter: none;
+    }
+  }
+}

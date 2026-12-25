@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 260" preserveAspectRatio="none" fill="none">
+  <defs>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#98d6ef"/>
+      <stop offset="1" stop-color="#dcf5fb" stop-opacity="0"/>
+    </linearGradient>
+    <path id="pine" d="M0 0l-7 21 3-2-7 16 5-2-8 17 12-2v7h4v-7l12 2-8-17 5 2-7-16 3 2z"/>
+    <g id="trees">
+      <use href="#pine" transform="translate(0 19) scale(.67)"/>
+      <use href="#pine" transform="translate(10 5) scale(.92)"/>
+      <use href="#pine" transform="translate(21 15) scale(.72)"/>
+      <use href="#pine" transform="translate(33 0)"/>
+      <use href="#pine" transform="translate(44 26) scale(.55)"/>
+      <use href="#pine" transform="translate(52 17) scale(.72)"/>
+      <use href="#pine" transform="translate(64 9) scale(.88)"/>
+      <use href="#pine" transform="translate(77 16) scale(.75)"/>
+    </g>
+    <g id="grove">
+      <use href="#trees"/>
+      <use href="#trees" transform="translate(85 15) scale(.75)"/>
+      <use href="#trees" transform="translate(148 6) scale(.9)"/>
+      <use href="#trees" transform="translate(220 22) scale(.62)"/>
+    </g>
+  </defs>
+  <path fill="#639dcd" opacity=".16" d="M0 78Q160 45 365 102T710 121Q840 92 964 113T1250 87Q1460 53 1600 56V157H0Z"/>
+  <path fill="#5189b9" opacity=".22" d="M0 86Q140 67 292 119T630 138Q748 119 882 136T1200 111Q1440 46 1600 101V158H0Z"/>
+  <path fill="url(#lake)" d="M0 151h1600v109H0z"/>
+  <g fill="#3989a6" opacity=".39">
+    <use href="#grove" transform="translate(0 39) scale(1.42)"/>
+    <use href="#grove" transform="translate(379 94) scale(.78)"/>
+    <use href="#grove" transform="translate(578 128) scale(.39)"/>
+    <path d="M0 99Q200 95 380 103L382 126Q490 124 580 129L580 144Q669 142 730 150L0 162Z"/>
+  </g>
+  <g fill="#296796" opacity=".44">
+    <use href="#grove" transform="translate(1600 13) scale(-1.85 1.85)"/>
+    <use href="#grove" transform="translate(1130 94) scale(-.87 .87)"/>
+    <path d="M1600 88Q1300 81 1112 100L1112 128Q966 122 900 133L824 155L1600 166Z"/>
+  </g>
+  <path stroke="#f8ffff" stroke-width="2" opacity=".72" d="M0 165h424m21 0h130m98-6h269m-456 21h160m40 0h52m170-6h390m-484 17h202m-832 14h268m715-12h296m-985 25h224"/>
+</svg>

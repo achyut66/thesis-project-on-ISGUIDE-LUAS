@@ -40,12 +40,16 @@ export function useTranslation(text: string) {
       return;
     }
 
-    const cached = getCachedTranslation(cacheKey);
+    async function resolveTranslation() {
+      const cached = getCachedTranslation(cacheKey);
 
-    if (cached !== null) {
-      setResult({ key: cacheKey, value: cached });
-      setLoading(false);
-      return;
+      if (cached !== null) {
+        setResult({ key: cacheKey, value: cached });
+        setLoading(false);
+        return;
+      }
+
+      return translate();
     }
 
     const controller = new AbortController();
@@ -98,7 +102,7 @@ export function useTranslation(text: string) {
       }
     }
 
-    translate();
+    void resolveTranslation();
 
     return () => controller.abort();
   }, [cacheKey, language, text]);

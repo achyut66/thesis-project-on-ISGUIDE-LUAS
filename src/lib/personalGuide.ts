@@ -14,7 +14,7 @@ type RegistrationAnswers = {
   bank?: string;
 };
 
-type UserProfile = {
+export type UserProfile = {
   userType: string;
   arrivalStatus: string;
   registration: RegistrationAnswers;

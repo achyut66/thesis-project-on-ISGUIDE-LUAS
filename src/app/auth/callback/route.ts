@@ -9,7 +9,7 @@ export async function GET(request: Request) {
   const next = searchParams.get("next") ?? "/personal-guide";
 
   const safeNext =
-    next.startsWith("/") && !next.startsWith("//") ? next : "/personal-guide";
+    next === "/profile" ? "/profile" : "/personal-guide/dashboard";
 
   if (code) {
     const cookieStore = await cookies();

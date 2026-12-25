@@ -1,21 +1,33 @@
 "use client";
+import Tools from "./Tools";
+import Planner from "./Planner";
+import { useLanguage } from "@/app/context/LanguageContext";
 
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { generateRecommendations, GuideTask } from "../../../lib/personalGuide";
 
-type UserProfile = {
-  userType: string;
-  arrivalStatus: string;
-  registration: {
-    personalId?: string;
-    address?: string;
-    bank?: string;
-  };
-  interests: string[];
-};
+import type { UserProfile } from "@/lib/personalGuide";
+import Reminder from "../../components/ui/Reminder";
+import Link from "next/link";
+import { createClient } from "@/lib/supabase/client";
+import { readProgress, setTask, type Progress, type Status } from "@/lib/tasks";
+import {
+  editDraft,
+  guideOwner,
+  loadUserProfile,
+  progressKey,
+} from "@/lib/saveUserProfile";
 
-const STORAGE_KEY = "finguide_completedTasks";
+const taskPath: Record<string, string> = {
+  "prepare-arrival": "/services/immigration-and-registration",
+  "bank-account": "/services/housing-and-everyday-life",
+  "employment-guidance": "/services/employment-and-taxation",
+  education: "/services/education-and-integration",
+  "student-services": "/services/education-and-integration",
+  housing: "/services/housing-and-everyday-life",
+  "general-information": "/services/general-information",
+};
 
 const userTypeLabels: Record<string, string> = {
   student: "International Student",
@@ -28,56 +40,57 @@ const userTypeLabels: Record<string, string> = {
 const arrivalLabels: Record<string, string> = {
   "not-arrived": "Preparing to move to Finland",
   "recently-arrived": "Recently arrived",
-  "long-term": "Living in Finland for more than 6 months",
+  "long-term": "Living in Finland for at least 6 months",
 };
 
 export default function PersonalDashboard() {
+  const { ui } = useLanguage();
   const router = useRouter();
 
   const [profile, setProfile] = useState<UserProfile | null>(null);
-  const [completedTasks, setCompletedTasks] = useState<string[]>([]);
+  const [states, setStates] = useState<Progress>({});
+  const [filter, setFilter] = useState("All tasks");
+  const [categoryFilter, setCategoryFilter] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [failed, setFailed] = useState(false);
+  const [synced, setSynced] = useState(false);
+  const [name, setName] = useState("");
+  const completedTasks = Object.keys(states).filter(
+    (id) => states[id] === "completed",
+  );
   const [loading, setLoading] = useState(true);
 
+  const [account, setAccount] = useState("");
+  const [loadFailed, setLoadFailed] = useState(false);
+
   useEffect(() => {
-    try {
-      const userType = localStorage.getItem("finguide_userType");
-      const arrivalStatus = localStorage.getItem("finguide_arrivalStatus");
-      const registrationData = localStorage.getItem("finguide_registration");
-      const interestsData = localStorage.getItem("finguide_interests");
-
-      if (!userType || !arrivalStatus || !registrationData || !interestsData) {
+    let cancelled = false;
+    async function load() {
+      const owner = await guideOwner();
+      const saved = await loadUserProfile(owner);
+      if (cancelled) return;
+      if (!saved) {
         router.replace("/personal-guide");
         return;
       }
-
-      const parsedRegistration = JSON.parse(registrationData);
-      const parsedInterests = JSON.parse(interestsData);
-
-      if (
-        typeof parsedRegistration !== "object" ||
-        parsedRegistration === null ||
-        !Array.isArray(parsedInterests)
-      ) {
-        router.replace("/personal-guide");
-        return;
-      }
-
-      const savedCompleted = localStorage.getItem(STORAGE_KEY);
-
-      setCompletedTasks(savedCompleted ? JSON.parse(savedCompleted) : []);
-
-      setProfile({
-        userType,
-        arrivalStatus,
-        registration: parsedRegistration,
-        interests: parsedInterests,
-      });
-    } catch (error) {
-      console.error("Could not load FinGuide profile:", error);
-      router.replace("/personal-guide");
-    } finally {
+      const { tasks, synced } = await readProgress(owner);
+      const { data } = await createClient().auth.getSession();
+      if (cancelled || (data.session?.user.id ?? "guest") !== owner) return;
+      const fullName = data.session?.user.user_metadata.full_name;
+      setName(typeof fullName === "string" ? fullName : "");
+      setAccount(owner);
+      setStates(tasks);
+      setSynced(synced);
+      setProfile(saved);
       setLoading(false);
     }
+    load().catch((error) => {
+      console.error("Guide load failed", error);
+      if (!cancelled) setLoadFailed(true);
+    });
+    return () => {
+      cancelled = true;
+    };
   }, [router]);
 
   const recommendations = useMemo(() => {
@@ -86,16 +99,19 @@ export default function PersonalDashboard() {
     return generateRecommendations(profile);
   }, [profile]);
 
-  const toggleTask = (taskId: string) => {
-    setCompletedTasks((previous) => {
-      const updated = previous.includes(taskId)
-        ? previous.filter((id) => id !== taskId)
-        : [...previous, taskId];
-
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(updated));
-
-      return updated;
-    });
+  const updateTask = async (id: string, status: Status) => {
+    setBusy(true);
+    setFailed(false);
+    try {
+      const updated = { ...states, [id]: status };
+      if (synced) await setTask(account, id, status);
+      else localStorage.setItem(progressKey(account), JSON.stringify(updated));
+      setStates(updated);
+    } catch {
+      setFailed(true);
+    } finally {
+      setBusy(false);
+    }
   };
 
   const completedCount = recommendations.filter((task) =>
@@ -107,35 +123,36 @@ export default function PersonalDashboard() {
       ? Math.round((completedCount / recommendations.length) * 100)
       : 0;
 
-  const handleStartAgain = () => {
-    const confirmed = window.confirm(
-      "Are you sure you want to restart your questionnaire? Your current profile and completed tasks will be cleared.",
+  if (loadFailed) {
+    return (
+      <main className="p-12 text-center">
+        <p role="alert">{ui("Could not load your saved guide.")}</p>
+        <button className="underline" onClick={() => window.location.reload()}>
+          {ui("Try again")}
+        </button>
+      </main>
     );
-
-    if (!confirmed) return;
-
-    [
-      "finguide_userType",
-      "finguide_arrivalStatus",
-      "finguide_registration",
-      "finguide_interests",
-      STORAGE_KEY,
-    ].forEach((key) => localStorage.removeItem(key));
-
-    router.push("/personal-guide");
-  };
+  }
 
   if (loading || !profile) {
     return (
       <main className="flex min-h-screen items-center justify-center bg-green-50">
         <p className="text-green-700 font-medium">
-          Preparing your personal FinGuide...
+          {" "}
+          {ui("Preparing your personal FinGuide...")}{" "}
         </p>
       </main>
     );
   }
 
-  const groupedTasks = recommendations.reduce<Record<string, GuideTask[]>>(
+  const visible = recommendations.filter(
+    (task) =>
+      (!categoryFilter || task.category === categoryFilter) &&
+      (filter === "All tasks" ||
+        filter === task.priority ||
+        filter === (states[task.id] || "pending")),
+  );
+  const groupedTasks = visible.reduce<Record<string, GuideTask[]>>(
     (groups, task) => {
       if (!groups[task.category]) {
         groups[task.category] = [];
@@ -156,67 +173,126 @@ export default function PersonalDashboard() {
           <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-center">
             <div>
               <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-green-100">
-                FinGuide Personal Dashboard
+                {" "}
+                {ui("FinGuide Personal Dashboard")}{" "}
               </p>
 
               <h1 className="text-3xl font-bold sm:text-4xl">
-                Your Finland Journey 🌱
+                {" "}
+                {ui("Your Finland Journey 🌱")}{" "}
+                {name && <span className="block text-xl mt-3">{name}</span>}
               </h1>
 
               <p className="mt-3 max-w-xl text-green-50">
-                Welcome! We have prepared a list of recommendations based on
-                your situation and the areas where you need help.
+                {" "}
+                {ui(
+                  "Welcome! We have prepared a list of recommendations based on your situation and the areas where you need help.",
+                )}{" "}
               </p>
             </div>
 
             <div className="flex h-24 w-24 shrink-0 flex-col items-center justify-center rounded-full border-4 border-white/30 bg-white/10">
               <span className="text-3xl font-bold">{progress}%</span>
-              <span className="text-xs text-green-50">Completed</span>
+              <span className="text-xs text-green-50">{ui("Completed")}</span>
             </div>
           </div>
         </section>
 
+        <nav className="actions mb-6" aria-label={ui("Guide")}>
+          {account !== "guest" && (
+            <Link href="/profile">{ui("Account settings")}</Link>
+          )}
+          <button
+            onClick={() => {
+              editDraft(account, profile);
+              router.push("/personal-guide");
+            }}
+          >
+            {ui("Edit answers")}
+          </button>
+          {account !== "guest" && (
+            <Link href="/services#saved">{ui("Saved services")}</Link>
+          )}
+          <button onClick={() => window.print()}>
+            {ui("Print / Save PDF")}
+          </button>
+          <button
+            onClick={() =>
+              window.dispatchEvent(new CustomEvent("finguide:open-chat"))
+            }
+          >
+            {ui("Ask AI")}
+          </button>
+        </nav>
+        {!synced && (
+          <p className="mb-5 text-amber-900" role="status">
+            {ui("Task progress is saved only on this device.")}
+          </p>
+        )}
         {/* Profile summary */}
         <section className="mb-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           <div className="rounded-2xl border border-gray-100 bg-white p-5 shadow-sm">
-            <p className="text-sm text-gray-500">Your situation</p>
+            <p className="text-sm text-gray-500">{ui("Your situation")}</p>
             <h3 className="mt-2 font-bold text-gray-900">
-              {userTypeLabels[profile.userType] || "Other"}
+              {ui(userTypeLabels[profile.userType] || "Other")}
             </h3>
           </div>
 
           <div className="rounded-2xl border border-gray-100 bg-white p-5 shadow-sm">
-            <p className="text-sm text-gray-500">Arrival status</p>
+            <p className="text-sm text-gray-500">{ui("Arrival status")}</p>
             <h3 className="mt-2 font-bold text-gray-900">
-              {arrivalLabels[profile.arrivalStatus] || "Not specified"}
+              {ui(arrivalLabels[profile.arrivalStatus] || "Not specified")}
             </h3>
           </div>
 
           <div className="rounded-2xl border border-gray-100 bg-white p-5 shadow-sm">
-            <p className="text-sm text-gray-500">Your recommendations</p>
+            <p className="text-sm text-gray-500">
+              {ui("Your recommendations")}
+            </p>
             <h3 className="mt-2 font-bold text-gray-900">
-              {recommendations.length} suggested tasks
+              {recommendations.length} {ui("suggested tasks")}{" "}
             </h3>
           </div>
         </section>
 
         {/* Progress section */}
+        <Planner
+          key={account}
+          owner={account}
+          profile={profile}
+          tasks={recommendations.filter((t) => !completedTasks.includes(t.id))}
+          reveal={() => {
+            setFilter("All tasks");
+            setCategoryFilter("");
+          }}
+        />
+        <Tools />
+
         <section className="mb-9 rounded-2xl border border-gray-100 bg-white p-6 shadow-sm">
           <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
             <div>
-              <h2 className="text-lg font-bold text-gray-900">Your progress</h2>
+              <h2 className="text-lg font-bold text-gray-900">
+                {ui("Your progress")}
+              </h2>
 
               <p className="mt-1 text-sm text-gray-500">
-                {completedCount} of {recommendations.length} tasks completed
+                {completedCount} {ui("of")} {recommendations.length}{" "}
+                {ui("tasks completed")}{" "}
               </p>
             </div>
 
             <span className="rounded-full bg-green-50 px-4 py-2 text-sm font-semibold text-green-700">
-              {progress}% completed
+              {progress}
+              {ui("% completed")}{" "}
             </span>
           </div>
 
-          <div className="h-3 overflow-hidden rounded-full bg-gray-100">
+          <div
+            role="progressbar"
+            aria-label={ui("Your progress")}
+            aria-valuenow={progress}
+            className="h-3 overflow-hidden rounded-full bg-gray-100"
+          >
             <div
               className="h-full rounded-full bg-green-600 transition-all duration-500"
               style={{ width: `${progress}%` }}
@@ -225,21 +301,66 @@ export default function PersonalDashboard() {
 
           {progress === 100 && (
             <p className="mt-4 text-sm font-medium text-green-700">
-              🎉 Great work! You have completed all your suggested tasks.
+              {" "}
+              {ui(
+                "🎉 Great work! You have completed all your suggested tasks.",
+              )}{" "}
             </p>
           )}
         </section>
 
+        <div className="actions mb-6">
+          <select
+            aria-label={ui("Filter tasks")}
+            value={filter}
+            onChange={(e) => setFilter(e.target.value)}
+          >
+            {[
+              "All tasks",
+              "High",
+              "Medium",
+              "Low",
+              "pending",
+              "started",
+              "completed",
+            ].map((v) => (
+              <option value={v} key={v}>
+                {ui(v)}
+              </option>
+            ))}
+          </select>
+          <select
+            aria-label={ui("Category")}
+            value={categoryFilter}
+            onChange={(e) => setCategoryFilter(e.target.value)}
+          >
+            <option value="">{ui("All categories")}</option>
+            {[...new Set(recommendations.map((t) => t.category))].map((v) => (
+              <option key={v} value={v}>
+                {ui(v)}
+              </option>
+            ))}
+          </select>
+        </div>
+        {failed && (
+          <p role="alert">
+            {ui("Could not save your progress. Please retry.")}
+          </p>
+        )}
+        {!visible.length && <p role="status">{ui("No matching tasks.")}</p>}
         {/* Recommendations */}
         <section>
           <div className="mb-6">
             <h2 className="text-2xl font-bold text-gray-900">
-              Your personalised recommendations
+              {" "}
+              {ui("Your personalised recommendations")}{" "}
             </h2>
 
             <p className="mt-2 text-gray-500">
-              Here are some suggested next steps based on your answers. You can
-              update your progress whenever you like.
+              {" "}
+              {ui(
+                "Here are some suggested next steps based on your answers. You can update your progress whenever you like.",
+              )}{" "}
             </p>
           </div>
 
@@ -247,7 +368,7 @@ export default function PersonalDashboard() {
             {Object.entries(groupedTasks).map(([category, tasks]) => (
               <div key={category}>
                 <h3 className="mb-4 text-lg font-bold text-gray-800">
-                  {category}
+                  {ui(category)}
                 </h3>
 
                 <div className="grid gap-4 lg:grid-cols-2">
@@ -256,6 +377,8 @@ export default function PersonalDashboard() {
 
                     return (
                       <article
+                        id={"task-" + task.id}
+                        style={{ scrollMarginTop: 100 }}
                         key={task.id}
                         className={`rounded-2xl border bg-white p-6 shadow-sm transition ${
                           isCompleted
@@ -265,7 +388,7 @@ export default function PersonalDashboard() {
                       >
                         <div className="mb-4 flex items-start justify-between gap-3">
                           <span className="rounded-full bg-gray-100 px-3 py-1 text-xs font-semibold text-gray-600">
-                            {task.category}
+                            {ui(task.category)}
                           </span>
 
                           <span
@@ -277,7 +400,7 @@ export default function PersonalDashboard() {
                                   : "bg-blue-50 text-blue-600"
                             }`}
                           >
-                            {task.priority} priority
+                            {ui(task.priority)} {ui("priority")}{" "}
                           </span>
                         </div>
 
@@ -287,14 +410,45 @@ export default function PersonalDashboard() {
                           }`}
                         >
                           {isCompleted && "✓ "}
-                          {task.title}
+                          {ui(task.title)}
                         </h4>
 
                         <p className="mt-2 text-sm leading-relaxed text-gray-500">
-                          {task.description}
+                          {ui(task.description)}
                         </p>
 
                         <div className="mt-6 flex flex-wrap items-center gap-3">
+                          {!isCompleted && (
+                            <button
+                              className="underline"
+                              disabled={busy}
+                              onClick={() =>
+                                updateTask(
+                                  task.id,
+                                  states[task.id] === "started"
+                                    ? "pending"
+                                    : "started",
+                                )
+                              }
+                            >
+                              {states[task.id] === "started"
+                                ? ui("In progress ✓")
+                                : ui("Start task")}
+                            </button>
+                          )}
+                          <button
+                            className="text-green-800 underline"
+                            onClick={() =>
+                              window.dispatchEvent(
+                                new CustomEvent("finguide:open-chat", {
+                                  detail: { suggestion: ui(task.title) },
+                                }),
+                              )
+                            }
+                          >
+                            {ui("Ask AI")}
+                          </button>
+                          {!isCompleted && <Reminder title={ui(task.title)} />}
                           {task.url && (
                             <a
                               href={task.url}
@@ -302,23 +456,31 @@ export default function PersonalDashboard() {
                               rel="noopener noreferrer"
                               className="rounded-full bg-green-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-green-700"
                             >
-                              {task.actionLabel} ↗
+                              {ui(task.actionLabel)} ↗
                             </a>
                           )}
 
                           {!task.url && (
                             <button
                               type="button"
-                              onClick={() => router.push("/services")}
+                              onClick={() =>
+                                router.push(taskPath[task.id] ?? "/services")
+                              }
                               className="rounded-full bg-green-600 px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-green-700"
                             >
-                              {task.actionLabel} →
+                              {ui(task.actionLabel)} →
                             </button>
                           )}
 
                           <button
                             type="button"
-                            onClick={() => toggleTask(task.id)}
+                            disabled={busy}
+                            onClick={() =>
+                              updateTask(
+                                task.id,
+                                isCompleted ? "pending" : "completed",
+                              )
+                            }
                             className={`rounded-full border px-5 py-2.5 text-sm font-semibold transition ${
                               isCompleted
                                 ? "border-green-300 text-green-700 hover:bg-green-100"
@@ -326,8 +488,8 @@ export default function PersonalDashboard() {
                             }`}
                           >
                             {isCompleted
-                              ? "Mark as incomplete"
-                              : "Mark as completed"}
+                              ? ui("Mark as incomplete")
+                              : ui("Mark as completed")}
                           </button>
                         </div>
                       </article>
@@ -339,45 +501,11 @@ export default function PersonalDashboard() {
           </div>
         </section>
 
-        {/* Chatbot section */}
-        <section className="mt-10 rounded-3xl border border-green-100 bg-green-50 p-7 text-center sm:p-9">
-          <div className="mb-3 text-3xl">💬</div>
-
-          <h2 className="text-xl font-bold text-gray-900">Need more help?</h2>
-
-          <p className="mx-auto mt-2 max-w-lg text-sm text-gray-600">
-            Ask the FinGuide AI assistant about Finnish services, registrations
-            or your recommended next steps.
-          </p>
-
-          <p className="mt-4 text-sm font-medium text-green-700">
-            Open the chat assistant to get more guidance.
-          </p>
-        </section>
-
-        {/* Footer actions */}
-        <div className="mt-8 flex flex-wrap justify-between gap-4">
-          <button
-            type="button"
-            onClick={() => router.push("/")}
-            className="rounded-full border border-gray-300 px-6 py-3 text-sm font-semibold text-gray-700 transition hover:bg-white"
-          >
-            ← Back to Homepage
-          </button>
-
-          <button
-            type="button"
-            onClick={handleStartAgain}
-            className="rounded-full border border-red-200 px-6 py-3 text-sm font-semibold text-red-600 transition hover:bg-red-50"
-          >
-            Restart Questionnaire
-          </button>
-        </div>
-
         <p className="mt-8 text-center text-xs leading-relaxed text-gray-400">
-          FinGuide provides general guidance and is not an official Finnish
-          government service. Always verify requirements and eligibility with
-          the relevant authority.
+          {" "}
+          {ui(
+            "FinGuide provides general guidance and is not an official Finnish government service. Always verify requirements and eligibility with the relevant authority.",
+          )}{" "}
         </p>
       </div>
     </main>

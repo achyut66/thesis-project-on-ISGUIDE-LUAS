@@ -1,6 +1,8 @@
 "use client";
+import { useLanguage } from "@/app/context/LanguageContext";
 
-import { useState } from "react";
+import { clearDraft, guideOwner } from "@/lib/saveUserProfile";
+import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 
 const userTypes = [
@@ -37,13 +39,38 @@ const userTypes = [
 ];
 
 export default function PersonalGuidePage() {
+  const { ui } = useLanguage();
   const router = useRouter();
   const [selectedType, setSelectedType] = useState("");
 
-  const handleNext = () => {
+  useEffect(() => {
+    let active = true;
+    guideOwner()
+      .then((owner) => {
+        if (!active || sessionStorage.getItem("finguide_owner") !== owner)
+          return;
+        const value = sessionStorage.getItem("finguide_userType");
+        if (value) setSelectedType(value);
+      })
+      .catch(() => undefined);
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const handleNext = async () => {
     if (!selectedType) return;
 
-    localStorage.setItem("finguide_userType", selectedType);
+    try {
+      const owner = await guideOwner();
+      if (sessionStorage.getItem("finguide_owner") !== owner) clearDraft();
+      sessionStorage.setItem("finguide_owner", owner);
+    } catch {
+      window.alert(ui("Unable to check your session. Please try again."));
+      return;
+    }
+
+    sessionStorage.setItem("finguide_userType", selectedType);
     router.push("/personal-guide/arrival");
   };
 
@@ -57,25 +84,28 @@ export default function PersonalGuidePage() {
           </div>
 
           <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-green-700">
-            FinGuide Personal Assistant
+            {" "}
+            {ui("FinGuide Personal Assistant")}{" "}
           </p>
 
           <h1 className="mb-4 text-3xl font-bold text-gray-900 sm:text-4xl">
-            Your journey in Finland starts here
+            {" "}
+            {ui("Your journey in Finland starts here")}{" "}
           </h1>
 
           <p className="mx-auto max-w-xl text-gray-600">
-            Tell us a little about yourself. We will create a personalised guide
-            to help you understand the services, registrations and opportunities
-            relevant to your situation in Finland.
+            {" "}
+            {ui(
+              "Tell us a little about yourself. We will create a personalised guide to help you understand the services, registrations and opportunities relevant to your situation in Finland.",
+            )}{" "}
           </p>
         </div>
 
         {/* Progress */}
         <div className="mb-8">
           <div className="mb-2 flex justify-between text-sm text-gray-500">
-            <span>Getting to know you</span>
-            <span>Step 1 of 4</span>
+            <span>{ui("Getting to know you")}</span>
+            <span>{ui("Step 1 of 4")}</span>
           </div>
 
           <div className="h-2 overflow-hidden rounded-full bg-gray-200">
@@ -86,11 +116,15 @@ export default function PersonalGuidePage() {
         {/* Question */}
         <section className="rounded-3xl border border-gray-100 bg-white p-6 shadow-xl sm:p-9">
           <h2 className="mb-2 text-xl font-bold text-gray-900 sm:text-2xl">
-            What best describes your situation?
+            {" "}
+            {ui("What best describes your situation?")}{" "}
           </h2>
 
           <p className="mb-7 text-sm text-gray-500">
-            Choose the option that best matches your current situation.
+            {" "}
+            {ui(
+              "Choose the option that best matches your current situation.",
+            )}{" "}
           </p>
 
           <div className="space-y-3">
@@ -100,6 +134,7 @@ export default function PersonalGuidePage() {
               return (
                 <button
                   key={type.id}
+                  aria-pressed={isSelected}
                   type="button"
                   onClick={() => setSelectedType(type.id)}
                   className={`flex w-full items-center gap-4 rounded-2xl border p-4 text-left transition-all duration-200 ${
@@ -114,10 +149,10 @@ export default function PersonalGuidePage() {
 
                   <span className="flex-1">
                     <span className="block font-semibold text-gray-900">
-                      {type.title}
+                      {ui(type.title)}
                     </span>
                     <span className="mt-1 block text-sm text-gray-500">
-                      {type.description}
+                      {ui(type.description)}
                     </span>
                   </span>
 
@@ -143,13 +178,15 @@ export default function PersonalGuidePage() {
               disabled={!selectedType}
               className="rounded-full bg-green-600 px-8 py-3.5 font-semibold text-white transition hover:bg-green-700 disabled:cursor-not-allowed disabled:opacity-40"
             >
-              Next →
+              {" "}
+              {ui("Next →")}{" "}
             </button>
           </div>
         </section>
 
         <p className="mt-6 text-center text-xs text-gray-400">
-          Your answers help us provide more relevant guidance.
+          {" "}
+          {ui("Your answers help us provide more relevant guidance.")}{" "}
         </p>
       </div>
     </main>

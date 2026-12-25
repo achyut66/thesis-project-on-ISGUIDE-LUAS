@@ -12,7 +12,7 @@ export default function CTA() {
   };
 
   return (
-    <section className="relative overflow-hidden bg-blue-700 py-20 text-white sm:py-24">
+    <section className="lake-cta relative overflow-hidden py-16 text-white sm:py-20">
       <div className="relative mx-auto max-w-7xl px-5 text-center sm:px-8">
         {/* Sparkle Icon */}
         <div className="mb-6 flex justify-center">

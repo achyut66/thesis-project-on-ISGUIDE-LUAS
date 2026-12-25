@@ -1,6 +1,8 @@
 "use client";
+import { useLanguage } from "@/app/context/LanguageContext";
 
-import { useState } from "react";
+import { guideOwner } from "@/lib/saveUserProfile";
+import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 
 const arrivalOptions = [
@@ -19,19 +21,35 @@ const arrivalOptions = [
   {
     id: "long-term",
     title: "I've been living in Finland for a while",
-    description: "I've been here for more than 6 months.",
+    description: "I've been here for at least 6 months.",
     icon: "🏡",
   },
 ];
 
 export default function ArrivalPage() {
+  const { ui } = useLanguage();
   const router = useRouter();
   const [arrivalStatus, setArrivalStatus] = useState("");
+
+  useEffect(() => {
+    let active = true;
+    guideOwner()
+      .then((owner) => {
+        if (!active || sessionStorage.getItem("finguide_owner") !== owner)
+          return;
+        const value = sessionStorage.getItem("finguide_arrivalStatus");
+        if (value) setArrivalStatus(value);
+      })
+      .catch(() => undefined);
+    return () => {
+      active = false;
+    };
+  }, []);
 
   const handleNext = () => {
     if (!arrivalStatus) return;
 
-    localStorage.setItem("finguide_arrivalStatus", arrivalStatus);
+    sessionStorage.setItem("finguide_arrivalStatus", arrivalStatus);
 
     router.push("/personal-guide/registration");
   };
@@ -50,24 +68,28 @@ export default function ArrivalPage() {
           </div>
 
           <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-green-700">
-            FinGuide Personal Assistant
+            {" "}
+            {ui("FinGuide Personal Assistant")}{" "}
           </p>
 
           <h1 className="mb-4 text-3xl font-bold text-gray-900 sm:text-4xl">
-            Let's understand your journey
+            {" "}
+            {ui("Let's understand your journey")}{" "}
           </h1>
 
           <p className="mx-auto max-w-xl text-gray-600">
-            Your arrival situation helps us recommend the right information and
-            next steps for your move to Finland.
+            {" "}
+            {ui(
+              "Your arrival situation helps us recommend the right information and next steps for your move to Finland.",
+            )}{" "}
           </p>
         </div>
 
         {/* Progress */}
         <div className="mb-8">
           <div className="mb-2 flex justify-between text-sm text-gray-500">
-            <span>Your arrival</span>
-            <span>Step 2 of 4</span>
+            <span>{ui("Your arrival")}</span>
+            <span>{ui("Step 2 of 4")}</span>
           </div>
 
           <div className="h-2 overflow-hidden rounded-full bg-gray-200">
@@ -78,11 +100,15 @@ export default function ArrivalPage() {
         {/* Question */}
         <section className="rounded-3xl border border-gray-100 bg-white p-6 shadow-xl sm:p-9">
           <h2 className="mb-2 text-xl font-bold text-gray-900 sm:text-2xl">
-            Have you already arrived in Finland?
+            {" "}
+            {ui("Have you already arrived in Finland?")}{" "}
           </h2>
 
           <p className="mb-7 text-sm text-gray-500">
-            Select the option that best describes your current situation.
+            {" "}
+            {ui(
+              "Select the option that best describes your current situation.",
+            )}{" "}
           </p>
 
           <div className="space-y-3">
@@ -92,6 +118,7 @@ export default function ArrivalPage() {
               return (
                 <button
                   key={option.id}
+                  aria-pressed={isSelected}
                   type="button"
                   onClick={() => setArrivalStatus(option.id)}
                   className={`flex w-full items-center gap-4 rounded-2xl border p-4 text-left transition-all duration-200 ${
@@ -106,11 +133,11 @@ export default function ArrivalPage() {
 
                   <span className="flex-1">
                     <span className="block font-semibold text-gray-900">
-                      {option.title}
+                      {ui(option.title)}
                     </span>
 
                     <span className="mt-1 block text-sm text-gray-500">
-                      {option.description}
+                      {ui(option.description)}
                     </span>
                   </span>
 
@@ -135,7 +162,8 @@ export default function ArrivalPage() {
               onClick={handleBack}
               className="rounded-full border border-gray-300 px-7 py-3.5 font-semibold text-gray-700 transition hover:bg-gray-100"
             >
-              ← Back
+              {" "}
+              {ui("← Back")}{" "}
             </button>
 
             <button
@@ -144,13 +172,15 @@ export default function ArrivalPage() {
               disabled={!arrivalStatus}
               className="rounded-full bg-green-600 px-8 py-3.5 font-semibold text-white transition hover:bg-green-700 disabled:cursor-not-allowed disabled:opacity-40"
             >
-              Next →
+              {" "}
+              {ui("Next →")}{" "}
             </button>
           </div>
         </section>
 
         <p className="mt-6 text-center text-xs text-gray-400">
-          Your answers help us provide more relevant guidance.
+          {" "}
+          {ui("Your answers help us provide more relevant guidance.")}{" "}
         </p>
       </div>
     </main>

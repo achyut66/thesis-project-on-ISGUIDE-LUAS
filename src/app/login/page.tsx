@@ -1,20 +1,26 @@
 "use client";
 
-import { useState } from "react";
-import { useRouter } from "next/navigation";
+import { useEffect, useState } from "react";
+
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/client";
 import { useLanguage } from "../context/LanguageContext";
 
 export default function LoginPage() {
-  const router = useRouter();
   const supabase = createClient();
-  const { t } = useLanguage();
+  const { ui, t, changeLanguage } = useLanguage();
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
+  useEffect(() => {
+    if (new URLSearchParams(location.search).has("error")) {
+      queueMicrotask(() =>
+        setError("Verification failed. Request a new link."),
+      );
+    }
+  }, []);
 
   const handleLogin = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -38,34 +44,16 @@ export default function LoginPage() {
         throw new Error("Unable to retrieve your account.");
       }
 
-      // 2. Clear questionnaire data from previous sessions.
-      localStorage.removeItem("finguide_userType");
-      localStorage.removeItem("finguide_arrivalStatus");
-      localStorage.removeItem("finguide_registration");
-      localStorage.removeItem("finguide_interests");
-      localStorage.removeItem("finguide_completedTasks");
-
-      // 3. Check whether this user already has a profile row.
-      const { data: profile, error: profileError } = await supabase
-        .from("profiles")
-        .select("id")
-        .eq("id", data.user.id)
-        .maybeSingle();
-
-      if (profileError) {
-        throw profileError;
-      }
-
-      // 4. Redirect based on profile existence.
-      if (profile) {
-        // Previously registered user.
-        router.replace("/personal-guide/dashboard");
-      } else {
-        // User without an existing profile.
-        router.replace("/personal-guide");
-      }
-
-      router.refresh();
+      const language = data.user.user_metadata.language;
+      if (["en", "fi", "sv", "ne"].includes(language)) changeLanguage(language);
+      const { data: assurance, error } =
+        await supabase.auth.mfa.getAuthenticatorAssuranceLevel();
+      if (error) throw error;
+      window.location.replace(
+        assurance.currentLevel === "aal1" && assurance.nextLevel === "aal2"
+          ? "/verify"
+          : "/personal-guide/dashboard",
+      );
     } catch (err) {
       console.error("Login error:", err);
 
@@ -88,13 +76,17 @@ export default function LoginPage() {
           </div>
 
           <p className="mb-2 text-sm font-semibold uppercase tracking-widest text-green-700">
-            Welcome to FinGuide
+            {" "}
+            {ui("Welcome to FinGuide")}{" "}
           </p>
 
-          <h1 className="text-3xl font-bold text-gray-900">Welcome back</h1>
+          <h1 className="text-3xl font-bold text-gray-900">
+            {ui("Welcome back")}
+          </h1>
 
           <p className="mt-3 text-sm text-gray-500">
-            Log in to continue your personalised Finland journey.
+            {" "}
+            {ui("Log in to continue your personalised Finland journey.")}{" "}
           </p>
         </div>
 
@@ -104,7 +96,8 @@ export default function LoginPage() {
               htmlFor="email"
               className="mb-2 block text-sm font-semibold text-gray-700"
             >
-              Email address
+              {" "}
+              {ui("Email address")}{" "}
             </label>
 
             <input
@@ -112,7 +105,7 @@ export default function LoginPage() {
               type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="Enter your email"
+              placeholder={ui("Enter your email")}
               required
               className="w-full rounded-xl border border-gray-300 px-4 py-3 text-gray-900 outline-none transition focus:border-green-600 focus:ring-2 focus:ring-green-100"
             />
@@ -123,7 +116,8 @@ export default function LoginPage() {
               htmlFor="password"
               className="mb-2 block text-sm font-semibold text-gray-700"
             >
-              Password
+              {" "}
+              {ui("Password")}{" "}
             </label>
 
             <input
@@ -131,7 +125,7 @@ export default function LoginPage() {
               type="password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              placeholder="Enter your password"
+              placeholder={ui("Enter your password")}
               required
               className="w-full rounded-xl border border-gray-300 px-4 py-3 text-gray-900 outline-none transition focus:border-green-600 focus:ring-2 focus:ring-green-100"
             />
@@ -139,7 +133,7 @@ export default function LoginPage() {
 
           {error && (
             <div className="rounded-xl border border-red-200 bg-red-50 p-3 text-sm text-red-700">
-              {error}
+              {ui(error)}
             </div>
           )}
 
@@ -148,12 +142,33 @@ export default function LoginPage() {
             disabled={loading}
             className="w-full rounded-full bg-green-600 px-6 py-3.5 font-semibold text-white transition hover:bg-green-700 disabled:cursor-not-allowed disabled:opacity-50"
           >
-            {loading ? "Logging in..." : t("common.navigation.login")}
+            {loading ? ui("Logging in...") : t("common.navigation.login")}
           </button>
         </form>
+        <Link
+          className="block mt-4 text-center text-green-800 underline"
+          href="/recover"
+        >
+          {ui("Forgot password or need a verification link?")}
+        </Link>
+        {process.env.NEXT_PUBLIC_GOOGLE_LOGIN === "true" && (
+          <button
+            className="mt-4 w-full rounded-full border p-3"
+            onClick={async () => {
+              const { error } = await supabase.auth.signInWithOAuth({
+                provider: "google",
+                options: { redirectTo: location.origin + "/auth/callback" },
+              });
+              if (error) setError(error.message);
+            }}
+          >
+            {ui("Continue with Google")}
+          </button>
+        )}
 
         <div className="mt-7 text-center text-sm text-gray-600">
-          Don't have an account?{" "}
+          {" "}
+          {ui("Don't have an account?")}{" "}
           <Link
             href="/register"
             className="font-semibold text-green-700 hover:text-green-800"

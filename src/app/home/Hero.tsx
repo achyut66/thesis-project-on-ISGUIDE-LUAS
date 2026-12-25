@@ -68,14 +68,9 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="relative overflow-hidden bg-gradient-to-br from-[#eff6ff] via-white to-[#e7f4f4]"
+      className="lake-hero relative overflow-hidden"
     >
-      {/* Background glow */}
-      <div className="pointer-events-none absolute -right-28 top-4 h-[430px] w-[430px] rounded-full bg-blue-200/40 blur-3xl" />
-
-      <div className="pointer-events-none absolute -left-32 bottom-0 h-[350px] w-[350px] rounded-full bg-teal-200/40 blur-3xl" />
-
-      <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 py-20 sm:px-8 lg:grid-cols-2 lg:py-28">
+      <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 pt-14 pb-32 sm:px-8 lg:grid-cols-2 lg:pt-14 lg:pb-44">
         {/* ================= LEFT CONTENT ================= */}
 
         <Reveal>
@@ -86,24 +81,24 @@ export default function Hero() {
           </div>
 
           {/* Hero Title */}
-          <h1 className="max-w-2xl text-4xl font-extrabold leading-[1.13] tracking-tight sm:text-5xl lg:text-[3.6rem]">
+          <h1 className="max-w-2xl text-4xl font-extrabold text-balance leading-[1.13] tracking-tight sm:text-5xl lg:text-[3.75rem]">
             {t("home.hero.titleFirst")} {t("home.hero.titleSecond")}{" "}
-            <span className="text-blue-600">
+            <span className="inline-block text-blue-600">
               {t("home.hero.titleHighlight")}
             </span>
           </h1>
 
           {/* Hero Description */}
-          <p className="mt-7 max-w-xl text-lg leading-8 text-slate-600">
+          <p className="mt-5 max-w-xl text-lg leading-8 text-slate-600">
             {t("home.hero.description")}
           </p>
 
           {/* Action Buttons */}
-          <div className="mt-9 flex flex-wrap gap-3">
+          <div className="mt-7 flex flex-wrap gap-2 sm:gap-3">
             <button
               type="button"
               onClick={() => openChat()}
-              className="inline-flex items-center gap-2 rounded-full bg-blue-600 px-7 py-4 font-semibold text-white shadow-lg shadow-blue-600/20 transition hover:-translate-y-1 hover:bg-blue-700"
+              className="inline-flex items-center gap-2 rounded-full bg-blue-600 px-3 sm:px-5 py-3.5 text-sm sm:text-base font-semibold text-white shadow-lg shadow-blue-600/20 transition hover:-translate-y-1 hover:bg-blue-700"
             >
               {t("home.hero.askAIButton")}
               <ArrowRight size={18} />
@@ -111,15 +106,25 @@ export default function Hero() {
 
             <a
               href="#services"
-              className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-7 py-4 font-semibold text-slate-700 transition hover:-translate-y-1 hover:border-blue-200"
+              className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white/65 px-3 sm:px-5 py-3.5 text-sm sm:text-base font-semibold text-slate-700 transition hover:-translate-y-1 hover:border-blue-200"
             >
               {t("home.hero.exploreButton")}
               <ChevronDown size={18} />
             </a>
           </div>
 
+          {/* Personalised Guide - Only for logged-out visitors */}
+          {!authLoading && !isLoggedIn && (
+            <div className="mt-4 max-w-md">
+              <PersonalGuideButton />
+
+              <p className="mt-3 text-sm leading-6 text-slate-700">
+                {t("home.hero.finGuideMessageToUser")}
+              </p>
+            </div>
+          )}
           {/* Features */}
-          <div className="mt-10 flex items-center gap-3 text-sm text-slate-500">
+          <div className="mt-6 flex items-center gap-3 text-sm text-slate-700">
             <CheckCircle2 className="shrink-0 text-teal-600" size={18} />
             <span>{t("home.hero.features")}</span>
           </div>
@@ -128,7 +133,7 @@ export default function Hero() {
         {/* ================= RIGHT AI PREVIEW ================= */}
 
         <Reveal className="lg:pl-6">
-          <div className="relative mx-auto max-w-lg rounded-[2rem] border border-white bg-white/90 p-5 shadow-[0_30px_90px_-35px_rgba(37,99,235,0.35)] sm:p-7">
+          <div className="glass-card relative mx-auto max-w-lg rounded-[2rem] p-5 sm:p-7">
             {/* AI Preview Header */}
             <div className="mb-6 flex items-center gap-3 border-b border-slate-100 pb-5">
               <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-blue-100 text-blue-600">
@@ -137,12 +142,12 @@ export default function Hero() {
 
               <div>
                 <p className="font-bold text-slate-900">FinGuide AI</p>
-                <p className="text-xs text-slate-500">
+                <p className="text-xs text-slate-600">
                   {t("home.hero.aiPreview.subtitle")}
                 </p>
               </div>
 
-              <span className="ml-auto flex items-center gap-1.5 text-xs font-medium text-emerald-600">
+              <span className="ml-auto flex items-center gap-1.5 text-xs font-medium text-emerald-800">
                 <span className="h-2 w-2 rounded-full bg-emerald-500" />
                 {t("home.hero.aiPreview.status")}
               </span>
@@ -150,7 +155,7 @@ export default function Hero() {
 
             {/* AI Preview Conversation */}
             <div className="space-y-4">
-              <div className="max-w-[90%] rounded-2xl rounded-bl-sm bg-slate-100 p-4 text-sm leading-6 text-slate-700">
+              <div className="max-w-[90%] rounded-2xl rounded-bl-sm bg-white/75 p-4 text-sm leading-6 text-slate-700">
                 {t("home.hero.aiPreview.assistantGreeting")}
               </div>
 
@@ -158,7 +163,7 @@ export default function Hero() {
                 {t("home.hero.aiPreview.userQuestion")}
               </div>
 
-              <div className="max-w-[92%] rounded-2xl rounded-bl-sm bg-slate-100 p-4 text-sm leading-6 text-slate-700">
+              <div className="max-w-[92%] rounded-2xl rounded-bl-sm bg-white/75 p-4 text-sm leading-6 text-slate-700">
                 {t("home.hero.aiPreview.assistantResponse")}
               </div>
             </div>
@@ -169,7 +174,7 @@ export default function Hero() {
               onClick={() =>
                 openChat("How do I register my address in Finland?")
               }
-              className="mt-7 flex w-full items-center justify-between rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-left text-sm text-slate-500 transition hover:border-blue-300"
+              className="mt-7 flex w-full items-center justify-between rounded-xl border border-slate-200 bg-white/70 px-4 py-3 text-left text-sm text-slate-600 transition hover:border-blue-300"
             >
               <span>{t("home.hero.aiPreview.askPlaceholder")}</span>
 
@@ -179,16 +184,6 @@ export default function Hero() {
             </button>
           </div>
 
-          {/* Personalised Guide - Only for logged-out visitors */}
-          {!authLoading && !isLoggedIn && (
-            <div className="mt-5 ml-6">
-              <PersonalGuideButton />
-
-              <p className="mt-3 text-sm text-blue-600">
-                {t("home.hero.finGuideMessageToUser")}
-              </p>
-            </div>
-          )}
         </Reveal>
       </div>
     </section>

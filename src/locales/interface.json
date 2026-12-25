@@ -1,0 +1,1702 @@
+{
+  "Unable to retrieve your account.": {
+    "fi": "Tilin haku epäonnistui.",
+    "sv": "Kontot kunde inte hämtas.",
+    "ne": "खाता भेटिएन।"
+  },
+  "Something went wrong. Please try again.": {
+    "fi": "Jokin meni vikaan. Yritä uudelleen.",
+    "sv": "Något gick fel. Försök igen.",
+    "ne": "समस्या आयो। फेरि प्रयास गर्नुहोस्।"
+  },
+  "Welcome to FinGuide": {
+    "fi": "Tervetuloa FinGuideen",
+    "sv": "Välkommen till FinGuide",
+    "ne": "FinGuide मा स्वागत छ"
+  },
+  "Welcome back": {
+    "fi": "Tervetuloa takaisin",
+    "sv": "Välkommen tillbaka",
+    "ne": "फेरि स्वागत छ"
+  },
+  "Log in to continue your personalised Finland journey.": {
+    "fi": "Kirjaudu jatkaaksesi omaa opastasi.",
+    "sv": "Logga in för att fortsätta med din guide.",
+    "ne": "आफ्नो मार्गदर्शिका हेर्न लगइन गर्नुहोस्।"
+  },
+  "Email address": {
+    "fi": "Sähköpostiosoite",
+    "sv": "E-postadress",
+    "ne": "इमेल ठेगाना"
+  },
+  "Enter your email": {
+    "fi": "Kirjoita sähköpostiosoitteesi",
+    "sv": "Ange din e-postadress",
+    "ne": "इमेल लेख्नुहोस्"
+  },
+  "Password": {
+    "fi": "Salasana",
+    "sv": "Lösenord",
+    "ne": "पासवर्ड"
+  },
+  "Enter your password": {
+    "fi": "Kirjoita salasanasi",
+    "sv": "Ange ditt lösenord",
+    "ne": "पासवर्ड लेख्नुहोस्"
+  },
+  "Logging in...": {
+    "fi": "Kirjaudutaan…",
+    "sv": "Loggar in…",
+    "ne": "लगइन हुँदै छ…"
+  },
+  "Forgot password or need a verification link?": {
+    "fi": "Unohditko salasanan tai tarvitsetko vahvistuslinkin?",
+    "sv": "Glömt lösenordet eller behöver du en bekräftelselänk?",
+    "ne": "पासवर्ड बिर्सनुभयो वा प्रमाणीकरण लिङ्क चाहियो?"
+  },
+  "Continue with Google": {
+    "fi": "Jatka Google-tilillä",
+    "sv": "Fortsätt med Google",
+    "ne": "Google बाट अगाडि बढ्नुहोस्"
+  },
+  "Don't have an account?": {
+    "fi": "Eikö sinulla ole tiliä?",
+    "sv": "Har du inget konto?",
+    "ne": "खाता छैन?"
+  },
+  "Please enter your full name.": {
+    "fi": "Kirjoita koko nimesi.",
+    "sv": "Ange ditt fullständiga namn.",
+    "ne": "पूरा नाम लेख्नुहोस्।"
+  },
+  "Password must contain at least 8 characters.": {
+    "fi": "Salasanassa on oltava vähintään 8 merkkiä.",
+    "sv": "Lösenordet måste ha minst 8 tecken.",
+    "ne": "पासवर्डमा कम्तीमा ८ अक्षर चाहिन्छ।"
+  },
+  "Passwords do not match.": {
+    "fi": "Salasanat eivät täsmää.",
+    "sv": "Lösenorden stämmer inte överens.",
+    "ne": "पासवर्ड मिलेन।"
+  },
+  "Your account has been created! Please check your email and click the verification link to activate your account.": {
+    "fi": "Tili luotu. Aktivoi tili sähköpostin vahvistuslinkistä.",
+    "sv": "Kontot har skapats. Aktivera det via länken i ditt mejl.",
+    "ne": "खाता बन्यो। इमेलमा आएको लिङ्क खोलेर सक्रिय गर्नुहोस्।"
+  },
+  "Create Your FinGuide Account": {
+    "fi": "Luo FinGuide-tili",
+    "sv": "Skapa ett FinGuide-konto",
+    "ne": "FinGuide खाता बनाउनुहोस्"
+  },
+  "Save your personalised Finland guide and continue your journey whenever you return.": {
+    "fi": "Tallenna oppaasi ja jatka myöhemmin.",
+    "sv": "Spara din guide och fortsätt senare.",
+    "ne": "मार्गदर्शिका सुरक्षित गरेर पछि जारी राख्नुहोस्।"
+  },
+  "Full Name": {
+    "fi": "Koko nimi",
+    "sv": "Fullständigt namn",
+    "ne": "पूरा नाम"
+  },
+  "Enter your full name": {
+    "fi": "Kirjoita koko nimesi",
+    "sv": "Ange ditt fullständiga namn",
+    "ne": "पूरा नाम लेख्नुहोस्"
+  },
+  "Email Address": {
+    "fi": "Sähköpostiosoite",
+    "sv": "E-postadress",
+    "ne": "इमेल ठेगाना"
+  },
+  "Minimum 8 characters": {
+    "fi": "Vähintään 8 merkkiä",
+    "sv": "Minst 8 tecken",
+    "ne": "कम्तीमा ८ अक्षर"
+  },
+  "Confirm Password": {
+    "fi": "Vahvista salasana",
+    "sv": "Bekräfta lösenord",
+    "ne": "पासवर्ड पुष्टि गर्नुहोस्"
+  },
+  "Enter your password again": {
+    "fi": "Kirjoita salasana uudelleen",
+    "sv": "Ange lösenordet igen",
+    "ne": "पासवर्ड फेरि लेख्नुहोस्"
+  },
+  "Creating Account...": {
+    "fi": "Luodaan tiliä…",
+    "sv": "Skapar konto…",
+    "ne": "खाता बन्दै छ…"
+  },
+  "Create Account": {
+    "fi": "Luo tili",
+    "sv": "Skapa konto",
+    "ne": "खाता बनाउनुहोस्"
+  },
+  "Already have an account?": {
+    "fi": "Onko sinulla jo tili?",
+    "sv": "Har du redan ett konto?",
+    "ne": "पहिले नै खाता छ?"
+  },
+  "Your information is stored securely and used to personalise your FinGuide experience.": {
+    "fi": "Tietojasi käytetään oppaan mukauttamiseen.",
+    "sv": "Dina uppgifter används för att anpassa guiden.",
+    "ne": "तपाईंको विवरणअनुसार मार्गदर्शिका तयार गरिन्छ।"
+  },
+  "Account recovery": {
+    "fi": "Tilin palautus",
+    "sv": "Kontoåterställning",
+    "ne": "खाता पुनःप्राप्ति"
+  },
+  "Open the email link in this browser.": {
+    "fi": "Avaa sähköpostilinkki tässä selaimessa.",
+    "sv": "Öppna länken i den här webbläsaren.",
+    "ne": "इमेलको लिङ्क यही ब्राउजरमा खोल्नुहोस्।"
+  },
+  "Unable to send email. Please try again later.": {
+    "fi": "Lähetys epäonnistui. Yritä myöhemmin.",
+    "sv": "Kunde inte skicka. Försök senare.",
+    "ne": "इमेल पठाउन सकिएन। पछि प्रयास गर्नुहोस्।"
+  },
+  "Check your inbox if the account is eligible.": {
+    "fi": "Tarkista sähköpostisi, jos tili on kelvollinen.",
+    "sv": "Kontrollera din inkorg om kontot är behörigt.",
+    "ne": "खाता योग्य छ भने इमेल जाँच्नुहोस्।"
+  },
+  "Email": {
+    "fi": "Sähköposti",
+    "sv": "E-post",
+    "ne": "इमेल"
+  },
+  "Send password reset link": {
+    "fi": "Lähetä salasanan palautuslinkki",
+    "sv": "Skicka återställningslänk",
+    "ne": "पासवर्ड बदल्ने लिङ्क पठाउनुहोस्"
+  },
+  "Resend verification email": {
+    "fi": "Lähetä vahvistusviesti uudelleen",
+    "sv": "Skicka bekräftelsen igen",
+    "ne": "प्रमाणीकरण इमेल फेरि पठाउनुहोस्"
+  },
+  "Log in": {
+    "fi": "Kirjaudu",
+    "sv": "Logga in",
+    "ne": "लगइन गर्नुहोस्"
+  },
+  "Done": {
+    "fi": "Valmis",
+    "sv": "Klart",
+    "ne": "सम्पन्न"
+  },
+  "Could not complete the request. Check your details and try again.": {
+    "fi": "Tarkista tiedot ja yritä uudelleen.",
+    "sv": "Kontrollera uppgifterna och försök igen.",
+    "ne": "विवरण जाँचेर फेरि प्रयास गर्नुहोस्।"
+  },
+  "Loading…": {
+    "fi": "Ladataan…",
+    "sv": "Laddar…",
+    "ne": "लोड हुँदै छ…"
+  },
+  "My guide": {
+    "fi": "Oma opas",
+    "sv": "Min guide",
+    "ne": "मेरो मार्गदर्शिका"
+  },
+  "Account settings": {
+    "fi": "Tilin asetukset",
+    "sv": "Kontoinställningar",
+    "ne": "खाताका सेटिङहरू"
+  },
+  "New password": {
+    "fi": "Uusi salasana",
+    "sv": "Nytt lösenord",
+    "ne": "नयाँ पासवर्ड"
+  },
+  "Change password": {
+    "fi": "Vaihda salasana",
+    "sv": "Byt lösenord",
+    "ne": "पासवर्ड बदल्नुहोस्"
+  },
+  "Full name": {
+    "fi": "Koko nimi",
+    "sv": "Fullständigt namn",
+    "ne": "पूरा नाम"
+  },
+  "Save name and current language": {
+    "fi": "Tallenna nimi ja nykyinen kieli",
+    "sv": "Spara namn och aktuellt språk",
+    "ne": "नाम र भाषा सुरक्षित गर्नुहोस्"
+  },
+  "Download my data": {
+    "fi": "Lataa omat tiedot",
+    "sv": "Ladda ner mina uppgifter",
+    "ne": "मेरो विवरण डाउनलोड गर्नुहोस्"
+  },
+  "Delete account": {
+    "fi": "Poista tili",
+    "sv": "Radera konto",
+    "ne": "खाता मेटाउनुहोस्"
+  },
+  "Sign in with your password within five minutes before deleting. Your profile, tasks and feedback will be permanently removed.": {
+    "fi": "Kirjaudu salasanalla enintään viisi minuuttia ennen poistoa. Profiili, tehtävät ja palaute poistetaan pysyvästi.",
+    "sv": "Logga in med lösenord högst fem minuter före radering. Profil, uppgifter och respons raderas permanent.",
+    "ne": "मेटाउनुअघि पाँच मिनेटभित्र पासवर्डले लगइन गर्नुहोस्। प्रोफाइल, काम र प्रतिक्रिया सधैँका लागि मेटिन्छन्।"
+  },
+  "Permanently delete your account and data?": {
+    "fi": "Poistetaanko tili ja tiedot pysyvästi?",
+    "sv": "Radera kontot och alla uppgifter permanent?",
+    "ne": "खाता र विवरण सधैँका लागि मेटाउने?"
+  },
+  "Review feedback": {
+    "fi": "Käsittele palautetta",
+    "sv": "Granska respons",
+    "ne": "प्रतिक्रिया समीक्षा"
+  },
+  "International Student": {
+    "fi": "Kansainvälinen opiskelija",
+    "sv": "Internationell studerande",
+    "ne": "अन्तर्राष्ट्रिय विद्यार्थी"
+  },
+  "I came to Finland to study.": {
+    "fi": "Tulin Suomeen opiskelemaan.",
+    "sv": "Jag kom till Finland för att studera.",
+    "ne": "म पढ्न फिनल्यान्ड आएँ।"
+  },
+  "Employee": {
+    "fi": "Työntekijä",
+    "sv": "Arbetstagare",
+    "ne": "कर्मचारी"
+  },
+  "Job Seeker": {
+    "fi": "Työnhakija",
+    "sv": "Arbetssökande",
+    "ne": "रोजगारी खोज्ने व्यक्ति"
+  },
+  "Family Member": {
+    "fi": "Perheenjäsen",
+    "sv": "Familjemedlem",
+    "ne": "परिवारको सदस्य"
+  },
+  "I moved to Finland to join my family.": {
+    "fi": "Muutin Suomeen perheeni luo.",
+    "sv": "Jag flyttade till min familj i Finland.",
+    "ne": "म परिवारसँग बस्न फिनल्यान्ड आएँ।"
+  },
+  "Other": {
+    "fi": "Muu",
+    "sv": "Annat",
+    "ne": "अन्य"
+  },
+  "My situation is different.": {
+    "fi": "Tilanteeni on erilainen.",
+    "sv": "Min situation är annorlunda.",
+    "ne": "मेरो अवस्था फरक छ।"
+  },
+  "Unable to check your session. Please try again.": {
+    "fi": "Istuntoa ei voitu tarkistaa. Yritä uudelleen.",
+    "sv": "Sessionen kunde inte kontrolleras. Försök igen.",
+    "ne": "सत्र जाँच्न सकिएन। फेरि प्रयास गर्नुहोस्।"
+  },
+  "FinGuide Personal Assistant": {
+    "fi": "FinGuide-avustaja",
+    "sv": "FinGuide-assistenten",
+    "ne": "FinGuide व्यक्तिगत सहायक"
+  },
+  "Your journey in Finland starts here": {
+    "fi": "Matkasi Suomessa alkaa tästä",
+    "sv": "Din resa i Finland börjar här",
+    "ne": "फिनल्यान्डमा तपाईंको यात्रा यहाँ सुरु हुन्छ"
+  },
+  "Tell us a little about yourself. We will create a personalised guide to help you understand the services, registrations and opportunities relevant to your situation in Finland.": {
+    "fi": "Kerro tilanteestasi. Kokoamme sinulle oppaan Suomen palveluista ja rekisteröinneistä.",
+    "sv": "Berätta om din situation så skapar vi en guide till tjänster och registreringar i Finland.",
+    "ne": "आफ्नो अवस्थाबारे बताउनुहोस्। हामी तपाईंलाई उपयुक्त सेवा र दर्ताको मार्गदर्शिका बनाउँछौँ।"
+  },
+  "Getting to know you": {
+    "fi": "Tietoja sinusta",
+    "sv": "Om dig",
+    "ne": "तपाईंको बारेमा"
+  },
+  "Step 1 of 4": {
+    "fi": "Vaihe 1/4",
+    "sv": "Steg 1 av 4",
+    "ne": "चरण १/४"
+  },
+  "What best describes your situation?": {
+    "fi": "Mikä kuvaa tilannettasi parhaiten?",
+    "sv": "Vad beskriver din situation bäst?",
+    "ne": "तपाईंको अवस्था कुन हो?"
+  },
+  "Choose the option that best matches your current situation.": {
+    "fi": "Valitse sopivin vaihtoehto.",
+    "sv": "Välj det alternativ som passar bäst.",
+    "ne": "सबैभन्दा मिल्दो विकल्प छान्नुहोस्।"
+  },
+  "Next →": {
+    "fi": "Seuraava →",
+    "sv": "Nästa →",
+    "ne": "अर्को →"
+  },
+  "Your answers help us provide more relevant guidance.": {
+    "fi": "Vastauksesi auttavat kohdentamaan neuvontaa.",
+    "sv": "Dina svar hjälper oss att anpassa råden.",
+    "ne": "तपाईंका उत्तरले सान्दर्भिक सुझाव दिन मद्दत गर्छन्।"
+  },
+  "I haven't arrived in Finland yet": {
+    "fi": "En ole vielä saapunut Suomeen",
+    "sv": "Jag har ännu inte kommit till Finland",
+    "ne": "म अझै फिनल्यान्ड आइपुगेको छैन"
+  },
+  "I've been in Finland for less than 6 months.": {
+    "fi": "Olen ollut Suomessa alle 6 kuukautta.",
+    "sv": "Jag har varit i Finland i mindre än sex månader.",
+    "ne": "फिनल्यान्डमा बसेको ६ महिनाभन्दा कम भयो।"
+  },
+  "I've been living in Finland for a while": {
+    "fi": "Olen asunut Suomessa jo jonkin aikaa",
+    "sv": "Jag har bott i Finland en tid",
+    "ne": "म फिनल्यान्डमा बसेको केही समय भयो"
+  },
+  "Let's understand your journey": {
+    "fi": "Kerro saapumisestasi",
+    "sv": "Berätta om din ankomst",
+    "ne": "तपाईंको आगमन"
+  },
+  "Your arrival situation helps us recommend the right information and next steps for your move to Finland.": {
+    "fi": "Saapumisaika auttaa meitä suosittelemaan seuraavia vaiheita.",
+    "sv": "Ankomsttiden hjälper oss att föreslå nästa steg.",
+    "ne": "आगमनको समयअनुसार अगाडिका चरण सुझाउन सकिन्छ।"
+  },
+  "Your arrival": {
+    "fi": "Saapuminen",
+    "sv": "Ankomst",
+    "ne": "आगमन"
+  },
+  "Step 2 of 4": {
+    "fi": "Vaihe 2/4",
+    "sv": "Steg 2 av 4",
+    "ne": "चरण २/४"
+  },
+  "Have you already arrived in Finland?": {
+    "fi": "Oletko jo saapunut Suomeen?",
+    "sv": "Har du redan kommit till Finland?",
+    "ne": "तपाईं फिनल्यान्ड आइपुग्नुभयो?"
+  },
+  "Select the option that best describes your current situation.": {
+    "fi": "Valitse tilannettasi kuvaava vaihtoehto.",
+    "sv": "Välj det som beskriver din situation.",
+    "ne": "आफ्नो अवस्थासँग मिल्ने विकल्प छान्नुहोस्।"
+  },
+  "← Back": {
+    "fi": "← Takaisin",
+    "sv": "← Tillbaka",
+    "ne": "← पछाडि"
+  },
+  "Preparing to move to Finland": {
+    "fi": "Valmistaudun muuttamaan Suomeen",
+    "sv": "Förbereder flytt till Finland",
+    "ne": "फिनल्यान्ड आउने तयारीमा"
+  },
+  "Recently arrived": {
+    "fi": "Äskettäin saapunut",
+    "sv": "Nyligen anlänt",
+    "ne": "भर्खर आएको"
+  },
+  "Living in Finland for at least 6 months": {
+    "fi": "Vähintään 6 kuukautta Suomessa",
+    "sv": "Minst sex månader i Finland",
+    "ne": "फिनल्यान्डमा कम्तीमा ६ महिना"
+  },
+  "All tasks": {
+    "fi": "Kaikki tehtävät",
+    "sv": "Alla uppgifter",
+    "ne": "सबै काम"
+  },
+  "Could not load your saved guide.": {
+    "fi": "Oppaan lataaminen epäonnistui.",
+    "sv": "Guiden kunde inte hämtas.",
+    "ne": "मार्गदर्शिका खोल्न सकिएन।"
+  },
+  "Try again": {
+    "fi": "Yritä uudelleen",
+    "sv": "Försök igen",
+    "ne": "फेरि प्रयास गर्नुहोस्"
+  },
+  "Preparing your personal FinGuide...": {
+    "fi": "Valmistellaan opastasi…",
+    "sv": "Förbereder din guide…",
+    "ne": "मार्गदर्शिका तयार हुँदै छ…"
+  },
+  "FinGuide Personal Dashboard": {
+    "fi": "Oma FinGuide",
+    "sv": "Min FinGuide",
+    "ne": "मेरो FinGuide"
+  },
+  "Your Finland Journey 🌱": {
+    "fi": "Matkasi Suomessa 🌱",
+    "sv": "Din resa i Finland 🌱",
+    "ne": "फिनल्यान्डमा तपाईंको यात्रा 🌱"
+  },
+  "Welcome! We have prepared a list of recommendations based on your situation and the areas where you need help.": {
+    "fi": "Tervetuloa! Nämä suositukset perustuvat tilanteeseesi ja tarpeisiisi.",
+    "sv": "Välkommen! Rekommendationerna bygger på din situation och dina behov.",
+    "ne": "स्वागत छ! यी सुझाव तपाईंको अवस्था र आवश्यकतामा आधारित छन्।"
+  },
+  "Completed": {
+    "fi": "Valmis",
+    "sv": "Klart",
+    "ne": "सम्पन्न"
+  },
+  "Guide": {
+    "fi": "Opas",
+    "sv": "Guide",
+    "ne": "मार्गदर्शिका"
+  },
+  "Edit answers": {
+    "fi": "Muokkaa vastauksia",
+    "sv": "Ändra svar",
+    "ne": "उत्तर बदल्नुहोस्"
+  },
+  "Print / Save PDF": {
+    "fi": "Tulosta / Tallenna PDF",
+    "sv": "Skriv ut / Spara PDF",
+    "ne": "प्रिन्ट / PDF सुरक्षित गर्नुहोस्"
+  },
+  "Ask AI": {
+    "fi": "Kysy tekoälyltä",
+    "sv": "Fråga AI",
+    "ne": "AI लाई सोध्नुहोस्"
+  },
+  "Task progress is saved only on this device.": {
+    "fi": "Tehtävien eteneminen tallennetaan vain tälle laitteelle.",
+    "sv": "Framsteg sparas bara på den här enheten.",
+    "ne": "प्रगति यही उपकरणमा मात्र सुरक्षित हुन्छ।"
+  },
+  "Your situation": {
+    "fi": "Tilanteesi",
+    "sv": "Din situation",
+    "ne": "तपाईंको अवस्था"
+  },
+  "Arrival status": {
+    "fi": "Saapumistilanne",
+    "sv": "Ankomststatus",
+    "ne": "आगमनको अवस्था"
+  },
+  "Not specified": {
+    "fi": "Ei määritelty",
+    "sv": "Ej angivet",
+    "ne": "खुलाइएको छैन"
+  },
+  "Your recommendations": {
+    "fi": "Suosituksesi",
+    "sv": "Dina rekommendationer",
+    "ne": "तपाईंका सुझाव"
+  },
+  "suggested tasks": {
+    "fi": "ehdotettua tehtävää",
+    "sv": "föreslagna uppgifter",
+    "ne": "सुझाइएका काम"
+  },
+  "Your progress": {
+    "fi": "Edistymisesi",
+    "sv": "Dina framsteg",
+    "ne": "तपाईंको प्रगति"
+  },
+  "of": {
+    "fi": "/",
+    "sv": "av",
+    "ne": "/"
+  },
+  "tasks completed": {
+    "fi": "tehtävää tehty",
+    "sv": "uppgifter klara",
+    "ne": "काम सम्पन्न"
+  },
+  "% completed": {
+    "fi": "% valmis",
+    "sv": "% klart",
+    "ne": "% सम्पन्न"
+  },
+  "🎉 Great work! You have completed all your suggested tasks.": {
+    "fi": "🎉 Hienoa! Kaikki tehtävät on tehty.",
+    "sv": "🎉 Bra jobbat! Alla uppgifter är klara.",
+    "ne": "🎉 बधाई! सबै काम सकिए।"
+  },
+  "Filter tasks": {
+    "fi": "Suodata tehtäviä",
+    "sv": "Filtrera uppgifter",
+    "ne": "काम छान्नुहोस्"
+  },
+  "High": {
+    "fi": "Korkea",
+    "sv": "Hög",
+    "ne": "उच्च"
+  },
+  "Medium": {
+    "fi": "Keskitaso",
+    "sv": "Medel",
+    "ne": "मध्यम"
+  },
+  "Low": {
+    "fi": "Matala",
+    "sv": "Låg",
+    "ne": "न्यून"
+  },
+  "Category": {
+    "fi": "Luokka",
+    "sv": "Kategori",
+    "ne": "श्रेणी"
+  },
+  "All categories": {
+    "fi": "Kaikki luokat",
+    "sv": "Alla kategorier",
+    "ne": "सबै श्रेणी"
+  },
+  "Could not save your progress. Please retry.": {
+    "fi": "Tallennus epäonnistui. Yritä uudelleen.",
+    "sv": "Kunde inte spara. Försök igen.",
+    "ne": "सुरक्षित गर्न सकिएन। फेरि प्रयास गर्नुहोस्।"
+  },
+  "No matching tasks.": {
+    "fi": "Ei sopivia tehtäviä.",
+    "sv": "Inga matchande uppgifter.",
+    "ne": "मिल्दो काम भेटिएन।"
+  },
+  "Your personalised recommendations": {
+    "fi": "Henkilökohtaiset suosituksesi",
+    "sv": "Dina personliga rekommendationer",
+    "ne": "तपाईंका लागि सुझाव"
+  },
+  "Here are some suggested next steps based on your answers. You can update your progress whenever you like.": {
+    "fi": "Tässä seuraavat vaiheet. Voit päivittää edistymistäsi milloin tahansa.",
+    "sv": "Här är nästa steg. Du kan uppdatera dina framsteg när du vill.",
+    "ne": "यी अब गर्ने काम हुन्। प्रगति जुनसुकै बेला अद्यावधिक गर्न सक्नुहुन्छ।"
+  },
+  "priority": {
+    "fi": "prioriteetti",
+    "sv": "prioritet",
+    "ne": "प्राथमिकता"
+  },
+  "In progress ✓": {
+    "fi": "Kesken ✓",
+    "sv": "Pågår ✓",
+    "ne": "जारी छ ✓"
+  },
+  "Start task": {
+    "fi": "Aloita tehtävä",
+    "sv": "Starta uppgift",
+    "ne": "काम सुरु गर्नुहोस्"
+  },
+  "Mark as incomplete": {
+    "fi": "Merkitse keskeneräiseksi",
+    "sv": "Markera som ej klar",
+    "ne": "अधुरो चिन्ह लगाउनुहोस्"
+  },
+  "Mark as completed": {
+    "fi": "Merkitse valmiiksi",
+    "sv": "Markera som klar",
+    "ne": "सम्पन्न चिन्ह लगाउनुहोस्"
+  },
+  "FinGuide provides general guidance and is not an official Finnish government service. Always verify requirements and eligibility with the relevant authority.": {
+    "fi": "FinGuide on riippumaton opas. Tarkista ehdot ja oikeutesi viranomaiselta.",
+    "sv": "FinGuide är en oberoende guide. Kontrollera villkoren med myndigheten.",
+    "ne": "FinGuide स्वतन्त्र मार्गदर्शिका हो। सर्त र योग्यता सम्बन्धित निकायसँग जाँच्नुहोस्।"
+  },
+  "Immigration & Registration": {
+    "fi": "Maahanmuutto ja rekisteröinti",
+    "sv": "Invandring och registrering",
+    "ne": "आप्रवासन र दर्ता"
+  },
+  "Residence permits, DVV registration and personal identity codes.": {
+    "fi": "Oleskeluluvat, DVV ja henkilötunnukset.",
+    "sv": "Uppehållstillstånd, DVV och personbeteckningar.",
+    "ne": "बसोबास अनुमति, DVV दर्ता र परिचय कोड।"
+  },
+  "Employment & Taxation": {
+    "fi": "Työ ja verotus",
+    "sv": "Arbete och beskattning",
+    "ne": "रोजगारी र कर"
+  },
+  "Finding jobs, employment rights and tax cards.": {
+    "fi": "Työnhaku, työntekijän oikeudet ja verokortti.",
+    "sv": "Jobbsökning, rättigheter och skattekort.",
+    "ne": "काम खोजी, श्रमिक अधिकार र कर कार्ड।"
+  },
+  "Healthcare & Social Security": {
+    "fi": "Terveydenhuolto ja sosiaaliturva",
+    "sv": "Hälsovård och social trygghet",
+    "ne": "स्वास्थ्य र सामाजिक सुरक्षा"
+  },
+  "Healthcare services, Kela and student healthcare.": {
+    "fi": "Terveyspalvelut, Kela ja opiskeluterveydenhuolto.",
+    "sv": "Hälsovård, FPA och studerandehälsa.",
+    "ne": "स्वास्थ्य सेवा, Kela र विद्यार्थी स्वास्थ्य।"
+  },
+  "Education & Integration": {
+    "fi": "Koulutus ja kotoutuminen",
+    "sv": "Utbildning och integration",
+    "ne": "शिक्षा र एकीकरण"
+  },
+  "Studying, Finnish language learning and integration.": {
+    "fi": "Opiskelu, suomen kieli ja kotoutuminen.",
+    "sv": "Studier, finska och integration.",
+    "ne": "अध्ययन, फिनिस भाषा र एकीकरण।"
+  },
+  "Housing & Everyday Life": {
+    "fi": "Asuminen ja arki",
+    "sv": "Boende och vardag",
+    "ne": "आवास र दैनिक जीवन"
+  },
+  "Finding accommodation, transportation and daily services.": {
+    "fi": "Asunnonhaku, liikenne ja arjen palvelut.",
+    "sv": "Bostadssökning, transport och vardagstjänster.",
+    "ne": "आवास खोजी, यातायात र दैनिक सेवा।"
+  },
+  "General Information": {
+    "fi": "Yleistietoa",
+    "sv": "Allmän information",
+    "ne": "सामान्य जानकारी"
+  },
+  "Understanding Finnish society and everyday practical matters.": {
+    "fi": "Suomalainen yhteiskunta ja käytännön asiat.",
+    "sv": "Finländska samhället och praktiska frågor.",
+    "ne": "फिनल्यान्डको समाज र दैनिक व्यवहार।"
+  },
+  "Could not save your guide. Please try again.": {
+    "fi": "Opasta ei voitu tallentaa. Yritä uudelleen.",
+    "sv": "Guiden kunde inte sparas. Försök igen.",
+    "ne": "मार्गदर्शिका सुरक्षित गर्न सकिएन। फेरि प्रयास गर्नुहोस्।"
+  },
+  "What would you like help with?": {
+    "fi": "Mihin tarvitset apua?",
+    "sv": "Vad vill du ha hjälp med?",
+    "ne": "केमा सहयोग चाहिन्छ?"
+  },
+  "Select the areas where you need guidance. You can choose multiple options so we can create recommendations relevant to your situation.": {
+    "fi": "Valitse yksi tai useampi aihe, josta tarvitset neuvoja.",
+    "sv": "Välj ett eller flera ämnen som du vill ha råd om.",
+    "ne": "सुझाव चाहिने एक वा धेरै विषय छान्नुहोस्।"
+  },
+  "Your interests": {
+    "fi": "Kiinnostuksen kohteesi",
+    "sv": "Dina intressen",
+    "ne": "तपाईंका रुचि"
+  },
+  "Step 4 of 4": {
+    "fi": "Vaihe 4/4",
+    "sv": "Steg 4 av 4",
+    "ne": "चरण ४/४"
+  },
+  "Select your interests": {
+    "fi": "Valitse aiheet",
+    "sv": "Välj ämnen",
+    "ne": "विषय छान्नुहोस्"
+  },
+  "selected": {
+    "fi": "valittu",
+    "sv": "valda",
+    "ne": "छानिएको"
+  },
+  "Generate My Guide →": {
+    "fi": "Luo opas →",
+    "sv": "Skapa min guide →",
+    "ne": "मार्गदर्शिका बनाउनुहोस् →"
+  },
+  "You can explore other service categories whenever you need them.": {
+    "fi": "Voit tutustua muihin palveluihin myöhemmin.",
+    "sv": "Du kan utforska andra tjänster senare.",
+    "ne": "अरू सेवा पछि पनि हेर्न सक्नुहुन्छ।"
+  },
+  "Do you have a Finnish personal identity code?": {
+    "fi": "Onko sinulla suomalainen henkilötunnus?",
+    "sv": "Har du en finländsk personbeteckning?",
+    "ne": "तपाईंसँग फिनल्यान्डको व्यक्तिगत परिचय कोड छ?"
+  },
+  "A Finnish personal identity code (henkilötunnus) is used to identify you when dealing with Finnish authorities and services.": {
+    "fi": "Henkilötunnuksella sinut tunnistetaan viranomaispalveluissa.",
+    "sv": "Personbeteckningen identifierar dig hos myndigheter.",
+    "ne": "सरकारी सेवामा तपाईंको पहिचान गर्न यो कोड प्रयोग हुन्छ।"
+  },
+  "Have you registered your address in Finland?": {
+    "fi": "Oletko rekisteröinyt osoitteesi Suomessa?",
+    "sv": "Har du registrerat din adress i Finland?",
+    "ne": "तपाईंले फिनल्यान्डमा ठेगाना दर्ता गर्नुभयो?"
+  },
+  "Address registration helps authorities maintain your residential information. This may involve the Digital and Population Data Services Agency (DVV).": {
+    "fi": "Rekisteröinti auttaa DVV:tä pitämään osoitteesi ajan tasalla.",
+    "sv": "Registreringen hjälper DVV att hålla adressen aktuell.",
+    "ne": "दर्ताले DVV लाई ठेगाना अद्यावधिक राख्न मद्दत गर्छ।"
+  },
+  "Do you have a Finnish bank account?": {
+    "fi": "Onko sinulla suomalainen pankkitili?",
+    "sv": "Har du ett finländskt bankkonto?",
+    "ne": "तपाईंसँग फिनल्यान्डको बैंक खाता छ?"
+  },
+  "A Finnish bank account can make everyday payments and accessing some Finnish services easier.": {
+    "fi": "Pankkitili voi helpottaa maksamista ja asiointia.",
+    "sv": "Ett bankkonto kan underlätta betalningar och ärenden.",
+    "ne": "बैंक खाताले भुक्तानी र सेवा लिन सजिलो हुन सक्छ।"
+  },
+  "Yes": {
+    "fi": "Kyllä",
+    "sv": "Ja",
+    "ne": "हो"
+  },
+  "No": {
+    "fi": "Ei",
+    "sv": "Nej",
+    "ne": "होइन"
+  },
+  "Applied / In progress": {
+    "fi": "Haettu / kesken",
+    "sv": "Ansökt / pågår",
+    "ne": "आवेदन दिएको / जारी"
+  },
+  "Let's check your registrations": {
+    "fi": "Tarkistetaan rekisteröinnit",
+    "sv": "Kontrollera registreringar",
+    "ne": "दर्ता जाँचौँ"
+  },
+  "Tell us which important registrations and everyday services you have already completed in Finland.": {
+    "fi": "Kerro, mitä olet jo hoitanut Suomessa.",
+    "sv": "Berätta vad du redan har ordnat i Finland.",
+    "ne": "फिनल्यान्डमा गरिसकेका काम बताउनुहोस्।"
+  },
+  "Your registrations": {
+    "fi": "Rekisteröintisi",
+    "sv": "Dina registreringar",
+    "ne": "तपाईंका दर्ता"
+  },
+  "Step 3 of 4": {
+    "fi": "Vaihe 3/4",
+    "sv": "Steg 3 av 4",
+    "ne": "चरण ३/४"
+  },
+  "Question": {
+    "fi": "Kysymys",
+    "sv": "Fråga",
+    "ne": "प्रश्न"
+  },
+  "Your answers are used to personalise your guidance.": {
+    "fi": "Vastauksesi vaikuttavat suosituksiin.",
+    "sv": "Dina svar anpassar råden.",
+    "ne": "तपाईंको उत्तरअनुसार सुझाव दिइन्छ।"
+  },
+  "Help and information": {
+    "fi": "Ohjeet ja tiedot",
+    "sv": "Hjälp och information",
+    "ne": "सहयोग र जानकारी"
+  },
+  "Frequently asked questions": {
+    "fi": "Usein kysytyt kysymykset",
+    "sv": "Vanliga frågor",
+    "ne": "प्रायः सोधिने प्रश्न"
+  },
+  "Can I use FinGuide without an account?": {
+    "fi": "Voinko käyttää FinGuidea ilman tiliä?",
+    "sv": "Kan jag använda FinGuide utan konto?",
+    "ne": "खाताबिना FinGuide चलाउन मिल्छ?"
+  },
+  "Yes. Guest answers stay in this browser. Anyone using the same browser may see them.": {
+    "fi": "Kyllä. Vieraan vastaukset jäävät selaimeen ja voivat näkyä muille käyttäjille.",
+    "sv": "Ja. Gästsvar sparas i webbläsaren och kan ses av andra användare.",
+    "ne": "मिल्छ। अतिथिका उत्तर यही ब्राउजरमा रहन्छन् र अरूले पनि देख्न सक्छन्।"
+  },
+  "Remove guest answers and progress from this browser?": {
+    "fi": "Poistetaanko vieraan tiedot selaimesta?",
+    "sv": "Ta bort gästdata från webbläsaren?",
+    "ne": "ब्राउजरबाट अतिथिका विवरण मेटाउने?"
+  },
+  "Clear guest data": {
+    "fi": "Poista vieraan tiedot",
+    "sv": "Radera gästdata",
+    "ne": "अतिथिका विवरण मेटाउनुहोस्"
+  },
+  "How can I change my recommendations?": {
+    "fi": "Miten muutan suosituksiani?",
+    "sv": "Hur ändrar jag rekommendationerna?",
+    "ne": "सुझाव कसरी बदल्ने?"
+  },
+  "Open your guide and choose Edit answers. Progress for matching tasks is retained.": {
+    "fi": "Avaa opas ja valitse Muokkaa vastauksia. Samojen tehtävien edistyminen säilyy.",
+    "sv": "Öppna guiden och välj Ändra svar. Framstegen för samma uppgifter sparas.",
+    "ne": "मार्गदर्शिका खोलेर उत्तर बदल्नुहोस्। उही कामको प्रगति रहन्छ।"
+  },
+  "Official sources": {
+    "fi": "Viralliset lähteet",
+    "sv": "Officiella källor",
+    "ne": "आधिकारिक स्रोत"
+  },
+  "Migri · Immigration": {
+    "fi": "Migri · Maahanmuutto",
+    "sv": "Migri · Invandring",
+    "ne": "Migri · आप्रवासन"
+  },
+  "DVV · Registration": {
+    "fi": "DVV · Rekisteröinti",
+    "sv": "DVV · Registrering",
+    "ne": "DVV · दर्ता"
+  },
+  "Kela · Social security": {
+    "fi": "Kela · Sosiaaliturva",
+    "sv": "FPA · Social trygghet",
+    "ne": "Kela · सामाजिक सुरक्षा"
+  },
+  "Vero · Taxation": {
+    "fi": "Vero · Verotus",
+    "sv": "Vero · Beskattning",
+    "ne": "Vero · कर"
+  },
+  "Suomi.fi · Public services": {
+    "fi": "Suomi.fi · Julkiset palvelut",
+    "sv": "Suomi.fi · Offentliga tjänster",
+    "ne": "Suomi.fi · सार्वजनिक सेवा"
+  },
+  "Terms of use": {
+    "fi": "Käyttöehdot",
+    "sv": "Användarvillkor",
+    "ne": "प्रयोगका सर्त"
+  },
+  "FinGuide is an independent research prototype. It cannot decide eligibility or submit applications. Verify requirements and deadlines with the responsible authority.": {
+    "fi": "FinGuide on riippumaton tutkimusprototyyppi. Se ei ratkaise oikeuttasi palveluihin eikä lähetä hakemuksia. Tarkista ehdot ja määräajat viranomaiselta.",
+    "sv": "FinGuide är en oberoende forskningsprototyp. Den avgör inte behörighet och skickar inga ansökningar. Kontrollera krav och tidsfrister med myndigheten.",
+    "ne": "FinGuide स्वतन्त्र अनुसन्धान नमुना हो। यसले योग्यता तय गर्दैन वा आवेदन पठाउँदैन। सर्त र म्याद सम्बन्धित निकायसँग जाँच्नुहोस्।"
+  },
+  "How AI works": {
+    "fi": "Näin tekoäly toimii",
+    "sv": "Så fungerar AI",
+    "ne": "AI ले कसरी काम गर्छ"
+  },
+  "Chat sends recent messages and your selected language to the configured Ollama service. It can give incorrect or outdated answers and does not check live government pages. Avoid sharing personal details.": {
+    "fi": "Viimeisimmät viestit ja kieli lähetetään Ollama-palveluun. Vastaukset voivat olla virheellisiä tai vanhoja. Palvelu ei tarkista viranomaissivuja reaaliajassa. Älä jaa henkilötietoja.",
+    "sv": "Nya meddelanden och språket skickas till Ollama. Svaren kan vara felaktiga eller gamla. Myndighetssidor kontrolleras inte i realtid. Dela inga personuppgifter.",
+    "ne": "हालका सन्देश र भाषा Ollama मा पठाइन्छ। उत्तर गलत वा पुरानो हुन सक्छ। सरकारी पृष्ठ प्रत्यक्ष जाँचिँदैन। व्यक्तिगत विवरण नदिनुहोस्।"
+  },
+  "Privacy": {
+    "fi": "Tietosuoja",
+    "sv": "Integritet",
+    "ne": "गोपनीयता"
+  },
+  "Supabase manages sign-in and stores account details, guide answers and feedback. Progress is saved to your account when sync is available. Session cookies keep you signed in.": {
+    "fi": "Supabase hoitaa kirjautumisen ja tallentaa tilitiedot, vastaukset ja palautteen. Edistyminen tallentuu tilille synkronoinnin toimiessa. Evästeet pitävät sinut kirjautuneena.",
+    "sv": "Supabase hanterar inloggning och sparar kontouppgifter, svar och respons. Framsteg sparas på kontot när synkronisering är tillgänglig. Kakor håller dig inloggad.",
+    "ne": "Supabase ले लगइन व्यवस्थापन गरी खाता, उत्तर र प्रतिक्रिया राख्छ। सिङ्क उपलब्ध हुँदा प्रगति खातामा रहन्छ। कुकीले लगइन कायम राख्छ।"
+  },
+  "Your browser stores preferences, draft answers, guest data and local progress. FinGuide keeps chat in page memory. Reload to clear it. Account settings include data export and deletion.": {
+    "fi": "Selain tallentaa asetukset, luonnokset, vierastiedot ja paikallisen edistymisen. Keskustelu tyhjenee, kun lataat sivun uudelleen. Voit ladata ja poistaa tietosi tilin asetuksista.",
+    "sv": "Webbläsaren sparar inställningar, utkast, gästdata och lokala framsteg. Ladda om sidan för att rensa chatten. Ladda ner och radera data i kontoinställningarna.",
+    "ne": "ब्राउजरले सेटिङ, मस्यौदा, अतिथि विवरण र स्थानीय प्रगति राख्छ। पृष्ठ पुनः खोल्दा च्याट हट्छ। खाता सेटिङमा विवरण डाउनलोड र मेटाउन सकिन्छ।"
+  },
+  "Accessibility": {
+    "fi": "Saavutettavuus",
+    "sv": "Tillgänglighet",
+    "ne": "पहुँचयोग्यता"
+  },
+  "Use Tab to move between controls and Escape to close chat. Reduced motion follows your device settings. Please report accessibility barriers or incorrect translations.": {
+    "fi": "Siirry sarkaimella ja sulje keskustelu Esc-näppäimellä. Liike noudattaa laiteasetuksia. Ilmoita esteistä ja käännösvirheistä.",
+    "sv": "Navigera med Tab och stäng chatten med Esc. Rörelser följer enhetens inställningar. Rapportera hinder och översättningsfel.",
+    "ne": "Tab ले अगाडि जानुहोस् र Esc ले च्याट बन्द गर्नुहोस्। चाल उपकरणका सेटिङअनुसार हुन्छ। समस्या वा गलत अनुवाद बताउनुहोस्।"
+  },
+  "Send feedback": {
+    "fi": "Lähetä palautetta",
+    "sv": "Skicka respons",
+    "ne": "प्रतिक्रिया पठाउनुहोस्"
+  },
+  "Contact us": {
+    "fi": "Ota yhteyttä",
+    "sv": "Kontakta oss",
+    "ne": "सम्पर्क गर्नुहोस्"
+  },
+  "Feedback": {
+    "fi": "Palaute",
+    "sv": "Respons",
+    "ne": "प्रतिक्रिया"
+  },
+  "Sign in to send feedback to project reviewers. Leave out personal information. Chat messages are never attached automatically.": {
+    "fi": "Kirjaudu antaaksesi palautetta arvioijille. Älä lisää henkilötietoja. Keskustelua ei liitetä automaattisesti.",
+    "sv": "Logga in för att skicka respons till granskarna. Utelämna personuppgifter. Chatten bifogas inte automatiskt.",
+    "ne": "समीक्षकलाई प्रतिक्रिया दिन लगइन गर्नुहोस्। व्यक्तिगत जानकारी नदिनुहोस्। च्याट स्वतः जोडिँदैन।"
+  },
+  "Thank you for your feedback.": {
+    "fi": "Kiitos palautteesta.",
+    "sv": "Tack för din respons.",
+    "ne": "प्रतिक्रियाका लागि धन्यवाद।"
+  },
+  "Unable to submit. Check that you are signed in and try again.": {
+    "fi": "Lähetys epäonnistui. Tarkista kirjautuminen ja yritä uudelleen.",
+    "sv": "Kontrollera att du är inloggad och försök igen.",
+    "ne": "लगइन जाँचेर फेरि प्रयास गर्नुहोस्।"
+  },
+  "Topic": {
+    "fi": "Aihe",
+    "sv": "Ämne",
+    "ne": "विषय"
+  },
+  "Translation": {
+    "fi": "Käännös",
+    "sv": "Översättning",
+    "ne": "अनुवाद"
+  },
+  "Services": {
+    "fi": "Palvelut",
+    "sv": "Tjänster",
+    "ne": "सेवा"
+  },
+  "Message": {
+    "fi": "Viesti",
+    "sv": "Meddelande",
+    "ne": "सन्देश"
+  },
+  "FinGuide AI assistant": {
+    "fi": "FinGuide-tekoälyavustaja",
+    "sv": "FinGuide AI-assistent",
+    "ne": "FinGuide AI सहायक"
+  },
+  "Independent guidance assistant": {
+    "fi": "Riippumaton neuvonta",
+    "sv": "Oberoende vägledning",
+    "ne": "स्वतन्त्र मार्गदर्शन"
+  },
+  "Stop": {
+    "fi": "Pysäytä",
+    "sv": "Stoppa",
+    "ne": "रोक्नुहोस्"
+  },
+  "Clear": {
+    "fi": "Tyhjennä",
+    "sv": "Rensa",
+    "ne": "खाली गर्नुहोस्"
+  },
+  "Close chat": {
+    "fi": "Sulje keskustelu",
+    "sv": "Stäng chatten",
+    "ne": "च्याट बन्द गर्नुहोस्"
+  },
+  "Conversation": {
+    "fi": "Keskustelu",
+    "sv": "Konversation",
+    "ne": "कुराकानी"
+  },
+  "How can I help you?": {
+    "fi": "Miten voin auttaa?",
+    "sv": "Hur kan jag hjälpa dig?",
+    "ne": "म कसरी सहयोग गर्न सक्छु?"
+  },
+  "Ask about Finnish public services or choose a question below.": {
+    "fi": "Kysy julkisista palveluista tai valitse kysymys.",
+    "sv": "Fråga om offentliga tjänster eller välj en fråga.",
+    "ne": "सार्वजनिक सेवाबारे सोध्नुहोस् वा प्रश्न छान्नुहोस्।"
+  },
+  "What is DVV?": {
+    "fi": "Mikä on DVV?",
+    "sv": "Vad är DVV?",
+    "ne": "DVV के हो?"
+  },
+  "Where can I learn about residence permits?": {
+    "fi": "Mistä saan tietoa oleskeluluvista?",
+    "sv": "Var hittar jag information om uppehållstillstånd?",
+    "ne": "बसोबास अनुमतिबारे कहाँ बुझ्ने?"
+  },
+  "How do I get a tax card?": {
+    "fi": "Miten saan verokortin?",
+    "sv": "Hur får jag ett skattekort?",
+    "ne": "कर कार्ड कसरी पाउने?"
+  },
+  "Copied": {
+    "fi": "Kopioitu",
+    "sv": "Kopierat",
+    "ne": "प्रतिलिपि बन्यो"
+  },
+  "Unable to copy": {
+    "fi": "Kopiointi epäonnistui",
+    "sv": "Kunde inte kopiera",
+    "ne": "प्रतिलिपि बनाउन सकिएन"
+  },
+  "Copy": {
+    "fi": "Kopioi",
+    "sv": "Kopiera",
+    "ne": "प्रतिलिपि"
+  },
+  "Report an issue": {
+    "fi": "Ilmoita ongelmasta",
+    "sv": "Rapportera problem",
+    "ne": "समस्या बताउनुहोस्"
+  },
+  "Thinking": {
+    "fi": "Mietitään",
+    "sv": "Tänker",
+    "ne": "सोच्दै"
+  },
+  "Ask your question...": {
+    "fi": "Kirjoita kysymyksesi…",
+    "sv": "Skriv din fråga…",
+    "ne": "प्रश्न लेख्नुहोस्…"
+  },
+  "Type your question": {
+    "fi": "Kirjoita kysymys",
+    "sv": "Skriv din fråga",
+    "ne": "प्रश्न लेख्नुहोस्"
+  },
+  "Generating response": {
+    "fi": "Luodaan vastausta",
+    "sv": "Skapar svar",
+    "ne": "उत्तर तयार हुँदै छ"
+  },
+  "Send message": {
+    "fi": "Lähetä viesti",
+    "sv": "Skicka meddelande",
+    "ne": "सन्देश पठाउनुहोस्"
+  },
+  "AI can make mistakes. Verify official requirements with the relevant authority.": {
+    "fi": "Tekoäly voi erehtyä. Tarkista vaatimukset viranomaiselta.",
+    "sv": "AI kan göra fel. Kontrollera kraven med myndigheten.",
+    "ne": "AI ले गल्ती गर्न सक्छ। सम्बन्धित निकायसँग जाँच्नुहोस्।"
+  },
+  "Official website": {
+    "fi": "Virallinen sivusto",
+    "sv": "Officiell webbplats",
+    "ne": "आधिकारिक वेबसाइट"
+  },
+  "(opens in a new tab)": {
+    "fi": "(avautuu uuteen välilehteen)",
+    "sv": "(öppnas i ny flik)",
+    "ne": "(नयाँ ट्याबमा खुल्छ)"
+  },
+  "Prepare for your move to Finland": {
+    "fi": "Valmistaudu muuttoon",
+    "sv": "Förbered flytten",
+    "ne": "फिनल्यान्ड आउने तयारी"
+  },
+  "Learn about the practical arrangements to consider before moving, including accommodation, travel documents and your initial plans.": {
+    "fi": "Suunnittele asuminen, matkustusasiakirjat ja ensimmäiset päivät.",
+    "sv": "Planera boende, resedokument och de första dagarna.",
+    "ne": "आवास, यात्रा कागजात र सुरुका दिनको योजना बनाउनुहोस्।"
+  },
+  "Getting Started": {
+    "fi": "Alkuun",
+    "sv": "Kom igång",
+    "ne": "सुरुवात"
+  },
+  "Explore arrival guidance": {
+    "fi": "Saapumisohjeet",
+    "sv": "Ankomstguide",
+    "ne": "आगमन सुझाव"
+  },
+  "Find out how to obtain a Finnish personal identity code": {
+    "fi": "Selvitä, miten saat henkilötunnuksen",
+    "sv": "Ta reda på hur du får en personbeteckning",
+    "ne": "व्यक्तिगत परिचय कोड लिने तरिका"
+  },
+  "Learn about registration with the Digital and Population Data Services Agency (DVV) and the circumstances in which you may receive a personal identity code.": {
+    "fi": "Tarkista DVV:n rekisteröintiohjeet ja henkilötunnuksen edellytykset.",
+    "sv": "Kontrollera DVV:s anvisningar och villkor för personbeteckning.",
+    "ne": "DVV को दर्ता प्रक्रिया र परिचय कोड पाउने सर्त हेर्नुहोस्।"
+  },
+  "Visit DVV": {
+    "fi": "Avaa DVV",
+    "sv": "Besök DVV",
+    "ne": "DVV हेर्नुहोस्"
+  },
+  "Follow up on your personal identity code application": {
+    "fi": "Seuraa henkilötunnushakemustasi",
+    "sv": "Följ din ansökan om personbeteckning",
+    "ne": "परिचय कोडको आवेदन जाँच्नुहोस्"
+  },
+  "Check the status of your registration process and whether any additional information is required.": {
+    "fi": "Tarkista käsittelyvaihe ja lisätietojen tarve.",
+    "sv": "Kontrollera status och om fler uppgifter behövs.",
+    "ne": "अवस्था र थप जानकारी चाहिन्छ कि जाँच्नुहोस्।"
+  },
+  "Check your address registration": {
+    "fi": "Tarkista osoitteen rekisteröinti",
+    "sv": "Kontrollera adressregistreringen",
+    "ne": "ठेगाना दर्ता जाँच्नुहोस्"
+  },
+  "Find out how to register your move and residential information in Finland. The appropriate process depends on your situation.": {
+    "fi": "Selvitä, miten ilmoitat muutosta ja osoitteesta omassa tilanteessasi.",
+    "sv": "Ta reda på hur du anmäler flytt och adress i din situation.",
+    "ne": "आफ्नो अवस्थाअनुसार बसाइँसराइ र ठेगाना दर्ता बुझ्नुहोस्।"
+  },
+  "Check your address registration progress": {
+    "fi": "Seuraa osoitteen rekisteröintiä",
+    "sv": "Följ adressregistreringen",
+    "ne": "ठेगाना दर्ताको प्रगति"
+  },
+  "Follow up on your registration and check whether DVV needs any additional information.": {
+    "fi": "Tarkista, tarvitseeko DVV lisätietoja.",
+    "sv": "Kontrollera om DVV behöver mer information.",
+    "ne": "DVV लाई थप जानकारी चाहिन्छ कि जाँच्नुहोस्।"
+  },
+  "Explore opening a Finnish bank account": {
+    "fi": "Tutustu pankkitilin avaamiseen",
+    "sv": "Läs om att öppna bankkonto",
+    "ne": "बैंक खाता खोल्ने तरिका"
+  },
+  "Learn about identification requirements and the documents banks may request when opening an account.": {
+    "fi": "Selvitä pankin tunnistus- ja asiakirjavaatimukset.",
+    "sv": "Kontrollera bankens krav på identifiering och dokument.",
+    "ne": "बैंकमा चाहिने पहिचान र कागजात बुझ्नुहोस्।"
+  },
+  "Explore banking guidance": {
+    "fi": "Pankkiohjeet",
+    "sv": "Bankguide",
+    "ne": "बैंक जानकारी"
+  },
+  "Understand your residence permit conditions": {
+    "fi": "Tarkista oleskeluluvan ehdot",
+    "sv": "Kontrollera uppehållstillståndets villkor",
+    "ne": "बसोबास अनुमतिका सर्त"
+  },
+  "Review your residence permit validity, conditions and any responsibilities relevant to your situation.": {
+    "fi": "Tarkista lupasi voimassaolo, ehdot ja velvollisuudet.",
+    "sv": "Granska giltighetstid, villkor och skyldigheter.",
+    "ne": "अनुमतिको अवधि, सर्त र जिम्मेवारी जाँच्नुहोस्।"
+  },
+  "Visit Migri": {
+    "fi": "Avaa Migri",
+    "sv": "Besök Migri",
+    "ne": "Migri हेर्नुहोस्"
+  },
+  "Learn about the Finnish tax card": {
+    "fi": "Tutustu verokorttiin",
+    "sv": "Läs om skattekort",
+    "ne": "कर कार्ड बुझ्नुहोस्"
+  },
+  "Understand how tax cards work and when you may need one before receiving salary in Finland.": {
+    "fi": "Selvitä verokortin käyttö ja tarve ennen palkanmaksua.",
+    "sv": "Läs hur skattekort fungerar och när det behövs före löneutbetalning.",
+    "ne": "तलब लिनुअघि कर कार्डको प्रयोग र आवश्यकता बुझ्नुहोस्।"
+  },
+  "Visit Vero": {
+    "fi": "Avaa Vero",
+    "sv": "Besök Vero",
+    "ne": "Vero हेर्नुहोस्"
+  },
+  "Explore employment services": {
+    "fi": "Tutustu työllisyyspalveluihin",
+    "sv": "Utforska sysselsättningstjänster",
+    "ne": "रोजगार सेवा"
+  },
+  "Learn where to find job-search support, employment services and information about working in Finland.": {
+    "fi": "Etsi työnhakutukea ja tietoa Suomessa työskentelystä.",
+    "sv": "Hitta stöd för jobbsökning och information om arbete i Finland.",
+    "ne": "काम खोज्ने सहयोग र फिनल्यान्डमा काम गर्ने जानकारी लिनुहोस्।"
+  },
+  "Explore employment information": {
+    "fi": "Työelämän ohjeet",
+    "sv": "Arbetsguide",
+    "ne": "रोजगार जानकारी"
+  },
+  "Understand healthcare services in Finland": {
+    "fi": "Tutustu Suomen terveyspalveluihin",
+    "sv": "Läs om vården i Finland",
+    "ne": "फिनल्यान्डको स्वास्थ्य सेवा"
+  },
+  "Explore public healthcare, occupational healthcare and student healthcare. Which services apply depends on your circumstances.": {
+    "fi": "Selvitä, mikä julkinen, työ- tai opiskeluterveydenhuolto sopii tilanteeseesi.",
+    "sv": "Se vilken offentlig vård, företagshälsovård eller studerandevård som gäller dig.",
+    "ne": "सार्वजनिक, कार्यस्थल वा विद्यार्थी स्वास्थ्य सेवामध्ये उपयुक्त विकल्प बुझ्नुहोस्।"
+  },
+  "Visit Kela": {
+    "fi": "Avaa Kela",
+    "sv": "Besök FPA",
+    "ne": "Kela हेर्नुहोस्"
+  },
+  "Explore education and integration opportunities": {
+    "fi": "Koulutus ja kotoutuminen",
+    "sv": "Utbildning och integration",
+    "ne": "शिक्षा र एकीकरण"
+  },
+  "Find information about education, Finnish language learning and opportunities to become familiar with Finnish society.": {
+    "fi": "Tutustu opiskeluun, suomen kieleen ja yhteiskuntaan.",
+    "sv": "Utforska studier, finska och samhället.",
+    "ne": "अध्ययन, फिनिस भाषा र समाजबारे बुझ्नुहोस्।"
+  },
+  "Explore education guidance": {
+    "fi": "Koulutusohjeet",
+    "sv": "Utbildningsguide",
+    "ne": "शिक्षा जानकारी"
+  },
+  "Explore student services": {
+    "fi": "Tutustu opiskelijapalveluihin",
+    "sv": "Utforska studerandetjänster",
+    "ne": "विद्यार्थी सेवा"
+  },
+  "Learn about student healthcare, student benefits, student discounts and services offered by your educational institution.": {
+    "fi": "Selvitä opiskeluterveydenhuolto, tuet, alennukset ja oppilaitoksen palvelut.",
+    "sv": "Läs om studerandehälsa, stöd, rabatter och läroanstaltens tjänster.",
+    "ne": "विद्यार्थी स्वास्थ्य, सुविधा, छुट र शैक्षिक संस्थाका सेवा बुझ्नुहोस्।"
+  },
+  "Explore student guidance": {
+    "fi": "Opiskelijan opas",
+    "sv": "Studerandeguide",
+    "ne": "विद्यार्थी मार्गदर्शन"
+  },
+  "Explore housing and everyday services": {
+    "fi": "Asuminen ja arjen palvelut",
+    "sv": "Boende och vardagstjänster",
+    "ne": "आवास र दैनिक सेवा"
+  },
+  "Learn about rental housing, tenant responsibilities, public transport and practical everyday services.": {
+    "fi": "Tutustu vuokra-asumiseen, vastuisiin, liikenteeseen ja arjen palveluihin.",
+    "sv": "Läs om hyresboende, ansvar, kollektivtrafik och vardagstjänster.",
+    "ne": "भाडा, जिम्मेवारी, यातायात र दैनिक सेवा बुझ्नुहोस्।"
+  },
+  "Explore housing guidance": {
+    "fi": "Asumisohjeet",
+    "sv": "Boendeguide",
+    "ne": "आवास जानकारी"
+  },
+  "Discover everyday life in Finland": {
+    "fi": "Tutustu arkeen Suomessa",
+    "sv": "Upptäck vardagen i Finland",
+    "ne": "फिनल्यान्डको दैनिक जीवन"
+  },
+  "Explore useful information about Finnish society, public services, everyday customs and practical matters.": {
+    "fi": "Lue yhteiskunnasta, palveluista ja arjen tavoista.",
+    "sv": "Läs om samhället, offentliga tjänster och vardagsvanor.",
+    "ne": "समाज, सार्वजनिक सेवा र दैनिक चलन बुझ्नुहोस्।"
+  },
+  "Explore general information": {
+    "fi": "Yleistietoa",
+    "sv": "Allmän information",
+    "ne": "सामान्य जानकारी"
+  },
+  "Explore services available in Finland": {
+    "fi": "Tutustu Suomen palveluihin",
+    "sv": "Utforska tjänster i Finland",
+    "ne": "फिनल्यान्डका सेवा"
+  },
+  "Start by exploring the main services and practical information available to international residents.": {
+    "fi": "Aloita tärkeimmistä palveluista ja käytännön ohjeista.",
+    "sv": "Börja med viktiga tjänster och praktiska råd.",
+    "ne": "मुख्य सेवा र व्यवहारिक जानकारीबाट सुरु गर्नुहोस्।"
+  },
+  "Explore services": {
+    "fi": "Tutustu palveluihin",
+    "sv": "Utforska tjänster",
+    "ne": "सेवा हेर्नुहोस्"
+  },
+  "I am working or planning to work in Finland.": {
+    "fi": "Työskentelen tai aion työskennellä Suomessa.",
+    "sv": "Jag arbetar eller tänker arbeta i Finland.",
+    "ne": "म फिनल्यान्डमा काम गर्छु वा गर्ने योजना छ।"
+  },
+  "I am looking for employment opportunities.": {
+    "fi": "Etsin töitä.",
+    "sv": "Jag söker arbete.",
+    "ne": "म काम खोज्दै छु।"
+  },
+  "I'm preparing to move to Finland.": {
+    "fi": "Valmistaudun muuttamaan Suomeen.",
+    "sv": "Jag förbereder flytten till Finland.",
+    "ne": "म फिनल्यान्ड आउने तयारीमा छु।"
+  },
+  "Yes, I arrived recently": {
+    "fi": "Saavuin äskettäin",
+    "sv": "Jag kom nyligen",
+    "ne": "म भर्खर आएँ"
+  },
+  "I've been here for at least 6 months.": {
+    "fi": "Olen ollut täällä vähintään 6 kuukautta.",
+    "sv": "Jag har varit här minst sex månader.",
+    "ne": "म यहाँ बसेको कम्तीमा ६ महिना भयो।"
+  },
+  "I have completed this.": {
+    "fi": "Asia on hoidettu.",
+    "sv": "Det är klart.",
+    "ne": "मैले गरिसकेँ।"
+  },
+  "I haven't completed this yet.": {
+    "fi": "Asia on vielä hoitamatta.",
+    "sv": "Det är inte klart än.",
+    "ne": "मैले अझै गरेको छैन।"
+  },
+  "I have started the process.": {
+    "fi": "Olen aloittanut asian hoitamisen.",
+    "sv": "Jag har börjat.",
+    "ne": "मैले सुरु गरेँ।"
+  },
+  "Saving…": {
+    "fi": "Tallennetaan…",
+    "sv": "Sparar…",
+    "ne": "सुरक्षित हुँदै छ…"
+  },
+  "pending": {
+    "fi": "Aloittamatta",
+    "sv": "Ej påbörjad",
+    "ne": "बाँकी"
+  },
+  "started": {
+    "fi": "Kesken",
+    "sv": "Pågår",
+    "ne": "जारी"
+  },
+  "completed": {
+    "fi": "Valmis",
+    "sv": "Klar",
+    "ne": "सम्पन्न"
+  },
+  "Search services": {
+    "fi": "Hae palveluja",
+    "sv": "Sök tjänster",
+    "ne": "सेवा खोज्नुहोस्"
+  },
+  "No services found.": {
+    "fi": "Palveluja ei löytynyt.",
+    "sv": "Inga tjänster hittades.",
+    "ne": "सेवा भेटिएन।"
+  },
+  "Please restart the questionnaire for your current session.": {
+    "fi": "Aloita kysely uudelleen.",
+    "sv": "Starta om formuläret.",
+    "ne": "प्रश्नावली फेरि सुरु गर्नुहोस्।"
+  },
+  "Sorry, I couldn't connect to the AI assistant. Please try again.": {
+    "fi": "Yhteys epäonnistui. Yritä uudelleen.",
+    "sv": "Anslutningen misslyckades. Försök igen.",
+    "ne": "AI मा जोड्न सकिएन। फेरि प्रयास गर्नुहोस्।"
+  },
+  "Two-step verification": {
+    "fi": "Kaksivaiheinen tunnistautuminen",
+    "sv": "Tvåstegsverifiering",
+    "ne": "दुई चरणको प्रमाणीकरण"
+  },
+  "Set up authenticator": {
+    "fi": "Ota tunnistussovellus käyttöön",
+    "sv": "Konfigurera autentiseringsapp",
+    "ne": "प्रमाणीकरण एप जोड्नुहोस्"
+  },
+  "Enter this key in your authenticator app. Keep it private.": {
+    "fi": "Lisää avain tunnistussovellukseen. Pidä se salassa.",
+    "sv": "Ange nyckeln i autentiseringsappen. Håll den hemlig.",
+    "ne": "यो कुञ्जी प्रमाणीकरण एपमा राख्नुहोस्। गोप्य राख्नुहोस्।"
+  },
+  "Authenticator code": {
+    "fi": "Tunnistuskoodi",
+    "sv": "Autentiseringskod",
+    "ne": "प्रमाणीकरण कोड"
+  },
+  "Verify": {
+    "fi": "Vahvista",
+    "sv": "Bekräfta",
+    "ne": "पुष्टि गर्नुहोस्"
+  },
+  "Remove authenticator?": {
+    "fi": "Poistetaanko tunnistussovellus?",
+    "sv": "Ta bort autentiseringsappen?",
+    "ne": "प्रमाणीकरण एप हटाउने?"
+  },
+  "Remove authenticator": {
+    "fi": "Poista tunnistussovellus",
+    "sv": "Ta bort autentiseringsappen",
+    "ne": "प्रमाणीकरण एप हटाउनुहोस्"
+  },
+  "Logout": {
+    "fi": "Kirjaudu ulos",
+    "sv": "Logga ut",
+    "ne": "लगआउट"
+  },
+  "Saved services": {
+    "fi": "Tallennetut palvelut",
+    "sv": "Sparade tjänster",
+    "ne": "सुरक्षित सेवा"
+  },
+  "Remove bookmark": {
+    "fi": "Poista kirjanmerkki",
+    "sv": "Ta bort bokmärke",
+    "ne": "बुकमार्क हटाउनुहोस्"
+  },
+  "Save service": {
+    "fi": "Tallenna palvelu",
+    "sv": "Spara tjänst",
+    "ne": "सेवा सुरक्षित गर्नुहोस्"
+  },
+  "Calendar reminder": {
+    "fi": "Kalenterimuistutus",
+    "sv": "Kalenderpåminnelse",
+    "ne": "पात्रोमा सम्झना"
+  },
+  "Download calendar event": {
+    "fi": "Lataa kalenteritapahtuma",
+    "sv": "Ladda ner kalenderhändelse",
+    "ne": "पात्रो कार्यक्रम डाउनलोड"
+  },
+  "Verification failed. Request a new link.": {
+    "fi": "Vahvistus epäonnistui. Pyydä uusi linkki.",
+    "sv": "Verifieringen misslyckades. Begär en ny länk.",
+    "ne": "प्रमाणीकरण भएन। नयाँ लिङ्क माग्नुहोस्।"
+  },
+  "Invalid login credentials": {
+    "fi": "Virheellinen sähköposti tai salasana",
+    "sv": "Fel e-postadress eller lösenord",
+    "ne": "इमेल वा पासवर्ड मिलेन"
+  },
+  "Email not confirmed": {
+    "fi": "Sähköpostia ei ole vahvistettu",
+    "sv": "E-postadressen är inte bekräftad",
+    "ne": "इमेल पुष्टि भएको छैन"
+  },
+  "User already registered": {
+    "fi": "Tili on jo olemassa",
+    "sv": "Användaren är redan registrerad",
+    "ne": "प्रयोगकर्ता पहिले नै दर्ता भएको छ"
+  },
+  "Passport": {
+    "fi": "Passi",
+    "sv": "Pass",
+    "ne": "राहदानी"
+  },
+  "Residence permit": {
+    "fi": "Oleskelulupa",
+    "sv": "Uppehållstillstånd",
+    "ne": "बसोबास अनुमति"
+  },
+  "Admission letter": {
+    "fi": "Hyväksymiskirje",
+    "sv": "Antagningsbesked",
+    "ne": "भर्ना पत्र"
+  },
+  "Employment contract": {
+    "fi": "Työsopimus",
+    "sv": "Arbetsavtal",
+    "ne": "रोजगार सम्झौता"
+  },
+  "Rental agreement": {
+    "fi": "Vuokrasopimus",
+    "sv": "Hyresavtal",
+    "ne": "भाडा सम्झौता"
+  },
+  "Insurance certificate": {
+    "fi": "Vakuutustodistus",
+    "sv": "Försäkringsintyg",
+    "ne": "बीमा प्रमाणपत्र"
+  },
+  "Monthly income": {
+    "fi": "Kuukausitulot",
+    "sv": "Månadsinkomst",
+    "ne": "मासिक आम्दानी"
+  },
+  "Rent": {
+    "fi": "Vuokra",
+    "sv": "Hyra",
+    "ne": "भाडा"
+  },
+  "Food": {
+    "fi": "Ruoka",
+    "sv": "Mat",
+    "ne": "खाना"
+  },
+  "Transport": {
+    "fi": "Liikkuminen",
+    "sv": "Transport",
+    "ne": "यातायात"
+  },
+  "Other expenses": {
+    "fi": "Muut menot",
+    "sv": "Övriga utgifter",
+    "ne": "अन्य खर्च"
+  },
+  "My planner": {
+    "fi": "Oma suunnitelma",
+    "sv": "Min planering",
+    "ne": "मेरो योजना"
+  },
+  "Saved in this browser only": {
+    "fi": "Tallennetaan vain tähän selaimeen",
+    "sv": "Sparas endast i den här webbläsaren",
+    "ne": "यो ब्राउजरमा मात्र सुरक्षित हुन्छ"
+  },
+  "Arrival countdown": {
+    "fi": "Aikaa saapumiseen",
+    "sv": "Nedräkning till ankomst",
+    "ne": "आगमनको उल्टो गन्ती"
+  },
+  "Arrival date": {
+    "fi": "Saapumispäivä",
+    "sv": "Ankomstdatum",
+    "ne": "आगमन मिति"
+  },
+  "Document checklist": {
+    "fi": "Asiakirjojen tarkistuslista",
+    "sv": "Checklista för dokument",
+    "ne": "कागजात सूची"
+  },
+  "Check the documents you have ready, if applicable.": {
+    "fi": "Merkitse sinua koskevat valmiit asiakirjat.",
+    "sv": "Markera de dokument som gäller dig och är klara.",
+    "ne": "तपाईंलाई लागू हुने तयार कागजातमा चिन्ह लगाउनुहोस्।"
+  },
+  "Monthly budget": {
+    "fi": "Kuukausibudjetti",
+    "sv": "Månadsbudget",
+    "ne": "मासिक बजेट"
+  },
+  "Expenses": {
+    "fi": "Menot",
+    "sv": "Utgifter",
+    "ne": "खर्च"
+  },
+  "Balance": {
+    "fi": "Saldo",
+    "sv": "Saldo",
+    "ne": "बाँकी रकम"
+  },
+  "Office map": {
+    "fi": "Toimipistekartta",
+    "sv": "Karta över serviceställen",
+    "ne": "कार्यालय नक्सा"
+  },
+  "Search sends the city and agency to Google Maps. Confirm the location and opening hours with the agency.": {
+    "fi": "Haku lähettää kaupungin ja viranomaisen Google Mapsiin. Tarkista sijainti ja aukioloajat viranomaiselta.",
+    "sv": "Sökningen skickar stad och myndighet till Google Maps. Kontrollera adress och öppettider hos myndigheten.",
+    "ne": "खोज्दा सहर र निकाय Google Maps मा पठाइन्छ। स्थान र खुल्ने समय सम्बन्धित निकायसँग जाँच्नुहोस्।"
+  },
+  "Agency": {
+    "fi": "Viranomainen",
+    "sv": "Myndighet",
+    "ne": "निकाय"
+  },
+  "City": {
+    "fi": "Kaupunki",
+    "sv": "Stad",
+    "ne": "सहर"
+  },
+  "Show map": {
+    "fi": "Näytä kartta",
+    "sv": "Visa karta",
+    "ne": "नक्सा देखाउनुहोस्"
+  },
+  "Explain a document": {
+    "fi": "Selitä asiakirja",
+    "sv": "Förklara ett dokument",
+    "ne": "कागजात बुझ्नुहोस्"
+  },
+  "Text PDF or TXT, up to 5 MB. Preview the first 20 pages locally. Remove personal details and keep a short excerpt before sending in chat.": {
+    "fi": "Tekstiä sisältävä PDF tai TXT, enintään 5 Mt. Esikatsele ensimmäiset 20 sivua laitteellasi. Poista henkilötiedot ja jätä lyhyt ote ennen lähettämistä keskusteluun.",
+    "sv": "PDF med text eller TXT, högst 5 MB. Förhandsgranska de första 20 sidorna lokalt. Ta bort personuppgifter och behåll ett kort utdrag innan du skickar i chatten.",
+    "ne": "पाठ भएको PDF वा TXT, ५ MB सम्म। सुरुका २० पृष्ठ यही उपकरणमा हेर्नुहोस्। च्याटमा पठाउनुअघि व्यक्तिगत विवरण हटाई छोटो अंश मात्र राख्नुहोस्।"
+  },
+  "Could not read this file. Paste text instead.": {
+    "fi": "Tiedostoa ei voitu lukea. Liitä teksti.",
+    "sv": "Filen kunde inte läsas. Klistra in texten.",
+    "ne": "फाइल पढ्न सकिएन। पाठ टाँस्नुहोस्।"
+  },
+  "Document excerpt": {
+    "fi": "Ote asiakirjasta",
+    "sv": "Dokumentutdrag",
+    "ne": "कागजातको अंश"
+  },
+  "Review in chat": {
+    "fi": "Tarkista keskustelussa",
+    "sv": "Granska i chatten",
+    "ne": "च्याटमा समीक्षा गर्नुहोस्"
+  },
+  "My timeline": {
+    "fi": "Oma aikajana",
+    "sv": "Min tidslinje",
+    "ne": "मेरो समयरेखा"
+  },
+  "Plan my next steps with AI": {
+    "fi": "Suunnittele seuraavat vaiheet tekoälyn avulla",
+    "sv": "Planera mina nästa steg med AI",
+    "ne": "AI सँग अर्को चरणको योजना बनाउनुहोस्"
+  },
+  "Suggested order only. Choose your own reminder times. Browser alerts work while this dashboard stays open.": {
+    "fi": "Järjestys on ehdotus. Valitse omat muistutusaikasi. Selainilmoitukset toimivat tämän sivun ollessa auki.",
+    "sv": "Ordningen är ett förslag. Välj egna påminnelsetider. Aviseringar fungerar medan denna sida är öppen.",
+    "ne": "यो सुझाइएको क्रम हो। सम्झाउने समय आफैँ छान्नुहोस्। ड्यासबोर्ड खुला हुँदा मात्र ब्राउजर सूचना आउँछ।"
+  },
+  "All tasks completed": {
+    "fi": "Kaikki tehtävät valmiina",
+    "sv": "Alla uppgifter klara",
+    "ne": "सबै काम पूरा भए"
+  },
+  "Disable alerts": {
+    "fi": "Poista ilmoitukset käytöstä",
+    "sv": "Stäng av aviseringar",
+    "ne": "सूचना बन्द गर्नुहोस्"
+  },
+  "Enable browser alerts": {
+    "fi": "Salli selainilmoitukset",
+    "sv": "Aktivera aviseringar",
+    "ne": "ब्राउजर सूचना खोल्नुहोस्"
+  },
+  "Alerts unavailable. Use Calendar reminder instead.": {
+    "fi": "Ilmoitukset eivät ole käytettävissä. Käytä kalenterimuistutusta.",
+    "sv": "Aviseringar saknas. Använd kalenderpåminnelse.",
+    "ne": "सूचना उपलब्ध छैन। पात्रोको रिमाइन्डर प्रयोग गर्नुहोस्।"
+  },
+  "Due now or overdue": {
+    "fi": "Aika on nyt tai jo ohi",
+    "sv": "Dags nu eller försenad",
+    "ne": "समय भयो वा बितिसक्यो"
+  },
+  "Within 24 hours": {
+    "fi": "24 tunnin sisällä",
+    "sv": "Inom 24 timmar",
+    "ne": "२४ घण्टाभित्र"
+  },
+  "Before arrival": {
+    "fi": "Ennen saapumista",
+    "sv": "Före ankomst",
+    "ne": "आउनुअघि"
+  },
+  "First steps in Finland": {
+    "fi": "Ensiaskeleet Suomessa",
+    "sv": "Första stegen i Finland",
+    "ne": "फिनल्यान्डमा पहिलो चरण"
+  },
+  "Settling in": {
+    "fi": "Asettuminen",
+    "sv": "Etablering",
+    "ne": "बसोबास सुरु गर्दा"
+  },
+  "Replace the account planner with this browser’s dates, checklist and budget?": {
+    "fi": "Korvataanko tilin suunnitelma selaimen päivämäärillä, tarkistuslistalla ja budjetilla?",
+    "sv": "Ersätt kontots planering med webbläsarens datum, checklista och budget?",
+    "ne": "खाताको योजना यस ब्राउजरका मिति, सूची र बजेटले बदल्ने?"
+  },
+  "Replace local planner entries with the account copy?": {
+    "fi": "Korvataanko paikallinen suunnitelma tilin kopiolla?",
+    "sv": "Ersätt lokal planering med kontots kopia?",
+    "ne": "स्थानीय योजना खाताको प्रतिले बदल्ने?"
+  },
+  "No saved planner found.": {
+    "fi": "Tallennettua suunnitelmaa ei löytynyt.",
+    "sv": "Ingen sparad planering hittades.",
+    "ne": "सुरक्षित योजना भेटिएन।"
+  },
+  "Planner changed. Try again.": {
+    "fi": "Suunnitelma muuttui. Yritä uudelleen.",
+    "sv": "Planeringen ändrades. Försök igen.",
+    "ne": "योजना बदलियो। फेरि प्रयास गर्नुहोस्।"
+  },
+  "Planner copied.": {
+    "fi": "Suunnitelma kopioitu.",
+    "sv": "Planeringen kopierades.",
+    "ne": "योजना प्रतिलिपि भयो।"
+  },
+  "Account sync unavailable. Your local entries are unchanged.": {
+    "fi": "Synkronointi ei onnistu. Paikalliset tiedot säilyvät.",
+    "sv": "Synkronisering saknas. Lokala uppgifter är oförändrade.",
+    "ne": "खातासँग समक्रमण भएन। स्थानीय विवरण उस्तै छन्।"
+  },
+  "Save planner to account": {
+    "fi": "Tallenna suunnitelma tilille",
+    "sv": "Spara planering på kontot",
+    "ne": "योजना खातामा राख्नुहोस्"
+  },
+  "Load account planner": {
+    "fi": "Lataa suunnitelma tililtä",
+    "sv": "Hämta planering från kontot",
+    "ne": "खाताको योजना ल्याउनुहोस्"
+  },
+  "Changes save locally. Account copies are manual.": {
+    "fi": "Muutokset tallentuvat paikallisesti. Kopioi tilille erikseen.",
+    "sv": "Ändringar sparas lokalt. Kopiera manuellt till kontot.",
+    "ne": "परिवर्तन स्थानीय रूपमा रहन्छन्। खातामा छुट्टै प्रतिलिपि गर्नुहोस्।"
+  }
+}

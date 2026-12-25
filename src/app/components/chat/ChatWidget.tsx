@@ -2,10 +2,13 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 
+import { useLanguage } from "../../context/LanguageContext";
 import FloatingChatButton from "./FloatingChatButton";
 import ChatWindow, { type ChatMessage } from "./ChatWindow";
 
 export default function ChatWidget() {
+  const { ui, language } = useLanguage();
+  const active = useRef<AbortController | null>(null);
   const [chatOpen, setChatOpen] = useState(false);
   const [message, setMessage] = useState("");
   const [messages, setMessages] = useState<ChatMessage[]>([]);
@@ -120,6 +123,8 @@ export default function ChatWidget() {
 
     if (!question || loadingRef.current) return;
 
+    const controller = new AbortController();
+    active.current = controller;
     loadingRef.current = true;
     setLoading(true);
     setMessage("");
@@ -151,11 +156,15 @@ export default function ChatWidget() {
     try {
       const response = await fetch("/api/chat", {
         method: "POST",
+        signal: controller.signal,
         headers: {
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          messages: conversation.slice(-19),
+          language,
+          messages: conversation
+            .slice(-19)
+            .map((m) => ({ ...m, content: m.content.slice(0, 2000) })),
         }),
       });
 
@@ -210,6 +219,11 @@ export default function ChatWidget() {
         return updated;
       });
     } catch (error) {
+      if (controller.signal.aborted) {
+        messagesRef.current = conversation;
+        setMessages(conversation);
+        return;
+      }
       console.error("FinGuide chat error:", error);
 
       setMessages((previous) => {
@@ -217,8 +231,9 @@ export default function ChatWidget() {
 
         updated[assistantIndex] = {
           role: "assistant",
-          content:
+          content: ui(
             "Sorry, I couldn't connect to the AI assistant. Please try again.",
+          ),
         };
 
         messagesRef.current = updated;
@@ -247,6 +262,13 @@ export default function ChatWidget() {
           loading={loading}
           setMessage={setMessage}
           sendMessage={sendMessage}
+          onStop={() => active.current?.abort()}
+          onClear={() => {
+            messagesRef.current = [];
+            setMessages([]);
+            setMessage("");
+            inputRef.current?.focus();
+          }}
           onClose={closeChat}
           chatRef={chatRef}
           chatEndRef={chatEndRef}

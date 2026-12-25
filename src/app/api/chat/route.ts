@@ -1,7 +1,9 @@
+import { limitAI, readAIRequest, acquireSlot } from "@/lib/limitAI";
 import { NextRequest, NextResponse } from "next/server";
 
-const OLLAMA_URL = "http://127.0.0.1:11434/api/chat";
-const MODEL = "llama3.2:3b";
+const OLLAMA_URL =
+  (process.env.OLLAMA_BASE_URL ?? "http://127.0.0.1:11434") + "/api/chat";
+const MODEL = process.env.OLLAMA_CHAT_MODEL ?? "llama3.2:3b";
 
 type ChatMessage = {
   role: "user" | "assistant";
@@ -18,8 +20,19 @@ const languageNames: Record<SupportedLanguage, string> = {
 };
 
 export async function POST(request: NextRequest) {
+  const blocked = limitAI(request);
+  if (blocked) return blocked;
+  const release = acquireSlot();
+  if (!release)
+    return NextResponse.json(
+      { error: "Service busy. Try again shortly." },
+      { status: 429 },
+    );
+  let streaming = false;
   try {
-    const body = await request.json();
+    const body = await readAIRequest(request);
+    if (!body)
+      return NextResponse.json({ error: "Invalid request" }, { status: 400 });
 
     const { messages, language = "en" } = body as {
       messages: ChatMessage[];
@@ -252,7 +265,9 @@ export async function POST(request: NextRequest) {
             role: "system",
             content: systemPrompt,
           },
-          ...messages.slice(-10),
+          ...messages
+            .slice(-10)
+            .map(({ role, content }) => ({ role, content })),
         ],
 
         stream: true,
@@ -263,7 +278,7 @@ export async function POST(request: NextRequest) {
         },
       }),
 
-      signal: AbortSignal.timeout(120000),
+      signal: AbortSignal.any([request.signal, AbortSignal.timeout(120000)]),
     });
 
     if (!response.ok || !response.body) {
@@ -331,11 +346,13 @@ export async function POST(request: NextRequest) {
           console.error("Streaming error:", error);
           controller.error(error);
         } finally {
+          release();
           reader.releaseLock();
         }
       },
     });
 
+    streaming = true;
     return new Response(stream, {
       headers: {
         "Content-Type": "text/plain; charset=utf-8",
@@ -349,5 +366,7 @@ export async function POST(request: NextRequest) {
       { error: "Unable to process the conversation." },
       { status: 500 },
     );
+  } finally {
+    if (!streaming) release();
   }
 }

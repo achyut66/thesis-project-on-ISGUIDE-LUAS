@@ -1,4 +1,5 @@
 "use client";
+import { useLanguage } from "@/app/context/LanguageContext";
 
 import {
   ArrowUpRight,
@@ -47,6 +48,7 @@ export default function ServiceCard({
   website,
   question,
 }: ServiceCardProps) {
+  const { ui } = useLanguage();
   const Icon = icons[icon];
 
   const openChat = () => {
@@ -70,7 +72,7 @@ export default function ServiceCard({
       {/* Service Category */}
       {category && (
         <p className="mb-2 text-xs font-bold uppercase tracking-widest text-blue-600">
-          {category}
+          {ui(category)}
         </p>
       )}
 
@@ -90,9 +92,9 @@ export default function ServiceCard({
           rel="noopener noreferrer"
           className="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 transition-colors hover:text-blue-800"
         >
-          Official website
-          <ArrowUpRight size={17} />
-          <span className="sr-only">(opens in a new tab)</span>
+          {" "}
+          {ui("Official website")} <ArrowUpRight size={17} />
+          <span className="sr-only">{ui("(opens in a new tab)")}</span>
         </a>
 
         <button
@@ -100,8 +102,7 @@ export default function ServiceCard({
           onClick={openChat}
           className="inline-flex items-center gap-1.5 rounded-full bg-blue-50 px-4 py-2 text-sm font-semibold text-blue-700 transition-colors hover:bg-blue-100"
         >
-          <MessageCircle size={16} />
-          Ask AI
+          <MessageCircle size={16} /> {ui("Ask AI")}{" "}
         </button>
       </div>
     </article>

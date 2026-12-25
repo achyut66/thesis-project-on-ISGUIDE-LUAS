@@ -37,32 +37,34 @@ export default function GeneralInformationPage() {
 
   // ================= SERVICE DATA =================
 
-  const generalServices: GeneralService[] = [
-    {
-      id: "infoFinland",
-      name: "InfoFinland",
-      icon: "Globe2",
-      website: "https://www.infofinland.fi/en",
-    },
-    {
-      id: "suomi",
-      name: "Suomi.fi",
-      icon: "Landmark",
-      website: "https://www.suomi.fi/frontpage",
-    },
-    {
-      id: "finland",
-      name: "Finland.fi",
-      icon: "BookOpen",
-      website: "https://finland.fi/",
-    },
-    {
-      id: "newcomer",
-      name: "Newcomer Guidance",
-      icon: "IdCard",
-      website: "https://www.infofinland.fi/en/moving-to-finland",
-    },
-  ].map(({ id, ...item }) => ({
+  const generalServices: GeneralService[] = (
+    [
+      {
+        id: "infoFinland",
+        name: "InfoFinland",
+        icon: "Globe2",
+        website: "https://www.infofinland.fi/en",
+      },
+      {
+        id: "suomi",
+        name: "Suomi.fi",
+        icon: "Landmark",
+        website: "https://www.suomi.fi/frontpage",
+      },
+      {
+        id: "finland",
+        name: "Finland.fi",
+        icon: "BookOpen",
+        website: "https://finland.fi/",
+      },
+      {
+        id: "newcomer",
+        name: "Newcomer Guidance",
+        icon: "IdCard",
+        website: "https://www.infofinland.fi/en/moving-to-finland",
+      },
+    ] as const
+  ).map(({ id, ...item }) => ({
     ...item,
     category: tr(`serviceCards.${id}.category`),
     description: tr(`serviceCards.${id}.description`),

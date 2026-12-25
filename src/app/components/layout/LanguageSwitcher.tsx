@@ -21,7 +21,7 @@ export default function LanguageSwitcher() {
   const [open, setOpen] = useState(false);
 
   // Global language state from LanguageContext
-  const { language: selectedLanguage, changeLanguage } = useLanguage();
+  const { language: selectedLanguage, t, changeLanguage } = useLanguage();
 
   const dropdownRef = useRef<HTMLDivElement>(null);
 
@@ -68,7 +68,7 @@ export default function LanguageSwitcher() {
       <button
         type="button"
         onClick={() => setOpen(!open)}
-        aria-label="Select language"
+        aria-label={t("common.language.select")}
         aria-expanded={open}
         aria-haspopup="true"
         aria-controls="finguide-language-options"
@@ -115,7 +115,7 @@ export default function LanguageSwitcher() {
         >
           <div className="border-b border-slate-100 px-3 py-2">
             <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
-              Select Language
+              {t("common.language.select")}
             </p>
           </div>
 

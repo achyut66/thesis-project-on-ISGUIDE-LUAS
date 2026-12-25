@@ -8,7 +8,7 @@ import { useLanguage } from "../context/LanguageContext";
 export default function RegisterPage() {
   const router = useRouter();
   const supabase = createClient();
-  const { t } = useLanguage();
+  const { ui, t, language } = useLanguage();
 
   const [fullName, setFullName] = useState("");
   const [email, setEmail] = useState("");
@@ -49,6 +49,7 @@ export default function RegisterPage() {
         options: {
           data: {
             full_name: fullName.trim(),
+            language,
           },
           emailRedirectTo: `${window.location.origin}/auth/callback?next=/personal-guide`,
         },
@@ -79,56 +80,77 @@ export default function RegisterPage() {
       <div className="w-full max-w-md bg-white rounded-2xl shadow-lg p-8">
         <div className="text-center mb-8">
           <h1 className="text-3xl font-bold text-green-700">
-            Create Your FinGuide Account
+            {" "}
+            {ui("Create Your FinGuide Account")}{" "}
           </h1>
 
           <p className="text-gray-600 mt-3">
-            Save your personalised Finland guide and continue your journey
-            whenever you return.
+            {" "}
+            {ui(
+              "Save your personalised Finland guide and continue your journey whenever you return.",
+            )}{" "}
           </p>
         </div>
 
         <form onSubmit={handleRegister} className="space-y-5">
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-2">
-              Full Name
+            <label
+              htmlFor="fullName"
+              className="block text-sm font-medium text-gray-700 mb-2"
+            >
+              {" "}
+              {ui("Full Name")}{" "}
             </label>
 
             <input
               type="text"
+              id="fullName"
+              autoComplete="name"
               value={fullName}
               onChange={(e) => setFullName(e.target.value)}
-              placeholder="Enter your full name"
+              placeholder={ui("Enter your full name")}
               required
               className="w-full border border-gray-300 rounded-lg px-4 py-3 text-gray-900 focus:ring-2 focus:ring-green-500 outline-none"
             />
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-2">
-              Email Address
+            <label
+              htmlFor="email"
+              className="block text-sm font-medium text-gray-700 mb-2"
+            >
+              {" "}
+              {ui("Email Address")}{" "}
             </label>
 
             <input
               type="email"
+              id="email"
+              autoComplete="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              placeholder="Enter your email"
+              placeholder={ui("Enter your email")}
               required
               className="w-full border border-gray-300 rounded-lg px-4 py-3 text-gray-900 focus:ring-2 focus:ring-green-500 outline-none"
             />
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-2">
-              Password
+            <label
+              htmlFor="password"
+              className="block text-sm font-medium text-gray-700 mb-2"
+            >
+              {" "}
+              {ui("Password")}{" "}
             </label>
 
             <input
               type="password"
+              id="password"
+              autoComplete="new-password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              placeholder="Minimum 8 characters"
+              placeholder={ui("Minimum 8 characters")}
               minLength={8}
               required
               className="w-full border border-gray-300 rounded-lg px-4 py-3 text-gray-900 focus:ring-2 focus:ring-green-500 outline-none"
@@ -136,15 +158,21 @@ export default function RegisterPage() {
           </div>
 
           <div>
-            <label className="block text-sm font-medium text-gray-700 mb-2">
-              Confirm Password
+            <label
+              htmlFor="confirmPassword"
+              className="block text-sm font-medium text-gray-700 mb-2"
+            >
+              {" "}
+              {ui("Confirm Password")}{" "}
             </label>
 
             <input
               type="password"
+              id="confirmPassword"
+              autoComplete="new-password"
               value={confirmPassword}
               onChange={(e) => setConfirmPassword(e.target.value)}
-              placeholder="Enter your password again"
+              placeholder={ui("Enter your password again")}
               required
               className="w-full border border-gray-300 rounded-lg px-4 py-3 text-gray-900 focus:ring-2 focus:ring-green-500 outline-none"
             />
@@ -152,13 +180,13 @@ export default function RegisterPage() {
 
           {error && (
             <div className="bg-red-50 text-red-700 p-3 rounded-lg text-sm">
-              {error}
+              {ui(error)}
             </div>
           )}
 
           {success && (
             <div className="bg-green-50 text-green-700 p-3 rounded-lg text-sm">
-              {success}
+              {ui(success)}
             </div>
           )}
 
@@ -167,12 +195,13 @@ export default function RegisterPage() {
             disabled={loading}
             className="w-full bg-green-700 hover:bg-green-800 text-white font-semibold py-3 rounded-lg transition disabled:opacity-50"
           >
-            {loading ? "Creating Account..." : "Create Account"}
+            {loading ? ui("Creating Account...") : ui("Create Account")}
           </button>
         </form>
 
         <p className="text-center text-sm text-gray-600 mt-6">
-          Already have an account?{" "}
+          {" "}
+          {ui("Already have an account?")}{" "}
           <button
             onClick={() => router.push("/login")}
             className="text-green-700 font-semibold hover:underline"
@@ -182,8 +211,8 @@ export default function RegisterPage() {
         </p>
 
         <p className="text-center text-xs text-gray-500 mt-6">
-          Your information is stored securely and used to personalise your
-          FinGuide experience.
+          {" "}
+          {ui("Your answers are used to personalise your guidance.")}{" "}
         </p>
       </div>
     </main>
