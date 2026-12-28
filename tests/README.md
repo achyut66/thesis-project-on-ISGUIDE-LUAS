@@ -4,7 +4,7 @@ Run `npm ci` and `npx playwright install chromium`. Use the same Supabase URL in
 
 - `npm run test:db` applies both migrations in memory to fresh and legacy PGlite databases. The auth schema and session claims are fixtures. Both paths check account deletion and isolation between users.
 - `npm run test:browser` checks guest planning and reminders, calendar export, document extraction, AI drafts, map URLs, and mobile layouts. Notifications and the map response are simulated.
-- `npm run test:account` uses isolated browser contexts and a simulated Supabase API to test manual planner copies, task progress and feedback retry after a missing-table error.
+- `npm run test:account` uses isolated browser contexts and a simulated Supabase API to test manual planner copies, local task recovery after schema availability returns, feedback retry, reviewer pagination, save retries and non-reviewer redirects.
 
 Browser checks default to http://127.0.0.1:3000. Set TEST_URL for a different local port.
 

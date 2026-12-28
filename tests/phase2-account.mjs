@@ -36,6 +36,7 @@ try {
         url: site,
       },
     ]);
+    let tasksAvailable = !upload;
     let feedbackAvailable = false;
     await page.route(origin.origin + "/**", async (route) => {
       const req = route.request(),
@@ -57,9 +58,13 @@ try {
         });
       }
       if (u.pathname === "/rest/v1/user_tasks") {
+        if (!tasksAvailable)
+          return route.fulfill({ status: 400, json: { code: "42703" } });
         if (req.method() === "POST") {
           assert.equal(u.searchParams.get("on_conflict"), "user_id,task_id");
-          task = req.postDataJSON();
+          const batch = req.postDataJSON();
+          if (Array.isArray(batch)) assert.equal(batch.length, 1);
+          task = Array.isArray(batch) ? batch[0] : batch;
         }
         return route.fulfill({ json: task ? [task] : [] });
       }
@@ -71,9 +76,21 @@ try {
     const click = (s) =>
       page.getByRole("button", { name: s, exact: true }).first().click();
     if (upload) {
-      await rent.fill("830");
+      await page.getByText("Task progress is saved only on this device.").waitFor();
       await click("Mark as completed");
       await page.getByText("Mark as incomplete").first().waitFor();
+      const key = "finguide_completedTasks:" + id;
+      assert.ok(await page.evaluate(k => localStorage.getItem(k), key));
+      tasksAvailable = true;
+      await page.reload();
+      await page.getByText("Mark as incomplete").first().waitFor();
+      assert.equal(await page.evaluate(k => localStorage.getItem(k), key), null);
+      await click("Mark as incomplete");
+      await page.getByText("Mark as incomplete").first().waitFor({ state: "hidden" });
+      assert.equal(task.status, "pending");
+      await click("Mark as completed");
+      await page.getByText("Mark as incomplete").first().waitFor();
+      await rent.fill("830");
       await click("Save planner to account");
     } else {
       assert.equal(await rent.inputValue(), "");
@@ -102,10 +119,45 @@ try {
       await click("Send feedback");
       await page.getByText("Thank you for your feedback.").waitFor();
       assert.equal(await message.inputValue(), "");
+
+      const reviewer = { ...session.user, app_metadata: { finguide_role: "reviewer" } };
+      await page.route(origin.origin + "/auth/v1/user", route =>
+        route.fulfill({ json: reviewer }),
+      );
+      const reports = Array.from({ length: 20 }, (_, i) => ({
+        id: String(i), topic: "Services", message: "Report " + i,
+        created_at: "2026-01-01T00:00:00Z", resolved: false,
+      }));
+      let retry = false;
+      await page.route(origin.origin + "/rest/v1/feedback**", route => {
+        if (route.request().method() === "GET")
+          return route.fulfill({ json: reports });
+        assert.equal(route.request().method(), "PATCH");
+        assert.deepEqual(route.request().postDataJSON(), { resolved: true });
+        return retry
+          ? route.fulfill({ json: { resolved: true } })
+          : route.fulfill({ status: 403, json: { code: "42501" } });
+      });
+      await page.goto(site + "/admin");
+      await page.getByText("Report 19").waitFor();
+      assert.ok(await page.getByRole("button", { name: "Next", exact: true }).isDisabled());
+      await click("Resolve");
+      await page.getByText("Could not save.").waitFor();
+      retry = true;
+      await click("Resolve");
+      await page.getByRole("button", { name: "Reopen" }).waitFor();
+      assert.equal(await page.getByText("Could not save.").count(), 0);
+    }
+    if (!upload) {
+      await page.route(origin.origin + "/auth/v1/user", route =>
+        route.fulfill({ json: session.user }),
+      );
+      await page.goto(site + "/admin");
+      await page.waitForURL(site + "/");
     }
     await page.context().close();
   }
-  console.log("Simulated cross-device planner, task sync and feedback retry passed");
+  console.log("Simulated planner, task recovery, feedback retry and reviewer checks passed");
 } finally {
   await browser.close();
 }

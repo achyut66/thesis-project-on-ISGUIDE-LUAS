@@ -14,6 +14,8 @@ export default function Review() {
   const [reports, setReports] = useState<Report[]>([]);
   const [status, setStatus] = useState("Loading…");
   const [page, setPage] = useState(0);
+  const [hasNext, setHasNext] = useState(false);
+  const [saving, setSaving] = useState(false);
   const db = createClient();
 
   useEffect(() => {
@@ -28,9 +30,11 @@ export default function Review() {
         .from("feedback")
         .select("id,topic,message,created_at,resolved")
         .order("created_at", { ascending: false })
-        .range(page * 20, page * 20 + 19);
+        .order("id")
+        .range(page * 20, page * 20 + 20);
       if (active) {
-        setReports(result.data ?? []);
+        setReports(result.data?.slice(0, 20) ?? []);
+        setHasNext((result.data?.length ?? 0) > 20);
         setStatus(result.error ? "Could not load reports." : "");
       }
     }
@@ -50,13 +54,17 @@ export default function Review() {
           <time>{new Date(report.created_at).toLocaleString()}</time>
           <p className="whitespace-pre-wrap">{report.message}</p>
           <button
+            disabled={saving}
             onClick={async () => {
+              setSaving(true);
+              setStatus("");
               const { data, error } = await db
                 .from("feedback")
                 .update({ resolved: !report.resolved })
                 .eq("id", report.id)
                 .select("resolved")
                 .single();
+              setSaving(false);
               if (error) setStatus("Could not save.");
               else
                 setReports((items) =>
@@ -70,10 +78,10 @@ export default function Review() {
           </button>
         </article>
       ))}
-      <button disabled={!page} onClick={() => setPage(page - 1)}>
+      <button disabled={!page || saving} onClick={() => setPage(page - 1)}>
         Previous
       </button>
-      <button disabled={reports.length < 20} onClick={() => setPage(page + 1)}>
+      <button disabled={!hasNext || saving} onClick={() => setPage(page + 1)}>
         Next
       </button>
     </main>
