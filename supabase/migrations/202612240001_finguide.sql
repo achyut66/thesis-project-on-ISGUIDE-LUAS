@@ -23,16 +23,46 @@ create policy guide_owner_guard on public.profiles as restrictive for all
 create policy guide_owner on public.profiles for all to authenticated
   using ((select auth.uid()) = id) with check ((select auth.uid()) = id);
 
-create table public.user_tasks (
+create table if not exists public.user_tasks (
   user_id uuid references auth.users on delete cascade default auth.uid(),
   task_id text check (task_id ~ '^[a-z-]{1,60}$'),
   status text not null check (status in ('pending','started','completed')),
   updated_at timestamptz not null default now(),
   primary key(user_id,task_id)
 );
+-- Upgrade pre-Phase 2 installations without replacing task IDs or history.
+-- A duplicate owner/task pair aborts the transaction for manual reconciliation.
+do $upgrade$
+begin
+  if not exists (select from information_schema.columns
+    where table_schema='public' and table_name='user_tasks' and column_name='status') then
+    alter table public.user_tasks
+      add column status text not null default 'pending'
+        check (status in ('pending','started','completed')),
+      add column if not exists updated_at timestamptz not null default now(),
+      add constraint user_tasks_owner_task unique(user_id,task_id);
+    update public.user_tasks set
+      status = case when completed then 'completed' else 'pending' end,
+      updated_at = coalesce(completed_at,created_at,now());
+    -- Preserve compatibility with legacy reports that read the boolean.
+    create function public.sync_legacy_completion() returns trigger
+    language plpgsql set search_path = '' as $body$
+    begin
+      new.completed := new.status = 'completed';
+      new.completed_at := case when new.completed then coalesce(new.completed_at,now()) end;
+      return new;
+    end
+    $body$;
+    create trigger sync_legacy_completion before insert or update of status
+      on public.user_tasks for each row execute function public.sync_legacy_completion();
+  end if;
+end
+$upgrade$;
 alter table public.user_tasks enable row level security;
 revoke all on public.user_tasks from public, anon, authenticated;
 grant select,insert,update,delete on public.user_tasks to authenticated;
+create policy task_owner_guard on public.user_tasks as restrictive for all
+  using ((select auth.uid()) = user_id) with check ((select auth.uid()) = user_id);
 create policy own_tasks on public.user_tasks for all to authenticated
   using ((select auth.uid()) = user_id) with check ((select auth.uid()) = user_id);
 
@@ -77,6 +107,8 @@ begin
     select 1 from jsonb_array_elements(auth.jwt()->'amr') a
     where a->>'method' = 'password' and (a->>'timestamp')::bigint > extract(epoch from now()) - 300
   ) then raise exception 'Sign in again before deleting your account'; end if;
+  -- Legacy task tables may lack an ON DELETE CASCADE foreign key.
+  delete from public.user_tasks where user_id=auth.uid();
   delete from public.profiles where id=auth.uid();
   delete from auth.users where id=auth.uid();
 end;

@@ -34,7 +34,7 @@ export async function readProgress(owner: string) {
         task_id,
         status,
       })),
-      { ignoreDuplicates: true },
+      { ignoreDuplicates: true, onConflict: "user_id,task_id" },
     );
     if (error) return { tasks: { ...local, ...tasks }, synced: false };
   }
@@ -43,11 +43,14 @@ export async function readProgress(owner: string) {
 }
 
 export async function setTask(owner: string, task_id: string, status: Status) {
-  const { error } = await createClient().from("user_tasks").upsert({
-    user_id: owner,
-    task_id,
-    status,
-    updated_at: new Date().toISOString(),
-  });
+  const { error } = await createClient().from("user_tasks").upsert(
+    {
+      user_id: owner,
+      task_id,
+      status,
+      updated_at: new Date().toISOString(),
+    },
+    { onConflict: "user_id,task_id" },
+  );
   if (error) throw error;
 }

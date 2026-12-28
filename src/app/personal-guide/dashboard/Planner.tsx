@@ -33,15 +33,19 @@ function today() {
 }
 
 type Plan = Record<string, string>;
+function isPlan(data: unknown): data is Plan {
+  return (
+    data !== null &&
+    typeof data === "object" &&
+    !Array.isArray(data) &&
+    Object.values(data).every((value) => typeof value === "string")
+  );
+}
+
 function readPlan(key: string): Plan {
   try {
     const data = JSON.parse(localStorage.getItem(key) ?? "{}");
-    if (
-      data &&
-      typeof data === "object" &&
-      Object.values(data).every((v) => typeof v === "string")
-    )
-      return data;
+    if (isPlan(data)) return data;
   } catch {
     /* Storage may be disabled. */
   }
@@ -77,7 +81,7 @@ export default function Planner({
       !confirm(
         ui(
           upload
-            ? "Replace the account planner with this browser’s dates, checklist and budget?"
+            ? "Replace the account planner with this browser’s dates, reminders, checklist and budget?"
             : "Replace local planner entries with the account copy?",
         ),
       )
@@ -106,7 +110,7 @@ export default function Planner({
           .eq("id", owner)
           .single();
         if (error) throw error;
-        if (!data.planner) {
+        if (data.planner == null) {
           setNotice("No saved planner found.");
           return;
         }
@@ -114,8 +118,7 @@ export default function Planner({
           setNotice("Planner changed. Try again.");
           return;
         }
-        if (!Object.values(data.planner).every((v) => typeof v === "string"))
-          throw Error();
+        if (!isPlan(data.planner)) throw Error();
         save(data.planner);
       }
       if (latest.current === snapshot || !upload) setNotice("Planner copied.");
@@ -126,7 +129,10 @@ export default function Planner({
     }
   }
   function update(field: string, value: string) {
-    save({ ...latest.current, [field]: value });
+    const next = { ...latest.current, [field]: value };
+    if (field.startsWith("due:") && latest.current[field] !== value)
+      delete next["alerted:" + field.slice(4)];
+    save(next);
   }
   function save(next: Plan) {
     latest.current = next;

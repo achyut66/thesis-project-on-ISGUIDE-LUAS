@@ -17,7 +17,7 @@ export default function TwoFactor({ verify = false }: { verify?: boolean }) {
       else setFactor(data.totp[0]?.id ?? "");
       setBusy(false);
     });
-  }, [auth]);
+  }, [auth, verify]);
   async function perform(action: () => Promise<void>) {
     setBusy(true);
     setFailed(false);

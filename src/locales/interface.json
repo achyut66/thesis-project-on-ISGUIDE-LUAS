@@ -924,10 +924,30 @@
     "sv": "Tack för din respons.",
     "ne": "प्रतिक्रियाका लागि धन्यवाद।"
   },
-  "Unable to submit. Check that you are signed in and try again.": {
-    "fi": "Lähetys epäonnistui. Tarkista kirjautuminen ja yritä uudelleen.",
-    "sv": "Kontrollera att du är inloggad och försök igen.",
-    "ne": "लगइन जाँचेर फेरि प्रयास गर्नुहोस्।"
+  "Enter a feedback message.": {
+    "fi": "Kirjoita palautetta.",
+    "sv": "Skriv din respons.",
+    "ne": "प्रतिक्रिया लेख्नुहोस्।"
+  },
+  "Sign in to send feedback.": {
+    "fi": "Kirjaudu sisään lähettääksesi palautetta.",
+    "sv": "Logga in för att skicka respons.",
+    "ne": "प्रतिक्रिया पठाउन लगइन गर्नुहोस्।"
+  },
+  "Feedback is unavailable. Please contact the site administrator.": {
+    "fi": "Palautteen lähetys ei ole käytössä. Ota yhteyttä sivuston ylläpitoon.",
+    "sv": "Responsfunktionen är inte tillgänglig. Kontakta webbplatsens administratör.",
+    "ne": "प्रतिक्रिया सेवा उपलब्ध छैन। साइट प्रशासकलाई सम्पर्क गर्नुहोस्।"
+  },
+  "Complete two-step verification to send feedback.": {
+    "fi": "Vahvista kirjautuminen kaksivaiheisesti lähettääksesi palautetta.",
+    "sv": "Slutför tvåstegsverifieringen för att skicka respons.",
+    "ne": "प्रतिक्रिया पठाउन दुई चरणको प्रमाणीकरण पूरा गर्नुहोस्।"
+  },
+  "Could not send feedback. Please try again later.": {
+    "fi": "Palautteen lähetys epäonnistui. Yritä myöhemmin uudelleen.",
+    "sv": "Det gick inte att skicka respons. Försök igen senare.",
+    "ne": "प्रतिक्रिया पठाउन सकिएन। पछि फेरि प्रयास गर्नुहोस्।"
   },
   "Topic": {
     "fi": "Aihe",
@@ -1654,10 +1674,10 @@
     "sv": "Etablering",
     "ne": "बसोबास सुरु गर्दा"
   },
-  "Replace the account planner with this browser’s dates, checklist and budget?": {
-    "fi": "Korvataanko tilin suunnitelma selaimen päivämäärillä, tarkistuslistalla ja budjetilla?",
-    "sv": "Ersätt kontots planering med webbläsarens datum, checklista och budget?",
-    "ne": "खाताको योजना यस ब्राउजरका मिति, सूची र बजेटले बदल्ने?"
+  "Replace the account planner with this browser’s dates, reminders, checklist and budget?": {
+    "fi": "Korvataanko tilin suunnitelma selaimen päivämäärillä, muistutuksilla, tarkistuslistalla ja budjetilla?",
+    "sv": "Ersätt kontots planering med webbläsarens datum, påminnelser, checklista och budget?",
+    "ne": "खाताको योजना यस ब्राउजरका मिति, रिमाइन्डर, सूची र बजेटले बदल्ने?"
   },
   "Replace local planner entries with the account copy?": {
     "fi": "Korvataanko paikallinen suunnitelma tilin kopiolla?",

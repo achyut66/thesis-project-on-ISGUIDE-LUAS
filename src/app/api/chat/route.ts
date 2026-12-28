@@ -278,7 +278,7 @@ export async function POST(request: NextRequest) {
         },
       }),
 
-      signal: AbortSignal.any([request.signal, AbortSignal.timeout(120000)]),
+      signal: AbortSignal.any([request.signal, AbortSignal.timeout(300000)]),
     });
 
     if (!response.ok || !response.body) {
